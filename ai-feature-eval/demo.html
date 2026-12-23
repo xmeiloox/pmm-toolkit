@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI feature eval: which claims does the evidence support?</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root { --bg: #ffffff; --plate: #f4f5f6; --ink: #14181a; --mute: #536068; --line: #b4bbbd; --sig: #2446b5;
+          --sans: "IBM Plex Sans", Arial, sans-serif; --head: "IBM Plex Sans Condensed", Arial, sans-serif; --mono: "IBM Plex Mono", monospace; }
+  body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); max-width: 1040px; margin: 0 auto; padding: 24px; }
+  h1, h2 { font-family: var(--head); font-weight: 600; margin: 24px 0 8px; }
+  h1 { border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+  .sheet, .mono { font-family: var(--mono); font-size: 13px; }
+  .sheet { color: var(--sig); }
+  .note { color: var(--mute); font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  td, th { border-top: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+  .verdict { font-family: var(--mono); font-size: 12px; border: 1px solid var(--ink); padding: 0 6px; white-space: nowrap; }
+  .NOT { background: var(--sig); border-color: var(--sig); color: #fff; }
+  .UNSURE { border-style: dashed; }
+  .stats { display: flex; gap: 32px; flex-wrap: wrap; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 12px 0; }
+  .stats b { display: block; font-family: var(--head); font-size: 28px; }
+  .grid { display: flex; flex-wrap: wrap; gap: 4px; }
+  .cell { font-family: var(--mono); font-size: 11px; width: 54px; padding: 4px; border: 1px solid var(--ink); text-align: center; }
+  .cell.fail { background: var(--sig); color: #fff; border-color: var(--sig); }
+  textarea { width: 100%; height: 160px; font: 12px var(--mono); border: 1px solid var(--line); }
+  button { font: 14px var(--sans); border: 1px solid var(--ink); background: var(--ink); color: var(--bg); padding: 6px 12px; cursor: pointer; }
+  /* Phones: wide tables scroll inside themselves, never the page. */
+  input[type=file] { max-width:100%; }
+  @media (max-width:640px) { table { display:block; overflow-x:auto; } }
+</style>
+</head>
+<body>
+<div class="sheet">FE · AI FEATURE EVAL · SAMPLE DATA</div>
+<h1>Seven marketing claims, checked against the test results</h1>
+<p class="note">Deskmere Recap is a made-up AI feature that summarizes support tickets. This page scores 40 made-up tickets from two versions of it, checks the scorer against sample hand grades that stand in for a person's, and judges each claim on the 24 held-out tickets only. Same code as <span class="mono">feature_eval.py</span>.</p>
+<div class="stats" id="stats"></div>
+<h2>Claims</h2>
+<table><thead><tr><th>Verdict</th><th>Claim</th><th>Evidence</th><th>Say instead</th></tr></thead><tbody id="claims"></tbody></table>
+<h2>Every ticket, new version</h2>
+<p class="note">Cobalt means the scorer failed it. Hover for the reason. Codes starting with D were used to build the rubric; H codes are held out.</p>
+<div class="grid" id="grid"></div>
+<h2>Edit the claims and run again</h2>
+<textarea id="edit"></textarea>
+<p><button id="rerun">Run again</button> <span class="note" id="err"></span></p>
+<script src="check.js"></script>
+<script>
+  const esc = (t) => String(t).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
+  let data = {}, rubric;
+  function draw(claims) {
+    const r = evaluate(data, rubric, claims), a = r.agreement, g = r.regressions, v = r.rates;
+    document.getElementById("stats").innerHTML = [
+      [`${v.v2.heldout.passed}/${v.v2.heldout.total}`, "held-out tickets passed, new version"],
+      [`${v.v2.dev.passed}/${v.v2.dev.total}`, "dev tickets passed (the set the rubric was built on)"],
+      [`${v.v1.heldout.passed}/${v.v1.heldout.total}`, "held-out tickets passed, old version"],
+      [String(a.kappa), `scorer vs person kappa on ${a.n} tickets (needs ${a.min_kappa})`],
+      [`${g.cases.length}`, `regressions, must-pass: ${g.must_pass.join(", ") || "none"} (${g.verdict})`],
+    ].map(([n, t]) => `<div><b>${n}</b><span class="note">${t}</span></div>`).join("");
+    document.getElementById("claims").innerHTML = r.claims.map((c) =>
+      `<tr><td><span class="verdict ${c.verdict.split(" ")[0]}">${c.verdict}</span></td><td>${esc(c.text)}</td><td>${esc(c.evidence)}</td><td>${esc(c.honest)}</td></tr>`).join("");
+    document.getElementById("grid").innerHTML = r.cases.map((c) =>
+      `<div class="cell ${c.v2.pass ? "" : "fail"}" title="${esc(c.v2.reasons.join("; ") || "pass")}">${c.id}${c.lang === "es" ? " es" : ""}</div>`).join("");
+  }
+  async function start() {
+    const get = async (f) => (await fetch(f)).json();
+    for (const n of ["test_set", "outputs_v1", "outputs_v2", "hand_labels"]) data[n] = await get(`examples/${n}.json`);
+    rubric = await get("rubric.json");
+    const claims = await get("claims.json");
+    document.getElementById("edit").value = JSON.stringify(claims, null, 1);
+    draw(claims);
+  }
+  document.getElementById("rerun").onclick = () => {
+    try { draw(JSON.parse(document.getElementById("edit").value)); document.getElementById("err").textContent = ""; }
+    catch (e) { document.getElementById("err").textContent = "That isn't valid JSON: " + e.message; }
+  };
+  start();
+</script>
+</body>
+</html>

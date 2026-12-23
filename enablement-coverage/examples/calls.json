@@ -1,0 +1,71 @@
+{
+  "note": "Sample call snippets. Companies, people and quotes are made up.",
+  "calls": [
+    {"id": "C01", "rep": "Dana Ortiz", "account": "Silverlade Supply Co", "turns": [
+      {"speaker": "rep", "text": "Most teams we work with close the books about four days faster in the first quarter."},
+      {"speaker": "buyer", "text": "Honestly the price is steep for a team our size."},
+      {"speaker": "rep", "text": "Fair. Look at what duplicate payments and late fees cost you now. It usually pays for itself."},
+      {"speaker": "buyer", "text": "I'm worried the AI will approve a wrong invoice and nobody notices."},
+      {"speaker": "rep", "text": "Good question, let me get back to you on that one."}]},
+    {"id": "C02", "rep": "Sam Whitfield", "account": "Dellmarch Clinics", "turns": [
+      {"speaker": "rep", "text": "We caught $2.1M in duplicate payments for customers last year."},
+      {"speaker": "buyer", "text": "Our Orvenza instance is heavily customized, so I doubt this fits."},
+      {"speaker": "rep", "text": "Custom fields map in setup and stay in your ERP, so your chart of accounts doesn't change."},
+      {"speaker": "buyer", "text": "What happens if the AI reads an invoice wrong? Who catches the mistake?"},
+      {"speaker": "rep", "text": "The model is really accurate, you won't have to worry."}]},
+    {"id": "C03", "rep": "Priya Raman", "account": "Thornquist Foods", "turns": [
+      {"speaker": "rep", "text": "Trackvale syncs with the ERP you already run, no rip and replace."},
+      {"speaker": "buyer", "text": "We tried automation before and it was a mess."},
+      {"speaker": "rep", "text": "What broke last time? We'd start with a pilot on one entity."},
+      {"speaker": "buyer", "text": "Can we sign for one year instead of three? A multi-year contract is a hard sell here."},
+      {"speaker": "rep", "text": "I'd have to check with my manager on contract length."}]},
+    {"id": "C04", "rep": "Dana Ortiz", "account": "Bellmarch Logistics", "turns": [
+      {"speaker": "rep", "text": "You'll stop paying twice for the same invoice."},
+      {"speaker": "buyer", "text": "Our security team will want a full review before anything touches payments."},
+      {"speaker": "rep", "text": "We send our SOC 2 report and a filled questionnaire up front, usually about two weeks."},
+      {"speaker": "buyer", "text": "How do we move five years of historical invoices into this?"},
+      {"speaker": "rep", "text": "We can probably figure something out for the historical data."}]},
+    {"id": "C05", "rep": "Sam Whitfield", "account": "Crestvane Realty Group", "turns": [
+      {"speaker": "rep", "text": "Last year we caught 2.1 million dollars in duplicate payments across customers."},
+      {"speaker": "buyer", "text": "That sounds pricey for what it does."},
+      {"speaker": "rep", "text": "We can talk about a discount if you sign this month."},
+      {"speaker": "buyer", "text": "I'm not sure I trust AI with approvals. What if it hallucinates a vendor?"},
+      {"speaker": "rep", "text": "That really doesn't happen with our system."}]},
+    {"id": "C06", "rep": "Priya Raman", "account": "Orrindale Manufacturing", "turns": [
+      {"speaker": "rep", "text": "Nine out of ten customers are live within 30 days."},
+      {"speaker": "buyer", "text": "We have a lot of custom fields in our ERP."},
+      {"speaker": "rep", "text": "Those map in setup, and nothing in your chart of accounts has to change."},
+      {"speaker": "buyer", "text": "Who owns the data if we leave? Can we export everything?"},
+      {"speaker": "rep", "text": "I believe so, I'll confirm."}]},
+    {"id": "C07", "rep": "Dana Ortiz", "account": "Gladmere Dental Partners", "turns": [
+      {"speaker": "rep", "text": "Teams close the month in days instead of weeks."},
+      {"speaker": "buyer", "text": "Infosec takes months to approve any vendor here."},
+      {"speaker": "rep", "text": "We hand over the SOC 2 report and questionnaire on day one, which cuts it to about two weeks."},
+      {"speaker": "buyer", "text": "Are you locking us into a three year contract?"},
+      {"speaker": "rep", "text": "Most customers do three years, it gets the best price."}]},
+    {"id": "C08", "rep": "Sam Whitfield", "account": "Rosevane Hotels", "turns": [
+      {"speaker": "rep", "text": "Customers have caught $2.1m in duplicate invoices with us."},
+      {"speaker": "buyer", "text": "The AI part makes our controller nervous. What if it makes a mistake on a big payment?"},
+      {"speaker": "rep", "text": "It's trained on millions of invoices."},
+      {"speaker": "buyer", "text": "This is out of our budget for this year."},
+      {"speaker": "rep", "text": "Let me see what I can do on price."}]},
+    {"id": "C09", "rep": "Priya Raman", "account": "Larkmere Credit Union", "turns": [
+      {"speaker": "rep", "text": "It works inside your ERP, so your team keeps the screens they know."},
+      {"speaker": "buyer", "text": "What about our old invoices, do we have to migrate all that history?"},
+      {"speaker": "rep", "text": "Good question, I'll find out how migration works."},
+      {"speaker": "buyer", "text": "We got burned by our last tool, it never matched POs right."},
+      {"speaker": "rep", "text": "What broke? We'd run a pilot on your own invoices first."}]},
+    {"id": "C10", "rep": "Dana Ortiz", "account": "Garrowmont Freight", "turns": [
+      {"speaker": "rep", "text": "Customers close four days faster on average."},
+      {"speaker": "buyer", "text": "It's our busy season, can we revisit next quarter?"},
+      {"speaker": "rep", "text": "Sure, I'll follow up next quarter."}]},
+    {"id": "C11", "rep": "Sam Whitfield", "account": "Pellworth Schools", "turns": [
+      {"speaker": "rep", "text": "Trackvale helps you catch errors before money goes out."},
+      {"speaker": "buyer", "text": "Is there a mobile app for approvers?"},
+      {"speaker": "rep", "text": "Not yet, it's on the roadmap."}]},
+    {"id": "C12", "rep": "Priya Raman", "account": "Westerlyn Partners", "turns": [
+      {"speaker": "rep", "text": "No more duplicate invoices slipping through."},
+      {"speaker": "buyer", "text": "Price is high compared to what we pay now."},
+      {"speaker": "rep", "text": "Most teams cover it with the errors it catches in the first quarter, before late fees pile up."}]}
+  ]
+}

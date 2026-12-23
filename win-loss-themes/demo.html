@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Win/loss themes: live demo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root { --bg:#ffffff; --plate:#f3f4f5; --ink:#14181a; --mute:#536068; --line:#b4bbbd; --sig:#2446b5;
+    --sans:"IBM Plex Sans",Arial,sans-serif; --head:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;
+    --mono:"IBM Plex Mono","Courier New",monospace; }
+  * { box-sizing:border-box; border-radius:0; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 var(--sans); }
+  main { max-width:980px; margin:0 auto; padding:32px 24px 64px; }
+  header { border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); padding:10px 0; display:flex; gap:16px; align-items:baseline; }
+  .code { font:500 13px var(--mono); color:var(--sig); letter-spacing:.06em; }
+  h1 { font:600 30px/1.1 var(--head); margin:0; }
+  h2 { font:600 17px var(--head); text-transform:uppercase; letter-spacing:.05em; border-bottom:1px solid var(--line); padding-bottom:4px; margin:28px 0 10px; }
+  p.lede { color:var(--mute); margin:12px 0 0; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:16px 0; }
+  button, select { font:500 14px var(--sans); background:var(--bg); color:var(--ink); border:1px solid var(--ink); padding:6px 12px; cursor:pointer; }
+  button.go { background:var(--ink); color:var(--bg); }
+  button:hover { border-color:var(--sig); color:var(--sig); }
+  button.go:hover { background:var(--sig); color:#fff; }
+  textarea { width:100%; height:220px; font:13px/1.4 var(--mono); border:1px solid var(--line); padding:8px; color:var(--ink); }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font:600 12px var(--mono); text-transform:uppercase; color:var(--mute); border-bottom:1px solid var(--ink); }
+  td.num { font-family:var(--mono); text-align:right; }
+  .verdict { font:700 40px var(--head); letter-spacing:.02em; }
+  .verdict.flag { color:var(--sig); }
+  ul.reasons { padding-left:18px; } ul.reasons li { margin:4px 0; }
+  .note { font-size:13px; color:var(--mute); border-left:2px solid var(--sig); padding-left:10px; margin-top:24px; }
+  .mono { font-family:var(--mono); font-size:13px; }
+  .unsure { color:var(--sig); font-weight:600; }
+  /* Phones: wide tables scroll inside themselves, never the page. */
+  input[type=file] { max-width:100%; }
+  @media (max-width:640px) { table { display:block; overflow-x:auto; } }
+</style>
+</head>
+<body>
+<main>
+<header><span class="code">WL-01</span><h1>Win/loss themes</h1></header>
+<p class="lede">Groups loss notes into themes with plain rules first, sends what the rules can't place to a second pass, and sends anything still unclear to a person. Themes backed by fewer than 5 deals are marked UNSURE.</p>
+
+<div class="bar">
+  <select id="mode">
+    <option value="similar">Rules, then offline similarity pass</option>
+    <option value="off">Rules only</option>
+  </select>
+  <button class="go" id="run">Group the 60 sample deals</button>
+  <button id="eval">Run the held-out eval</button>
+</div>
+
+<div id="out"></div>
+<p class="note">Sample data only: every account, note and amount is invented. The live Claude pass runs only from the Python command line, with a key from your own environment, so no key ever sits in a web page.</p>
+</main>
+<script src="check.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
+let rules, deals, heldout;
+function run() {
+  const s = summarize(deals, placeAll(deals, $("mode").value, rules), rules);
+  const segs = Object.keys(s.win_rate), bands = rules.size_bands.map((b) => b[2]);
+  $("out").innerHTML = `<h2>Where the ${s.losses} losses went</h2>
+    <p class="mono">Rules ${s.stages.rules} / similarity ${s.stages.similar} / person ${s.stages.person}</p>
+    <h2>Loss themes</h2><table><tr><th>Theme</th><th>Deals</th><th>Claim</th>${segs.map((x) => `<th>${x}</th>`).join("")}${bands.map((x) => `<th>${x}</th>`).join("")}</tr>
+    ${s.themes.map((t) => `<tr><td>${esc(t.theme)}</td><td class="num">${t.deals}</td><td class="${t.status === "UNSURE" ? "unsure" : ""}">${t.status}</td>
+      ${segs.map((x) => `<td class="num">${t.by_segment[x]}</td>`).join("")}${bands.map((x) => `<td class="num">${t.by_size[x]}</td>`).join("")}</tr>`).join("")}</table>
+    <p>Win rate by segment: ${segs.map((x) => `${x} ${s.win_rate[x]}`).join(", ")}.</p>
+    <h2>Waiting for a person</h2><table><tr><th>Deal</th><th>Why</th><th>Note</th></tr>
+    ${s.person_queue.map((p) => `<tr><td class="mono">${p.id}</td><td>${esc(p.why)}</td><td>${esc(p.note)}</td></tr>`).join("")}</table>`;
+}
+function runEval() {
+  const e = evaluate(heldout, $("mode").value, deals, rules);
+  $("out").innerHTML = `<h2>Held-out eval</h2><div class="verdict">${e.agree} of ${e.total - e.person}</div>
+    <p>placed notes agreed with the sample label. Rules placed ${e.rules.placed} (${e.rules.agree} agree), similarity placed ${e.similar.placed} (${e.similar.agree} agree), ${e.person} of ${e.total} went to a person.</p>
+    ${e.misses.length ? `<table><tr><th>Note</th><th>Label</th><th>Got</th></tr>${e.misses.map((m) => `<tr><td>${m.id}</td><td>${esc(m.label)}</td><td>${esc(m.got)}</td></tr>`).join("")}</table>` : "<p>No wrong placements.</p>"}`;
+}
+(async () => {
+  const get = (f) => fetch(f).then((r) => r.json());
+  [rules, deals, heldout] = await Promise.all([get("rules.json"), get("examples/deals.json").then((d) => d.deals), get("eval/heldout.json")]);
+  run();
+})();
+$("run").onclick = run; $("eval").onclick = runEval; $("mode").onchange = run;
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "feature": "Deskmere Recap (made up): summarizes a support ticket for the agent who picks it up",
+  "max_words": 30,
+  "criteria": [
+    "Covers every key fact (each fact lists the phrases that count)",
+    "Adds no number that isn't in the ticket",
+    "Stays within the word limit"
+  ],
+  "confidence_z": 1.96,
+  "significance": 0.05,
+  "min_kappa": 0.6
+}

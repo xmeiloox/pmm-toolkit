@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ROI case builder | Mei Loo</title>
+  <style>
+    /* Spec sheet look: white sheet, ink rules, one cobalt signal. Same variables as Mei's site.css. */
+    @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap");
+    :root { color-scheme: light dark; --bg: light-dark(#ffffff, #0f1316); --plate: light-dark(#eef1f4, #191f23);
+      --ink: light-dark(#14181a, #e9eceb); --mute: light-dark(#566065, #9aa4a8); --line: light-dark(#b4bbbd, #3a4245);
+      --sig: light-dark(#2446b5, #8ea6ff); --sigsoft: light-dark(#dfe5f6, #1e2a4d); --on-sig: light-dark(#ffffff, #0f1316); --radius: 0px;
+      --sans: "IBM Plex Sans", Arial, sans-serif; --head: "IBM Plex Sans Condensed", "Arial Narrow", sans-serif;
+      --mono: "IBM Plex Mono", "Courier New", monospace; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); }
+    main { max-width: 980px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { border-top: 3px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 10px 0 14px; margin-bottom: 24px; }
+    .code { font: 500 12px var(--mono); color: var(--mute); letter-spacing: .06em; }
+    h1, h2 { font-family: var(--head); font-weight: 600; margin: 4px 0; line-height: 1.15; }
+    h1 { font-size: 30px; } h2 { font-size: 19px; margin-top: 28px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+    p.lede, .mute { color: var(--mute); }
+    table { border-collapse: collapse; width: 100%; font-size: 13.5px; margin: 8px 0; }
+    th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font: 500 11.5px var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--mute); border-bottom: 1px solid var(--ink); }
+    td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+    .verdict { font: 600 12px var(--mono); padding: 1px 6px; border: 1px solid var(--ink); white-space: nowrap; }
+    .verdict.flag { background: var(--sig); border-color: var(--sig); color: var(--on-sig); }
+    label { display: block; font: 500 11.5px var(--mono); color: var(--mute); text-transform: uppercase; margin-top: 8px; }
+    input, select, textarea { font: 14px var(--sans); color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius); padding: 5px 7px; width: 100%; background: var(--bg); }
+    textarea { min-height: 220px; font-family: var(--mono); font-size: 13px; }
+    button { font: 600 13px var(--head); background: var(--ink); color: var(--bg); border: 0; padding: 7px 14px; border-radius: var(--radius); cursor: pointer; margin-top: 10px; }
+    button:hover { background: var(--sig); }
+    :focus-visible { outline: 2px solid var(--sig); outline-offset: 2px; }
+    td select { width: auto; min-width: 110px; }
+    .reasons { font: 12px/1.45 var(--mono); white-space: nowrap; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0 14px; }
+    .panel { border: 1px solid var(--line); padding: 12px 14px; margin: 10px 0; background: var(--plate); }
+    a { color: inherit; text-decoration-color: var(--sig); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+    a:hover { color: var(--sig); }
+    footer { margin-top: 40px; border-top: 1px solid var(--ink); padding-top: 8px; font-size: 12.5px; color: var(--mute); }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="code">RC-01 / VERTICAL SAAS AND ENTERPRISE / SAMPLE DATA</div>
+    <h1>ROI case builder</h1>
+    <p class="lede">A rep fills in a buyer's numbers with a low, expected and high value and a source for each. It builds three scenarios, payback and a sensitivity table, and refuses to print one headline number when the range is too wide or a number has no source.</p>
+  </header>
+
+  <h2><span class="code">RC-02</span> Inputs</h2>
+  <label>Start from a sample buyer</label>
+  <select id="example">
+    <option value="examples/fernhollow-veterinary.json">Fernhollow Veterinary (sourced, narrow range)</option>
+    <option value="examples/sorrelbrook-pet-hospital.json">Sorrelbrook Pet Hospital (three inputs without a source)</option>
+    <option value="examples/willowmarch-animal-clinic.json">Willowmarch Animal Clinic (wide ranges)</option>
+  </select>
+  <table id="inputs"><thead><tr><th>Input</th><th class="n">Low</th><th class="n">Expected</th><th class="n">High</th><th>Source</th></tr></thead><tbody></tbody></table>
+  <button id="build">Build the case</button>
+
+  <h2><span class="code">RC-03</span> Verdict</h2>
+  <div class="panel"><p id="verdict"></p><ul id="flags"></ul></div>
+
+  <h2><span class="code">RC-04</span> Scenarios</h2>
+  <table id="scen"></table>
+
+  <h2><span class="code">RC-05</span> What moves the answer most</h2>
+  <p class="mute">Each input moved from low to high with the rest at expected. Narrow the top rows first.</p>
+  <table id="sens"></table>
+
+  <footer>Pawvine Desk and every buyer here are made up. Same math as roi_case.py (roi.js). Formulas are listed in the README. <a href="https://github.com/xmeiloox/pmm-toolkit/tree/main/roi-case-builder">Source</a></footer>
+</main>
+<script src="roi.js"></script>
+<script>
+let model, current;
+const esc = (s) => String(s).replace(/"/g, "&quot;");
+function showInputs(c) {
+  current = c;
+  document.querySelector("#inputs tbody").innerHTML = Object.entries(c.inputs).map(([k, i]) =>
+    `<tr><td>${model.labels[k]}</td>` + ["low", "expected", "high"].map((w) => `<td><input type="number" step="any" data-k="${k}" data-w="${w}" value="${i[w]}"></td>`).join("") +
+    `<td><input data-k="${k}" data-w="source" value="${esc(i.source)}"></td></tr>`).join("");
+  build();
+}
+function build() {
+  document.querySelectorAll("#inputs input").forEach((el) => {
+    current.inputs[el.dataset.k][el.dataset.w] = el.dataset.w === "source" ? el.value : Number(el.value);
+  });
+  const r = buildCase(current, model);
+  document.getElementById("verdict").innerHTML = `<span class="verdict${r.verdict === "READY" ? "" : " flag"}">${r.verdict}</span> ${r.headline}`;
+  document.getElementById("flags").innerHTML = r.flags.map((f) => `<li>${f}</li>`).join("");
+  const s = r.scenarios, names = ["conservative", "expected", "best"];
+  const row = (label, f) => `<tr><td>${label}</td>${names.map((n) => `<td class="n">${f(s[n])}</td>`).join("")}</tr>`;
+  document.getElementById("scen").innerHTML = `<thead><tr><th></th><th class="n">Conservative</th><th class="n">Expected</th><th class="n">Best case</th></tr></thead><tbody>` +
+    row("Yearly benefit", (x) => money(x.benefit)) + row("First-year cost", (x) => money(x.cost)) + row("First-year net value", (x) => money(x.net)) +
+    row("Payback (months)", (x) => x.payback_months === null ? "never" : (Math.floor(x.payback_months * 10 + 0.5) / 10).toFixed(1)) + "</tbody>";
+  const top = r.sensitivity.length ? r.sensitivity[0].swing : 1;
+  document.getElementById("sens").innerHTML = "<thead><tr><th>Input</th><th class=\"n\">Swing</th><th>Share</th></tr></thead><tbody>" +
+    r.sensitivity.map((x) => `<tr><td>${model.labels[x.input]}</td><td class="n">${money(x.swing)}</td>` +
+      `<td><div style="height:8px;background:var(--sig);width:${(x.swing / top * 100).toFixed(0)}%"></div>${Math.round(x.share * 100)}%</td></tr>`).join("") + "</tbody>";
+}
+const load = (url) => fetch(url).then((r) => r.json()).then(showInputs);
+fetch("model.json").then((r) => r.json()).then((m) => { model = m; load(document.getElementById("example").value); });
+document.getElementById("example").onchange = (e) => load(e.target.value);
+document.getElementById("build").onclick = build;
+</script>
+</body>
+</html>

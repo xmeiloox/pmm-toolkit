@@ -1,0 +1,28 @@
+{
+  "note": "Character limits per store field, taken from the stores' published limits when this was built. Stores change these: check the store's own help pages and update this file.",
+  "stores": {
+    "apple": {"title": 30, "subtitle": 30, "keywords": 100, "promotional_text": 170, "description": 4000, "whats_new": 4000},
+    "google": {"title": 30, "short_description": 80, "full_description": 4000, "whats_new": 500}
+  },
+  "house_rules": {"screenshot_caption": 40},
+  "keyword_fields": {
+    "apple": ["title", "subtitle", "keywords"],
+    "google": ["title", "short_description", "full_description"]
+  },
+  "untranslated_min_length": 12,
+  "claim_patterns": ["#1\\b", "number one", "\\bbest\\b", "award[- ]winning", "clinically proven",
+                     "\\d+(\\.\\d+)? stars", "\\d+(\\.\\d+)?\\s?(million|m\\+?) (users|downloads)", "\\d+% of"],
+  "calendar": {"big_sizes": ["big"], "min_days_between_big_starts": 7, "update_window_days": 14, "review_buffer_days": 2},
+  "severity": {
+    "too_long": "BLOCK",
+    "caption_too_long": "FIX",
+    "keyword_duplicate": "FIX",
+    "keyword_in_title": "FIX",
+    "keyword_spaces": "FIX",
+    "keyword_missing": "FIX",
+    "untranslated": "FIX",
+    "claim_without_source": "BLOCK",
+    "big_events_collide": "FIX",
+    "event_without_store_update": "BLOCK"
+  }
+}

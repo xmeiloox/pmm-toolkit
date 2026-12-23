@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AF · Activation finder · Mei Loo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root { --bg:#fff; --ink:#14181a; --mute:#536068; --line:#b4bbbd; --sig:#2446b5;
+          --sans:"IBM Plex Sans",Arial,sans-serif; --head:"IBM Plex Sans Condensed","Arial Narrow",sans-serif; --mono:"IBM Plex Mono",monospace; }
+  body { background:var(--bg); color:var(--ink); font:15px/1.5 var(--sans); max-width:980px; margin:0 auto; padding:32px 20px; }
+  header { border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); padding:10px 0; display:flex; gap:16px; align-items:baseline; }
+  .code { font:500 13px var(--mono); color:var(--sig); }
+  h1 { font:600 28px var(--head); margin:0; }
+  p.lede { color:var(--mute); margin:12px 0 20px; }
+  .bar { display:flex; flex-wrap:wrap; gap:12px; align-items:center; border-bottom:1px solid var(--line); padding-bottom:12px; font:13px var(--mono); }
+  button { font:500 13px var(--mono); background:var(--bg); color:var(--ink); border:1px solid var(--ink); padding:6px 12px; cursor:pointer; }
+  button:hover { color:var(--sig); border-color:var(--sig); }
+  table { width:100%; border-collapse:collapse; margin-top:16px; font-size:14px; }
+  th { font:500 12px var(--mono); text-transform:uppercase; color:var(--mute); text-align:left; border-bottom:1px solid var(--ink); padding:6px 8px; }
+  td { border-bottom:1px solid var(--line); padding:6px 8px; font-variant-numeric:tabular-nums; }
+  td.v { font:500 12px var(--mono); }
+  td.v.hit { color:var(--sig); }
+  .note { font-size:13px; color:var(--mute); border-left:2px solid var(--sig); padding-left:10px; margin-top:16px; }
+  /* Phones: wide tables scroll inside themselves, never the page. */
+  input[type=file] { max-width:100%; }
+  @media (max-width:640px) { table { display:block; overflow-x:auto; } }
+</style>
+</head>
+<body>
+<header><span class="code">AF</span><h1>Activation finder</h1></header>
+<p class="lede">Which first-week actions separate users still active at day 30 from users who left? Tested on 70% of signups, checked on the other 30%, with a warning when an action only marks people who were already engaged. Sample data for a made-up app.</p>
+<div class="bar"><button id="sample">Run on the sample (made-up accounts)</button><label>or your CSV (user_id,day,event) <input type="file" id="file" accept=".csv"></label><span id="status"></span></div>
+<table id="out"></table>
+<p class="note">These are correlations. An aha candidate is the next thing to test with an experiment, not a proven cause.</p>
+<script src="demo.js"></script>
+<script>
+  let config;
+  const pct = x => x === null ? "n/a" : (x * 100).toFixed(1);
+  function show(text) {
+    const r = analyzeCsv(text, config);
+    document.getElementById("status").textContent = `${r.users} users, ${r.train_users} train, ${r.test_users} held out`;
+    document.getElementById("out").innerHTML = "<tr><th>Verdict</th><th>Action</th><th>Reach %</th><th>Lift</th><th>Train gap pts</th><th>Held-out gap pts</th><th>Same-activity gap pts</th></tr>" +
+      r.results.map(x => `<tr><td class="v ${x.verdict === "AHA CANDIDATE" ? "hit" : ""}">${x.verdict}</td><td>${x.action}</td><td>${pct(x.reach)}</td>` +
+        `<td>${x.lift ? x.lift.toFixed(2) + "x" : "n/a"}</td><td>${pct(x.train_diff)}</td><td>${pct(x.test_diff)}</td><td>${pct(x.adjusted_diff)}</td></tr>`).join("");
+  }
+  fetch("config.json").then(r => r.json()).then(c => { config = c; });
+  document.getElementById("sample").onclick = () => fetch("examples/events.csv").then(r => r.text()).then(show);
+  document.getElementById("file").onchange = e => e.target.files[0].text().then(show);
+</script>
+</body>
+</html>

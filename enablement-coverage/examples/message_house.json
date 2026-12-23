@@ -1,0 +1,49 @@
+{
+  "product": "Trackvale AP (sample product)",
+  "value_props": [
+    {"id": "VP1", "text": "Close the books in days, not weeks",
+     "phrases": ["close faster", "faster close", "close in days", "month end close", "close the books", "close the month"]},
+    {"id": "VP2", "text": "Catch duplicate and wrong invoices before they are paid",
+     "phrases": ["duplicate invoice", "duplicate invoices", "duplicate payment", "duplicate payments", "paying twice", "pay twice", "wrong invoice", "catch errors"]},
+    {"id": "VP3", "text": "Works inside the ERP you already run",
+     "phrases": ["your erp", "existing erp", "syncs with", "no rip and replace", "inside your erp", "stays in your erp"]},
+    {"id": "VP4", "text": "An audit trail your auditors accept",
+     "phrases": ["audit trail", "auditors", "audit ready", "every approval is logged"]}
+  ],
+  "proof_points": [
+    {"id": "PP1", "claim": "Customers close 4 days faster on average", "supports": "VP1",
+     "source": "Sample customer survey, 212 finance teams", "age_days": 197, "max_age_days": 365,
+     "phrases": ["4 days faster", "four days faster"]},
+    {"id": "PP2", "claim": "Caught $2.1M in duplicate payments for customers last year", "supports": "VP2",
+     "source": "Sample product data", "age_days": 774, "max_age_days": 365,
+     "phrases": ["2.1 million", "$2.1m", "2.1m"]},
+    {"id": "PP3", "claim": "9 of 10 customers are live within 30 days", "supports": "VP3",
+     "source": "Sample onboarding records", "age_days": 456, "max_age_days": 365,
+     "phrases": ["live within 30 days", "live in 30 days", "9 out of 10", "nine out of ten"]},
+    {"id": "PP4", "claim": "SOC 2 Type II report, renewed every year", "supports": null,
+     "source": "Sample audit report", "age_days": 289, "max_age_days": 365,
+     "phrases": ["soc 2", "soc2"]}
+  ],
+  "objections": [
+    {"id": "OB1", "objection": "It costs too much",
+     "phrases": ["too expensive", "costs too much", "cost too much", "pricey", "over budget", "out of our budget", "price is high", "price is steep"],
+     "answer": "Compare it with what duplicate payments and late fees cost you now. Most teams cover the license with the errors it catches in the first quarter.",
+     "answer_phrases": ["duplicate payments", "late fees", "pays for itself", "first quarter"]},
+    {"id": "OB2", "objection": "We tried automation before and it failed",
+     "phrases": ["tried this before", "tried automation", "last tool", "burned before", "got burned", "didn't work for us"],
+     "answer": "Ask what broke last time. Trackvale starts with one entity and a pilot, so you see it work on your own invoices before rolling out.",
+     "answer_phrases": ["what broke", "pilot", "one entity", "your own invoices"]},
+    {"id": "OB3", "objection": "Our ERP is too customized",
+     "phrases": ["customized", "custom fields", "heavily customized", "custom setup"],
+     "answer": "Custom fields map in setup and stay in your ERP. Nothing in your chart of accounts has to change.",
+     "answer_phrases": ["custom fields map", "map in setup", "chart of accounts", "stay in your erp"]},
+    {"id": "OB4", "objection": "Security review will take forever",
+     "phrases": ["security review", "infosec", "security team", "security questionnaire"],
+     "answer": "We send the SOC 2 Type II report and a filled questionnaire up front, which usually cuts review to two weeks.",
+     "answer_phrases": ["soc 2", "questionnaire", "two weeks"]},
+    {"id": "OB5", "objection": "It's our busy season, not a good time",
+     "phrases": ["busy season", "bad timing", "not a good time", "after year end"],
+     "answer": "Start the pilot after close so it's ready before the next busy period. Setup takes about three hours of your team's time.",
+     "answer_phrases": ["after close", "three hours", "before the next"]}
+  ]
+}

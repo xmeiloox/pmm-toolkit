@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LJ · Lifecycle journey check · Mei Loo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root { --bg:#fff; --ink:#14181a; --mute:#536068; --line:#b4bbbd; --sig:#2446b5;
+          --sans:"IBM Plex Sans",Arial,sans-serif; --head:"IBM Plex Sans Condensed","Arial Narrow",sans-serif; --mono:"IBM Plex Mono",monospace; }
+  body { background:var(--bg); color:var(--ink); font:15px/1.5 var(--sans); max-width:980px; margin:0 auto; padding:32px 20px; }
+  header { border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); padding:10px 0; display:flex; gap:16px; align-items:baseline; }
+  .code { font:500 13px var(--mono); color:var(--sig); }
+  h1 { font:600 28px var(--head); margin:0; }
+  p.lede { color:var(--mute); margin:12px 0 20px; }
+  .bar { display:flex; flex-wrap:wrap; gap:12px; align-items:center; border-bottom:1px solid var(--line); padding-bottom:12px; font:13px var(--mono); }
+  button { font:500 13px var(--mono); background:var(--bg); color:var(--ink); border:1px solid var(--ink); padding:6px 12px; cursor:pointer; }
+  button:hover { color:var(--sig); border-color:var(--sig); }
+  table { width:100%; border-collapse:collapse; margin-top:16px; font-size:14px; }
+  th { font:500 12px var(--mono); text-transform:uppercase; color:var(--mute); text-align:left; border-bottom:1px solid var(--ink); padding:6px 8px; }
+  td { border-bottom:1px solid var(--line); padding:6px 8px; font-variant-numeric:tabular-nums; }
+  td.v { font:500 12px var(--mono); }
+  td.v.hit { color:var(--sig); }
+  .note { font-size:13px; color:var(--mute); border-left:2px solid var(--sig); padding-left:10px; margin-top:16px; }
+  /* Phones: wide tables scroll inside themselves, never the page. */
+  input[type=file] { max-width:100%; }
+  @media (max-width:640px) { table { display:block; overflow-x:auto; } }
+</style>
+</head>
+<body>
+<header><span class="code">LJ</span><h1>Lifecycle journey check</h1></header>
+<p class="lede">Replays a lifecycle program over an event log: who gets each message, who gets two messages too close together, who is told to do something they already did, where the journey ends with nowhere to go, and whether each message beats its holdout. Sample program and 2,000 sample users for a made-up app.</p>
+<div class="bar"><button id="sample">Run on sample</button><label>program JSON <input type="file" id="prog" accept=".json"></label><label>events CSV <input type="file" id="file" accept=".csv"></label></div>
+<p id="status" class="note"></p>
+<table id="out"></table>
+<p class="note">Verdicts: KEEP beats its holdout. FIX has a setup problem. CUT can't clear the lift bar. UNSURE needs more users or never fires.</p>
+<script src="check.js"></script>
+<script>
+  let program, csv;
+  const pts = x => x === null ? "n/a" : (x >= 0 ? "+" : "") + (x * 100).toFixed(1);
+  function show() {
+    if (!program || !csv) return;
+    const r = checkJourney(program, csv);
+    document.getElementById("status").innerHTML = `${r.users} users. ${r.users_crowded} got two messages inside the ${program.quiet_hours}-hour quiet window.` +
+      r.dead_ends.map(d => `<br>Dead end after ${d.after}: ${d.users} users did ${d.goal} and the program has nothing next.`).join("");
+    document.getElementById("out").innerHTML = "<tr><th>Verdict</th><th>Message</th><th>Sent</th><th>Held out</th><th>Lift pts</th><th>95% range</th><th>Why</th></tr>" +
+      r.messages.map(m => `<tr><td class="v ${m.verdict === "KEEP" ? "" : "hit"}">${m.verdict}</td><td>${m.id}</td><td>${m.sent}</td><td>${m.held}</td>` +
+        `<td>${pts(m.lift)}</td><td>${m.low === null ? "" : pts(m.low) + " to " + pts(m.high)}</td><td>${m.why.join("; ")}</td></tr>`).join("");
+  }
+  document.getElementById("sample").onclick = () => Promise.all([fetch("examples/program.json").then(r => r.json()), fetch("examples/events.csv").then(r => r.text())])
+    .then(([p, c]) => { program = p; csv = c; show(); });
+  document.getElementById("prog").onchange = e => e.target.files[0].text().then(t => { program = JSON.parse(t); show(); });
+  document.getElementById("file").onchange = e => e.target.files[0].text().then(t => { csv = t; show(); });
+</script>
+</body>
+</html>

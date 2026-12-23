@@ -1,0 +1,30 @@
+{
+  "_note": "Settings for the ROI case. Inputs and their sources live in each file in examples/. The formulas are in roi_case.py and roi.js and are listed in the README.",
+  "product": "Pawvine Desk (made-up appointment scheduling and reminder software for veterinary clinic groups)",
+  "max_range_ratio": 1.5,
+  "max_payback_months_for_headline": 24,
+  "weak_sources": [
+    "",
+    "assumed",
+    "tbd",
+    "guess",
+    "rep estimate"
+  ],
+  "labels": {
+    "locations": "Locations",
+    "front_desk_staff": "Front desk staff (total)",
+    "loaded_hourly_cost": "Loaded cost per staff hour ($)",
+    "hours_per_week_booking": "Hours per staff per week on booking calls",
+    "time_saved_pct": "Share of that time saved",
+    "appointments_per_month": "Appointments per location per month",
+    "no_show_rate": "Share of appointments missed today",
+    "no_show_reduction_pct": "Share of no-shows prevented",
+    "rebook_cost_per_no_show": "Staff cost to follow up one no-show ($)",
+    "unfilled_share": "Share of missed visits never rebooked",
+    "avg_visit_value": "Average visit value ($)",
+    "tools_replaced_per_month": "Current tools replaced ($ per month)",
+    "price_per_location_month": "Price per location per month ($)",
+    "implementation_one_time": "Implementation fee ($, one time)",
+    "training_hours_per_staff": "Training hours per staff (one time)"
+  }
+}

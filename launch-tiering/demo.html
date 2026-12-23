@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch tiering: a quarter on one page</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root { --bg: #ffffff; --plate: #f4f5f6; --ink: #14181a; --mute: #536068; --line: #b4bbbd; --sig: #2446b5;
+          --sans: "IBM Plex Sans", Arial, sans-serif; --head: "IBM Plex Sans Condensed", Arial, sans-serif; --mono: "IBM Plex Mono", monospace; }
+  body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); max-width: 1100px; margin: 0 auto; padding: 24px; }
+  h1, h2 { font-family: var(--head); font-weight: 600; margin: 24px 0 8px; }
+  h1 { border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+  .sheet, .mono { font-family: var(--mono); font-size: 13px; }
+  .sheet { color: var(--sig); }
+  .note { color: var(--mute); font-size: 14px; }
+  .week { display: grid; grid-template-columns: 110px 1fr; border-top: 1px solid var(--line); min-height: 38px; }
+  .week .date { font-family: var(--mono); font-size: 12px; padding: 8px 0; }
+  .week .lane { display: flex; flex-wrap: wrap; gap: 6px; padding: 6px 0; align-items: center; }
+  .week.blackout .lane { background: repeating-linear-gradient(135deg, var(--plate) 0 6px, var(--bg) 6px 12px); }
+  .bo { font-family: var(--mono); font-size: 11px; color: var(--mute); }
+  .launch { font: 13px var(--sans); padding: 2px 8px; border: 1px solid var(--ink); cursor: pointer; background: var(--bg); color: var(--ink); }
+  .t1 { background: var(--ink); color: var(--bg); }
+  .t2 { border-width: 2px; }
+  .t3 { border-style: dotted; color: var(--mute); }
+  .flagged { outline: 3px solid var(--sig); outline-offset: 1px; }
+  .flag { color: var(--sig); }
+  .legend span { margin-right: 16px; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  td, th { border-top: 1px solid var(--line); padding: 5px 8px; text-align: left; vertical-align: top; }
+  textarea { width: 100%; height: 220px; font: 12px var(--mono); border: 1px solid var(--line); }
+  button { font: 14px var(--sans); border: 1px solid var(--ink); background: var(--ink); color: var(--bg); padding: 6px 12px; cursor: pointer; }
+  @media (max-width: 760px) { .cols { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="sheet">LT · LAUNCH TIERING · SAMPLE DATA</div>
+<h1>A quarter of launches, tiered and checked for collisions</h1>
+<p class="note">Thirteen made-up launches for Deskmere across one quarter. Same rules and code as <span class="mono">launch_tiering.py</span>. Click a launch for its score and who signs off on what. Edit the rules or launches below and run again.</p>
+<p class="legend note"><span class="launch t1">Tier 1</span> <span class="launch t2">Tier 2</span> <span class="launch t3">Tier 3</span> <span class="launch flagged">Flagged</span> Striped weeks hold a blackout window.</p>
+<p class="mono" id="totals"></p>
+<div id="calendar"></div>
+<h2 id="detail-title">Pick a launch</h2>
+<div id="detail" class="note">The flags, score and owner checklist show here.</div>
+<h2>Edit and run again</h2>
+<div class="cols">
+  <div><span class="mono">rules.json</span><textarea id="rules"></textarea></div>
+  <div><span class="mono">launches</span><textarea id="launches"></textarea></div>
+</div>
+<p><button id="rerun">Run again</button> <span class="note flag" id="err"></span></p>
+<script src="check.js"></script>
+<script>
+  const esc = (t) => String(t).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
+  let signoffs = {}, result;
+  function draw(data, rules) {
+    result = plan(data, rules, signoffs);
+    const byId = Object.fromEntries(result.launches.map((l) => [l.id, l]));
+    const c = result.tier_counts;
+    document.getElementById("totals").textContent =
+      `${result.launches.length} launches · ${c["1"]} tier 1 · ${c["2"]} tier 2 · ${c["3"]} tier 3 · ${result.flag_count} flags on ${result.flagged.length} launches`;
+    document.getElementById("calendar").innerHTML = result.weeks.map((w) => `
+      <div class="week ${w.blackouts.length ? "blackout" : ""}"><div class="date">${w.week_of}</div><div class="lane">
+      ${w.launches.map((i) => { const l = byId[i];
+        return `<button class="launch t${l.tier} ${l.flags.length ? "flagged" : ""}" data-id="${i}">${i} ${esc(l.name)}</button>`; }).join("")}
+      ${w.blackouts.map((b) => `<span class="bo">${esc(b)}</span>`).join("")}</div></div>`).join("");
+    for (const b of document.querySelectorAll(".launch[data-id]")) b.onclick = () => show(byId[b.dataset.id]);
+  }
+  function show(l) {
+    document.getElementById("detail-title").textContent = `${l.id} ${l.name}: tier ${l.tier}, ${l.status}`;
+    const flags = l.flags.map((f) => `<li class="flag">${esc(f)}</li>`).join("") || "<li>No flags</li>";
+    const rows = l.checklist.map((i) => `<tr><td>${i.signed ? "Signed" : "Open"}</td><td>${esc(i.task)}</td><td>${esc(i.does)}</td><td>${esc(i.signs)}</td></tr>`).join("");
+    document.getElementById("detail").innerHTML = `<p class="mono">${l.date} · score ${l.score}: ${esc(l.why.join(", "))}</p>
+      <ul>${flags}</ul><table><thead><tr><th>Sign-off</th><th>Task</th><th>Does it</th><th>Signs off</th></tr></thead><tbody>${rows}</tbody></table>`;
+  }
+  async function start() {
+    const get = async (f) => (await fetch(f)).json();
+    const rules = await get("rules.json"), data = await get("examples/sample-quarter.json");
+    signoffs = await get("examples/signoffs.json");
+    document.getElementById("rules").value = JSON.stringify(rules, null, 1);
+    document.getElementById("launches").value = JSON.stringify(data, null, 1);
+    draw(data, rules);
+  }
+  document.getElementById("rerun").onclick = () => {
+    try {
+      draw(JSON.parse(document.getElementById("launches").value), JSON.parse(document.getElementById("rules").value));
+      document.getElementById("err").textContent = "";
+    } catch (e) { document.getElementById("err").textContent = "Couldn't run: " + e.message; }
+  };
+  start();
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "note": "Sample data. The same made-up battlecard after a person worked the fix list. JSON format.",
+  "competitor": "Trackvale",
+  "claims": [
+    {"id": "C1", "text": "Trackvale Pro costs $39 a month.", "source": "trackvale.example/pricing", "date": "5 days ago", "check": {"kind": "price", "plan": "Pro", "value": 39}},
+    {"id": "C2", "text": "Trackvale Basic caps you at 10 seats.", "source": "trackvale.example/pricing", "date": "5 days ago", "check": {"kind": "limit", "plan": "Basic", "limit": "seats", "value": 10}},
+    {"id": "C3", "text": "Trackvale Enterprise costs $99 a month.", "source": "trackvale.example/pricing", "date": "5 days ago", "check": {"kind": "price", "plan": "Enterprise", "value": 99}},
+    {"id": "C4", "text": "Trackvale Basic has no SSO.", "source": "trackvale.example/pricing", "date": "5 days ago", "check": {"kind": "feature", "plan": "Basic", "feature": "sso", "value": false}},
+    {"id": "C5", "text": "Trackvale Pro caps you at 50 seats.", "source": "trackvale.example/pricing", "date": "5 days ago", "check": {"kind": "limit", "plan": "Pro", "limit": "seats", "value": 50}},
+    {"id": "C6", "text": "Three of five agencies we interviewed took over four weeks to go live on Trackvale.", "source": "win/loss interviews, latest round", "date": "15 days ago"},
+    {"id": "C8", "text": "Trackvale has no audit log below Enterprise.", "source": "trackvale.example/pricing", "date": "5 days ago", "check": {"kind": "feature", "plan": "Pro", "feature": "audit log", "value": false}},
+    {"id": "C9", "text": "Four agency deals last quarter picked Planmoor over Trackvale for the mobile app.", "source": "win/loss interviews, latest round", "date": "15 days ago"},
+    {"id": "C12", "text": "Trackvale offers data residency only on Enterprise.", "source": "trackvale.example/pricing", "date": "5 days ago", "check": {"kind": "feature", "plan": "Enterprise", "feature": "data residency", "value": true}},
+    {"id": "C13", "text": "Planmoor customers go live in under a week on average.", "source": "Planmoor onboarding data, last six months", "date": "19 days ago"},
+    {"id": "C15", "text": "Planmoor Business includes SSO and audit log at $99, the same price as Trackvale Enterprise.", "source": "Planmoor pricing page; trackvale.example/pricing", "date": "5 days ago"}
+  ],
+  "themes": [
+    {"name": "Live in days, not weeks", "proof": ["C13", "C6"]},
+    {"name": "Built for agencies", "proof": ["C9"]},
+    {"name": "Security without the enterprise price", "proof": ["C15", "C4"]},
+    {"name": "Price you can predict", "proof": ["C1", "C3"]}
+  ]
+}

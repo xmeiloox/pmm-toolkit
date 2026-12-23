@@ -1,0 +1,43 @@
+{
+  "user_facing_types": ["added", "changed", "fixed", "deprecated", "removed", "security"],
+  "section_for_type": {
+    "added": "New", "changed": "Changes", "fixed": "Fixes",
+    "deprecated": "Deprecations", "removed": "Removed", "security": "Security"
+  },
+  "match": {"min_overlap": 0.5, "min_shared_words": 2},
+  "stopwords": ["a", "an", "the", "and", "or", "to", "of", "in", "on", "for", "from", "with", "by", "at", "as",
+    "is", "are", "be", "now", "no", "not", "your", "you", "we", "our", "it", "its", "this", "that", "so", "when",
+    "can", "will", "all", "every", "any", "one", "new", "longer", "per", "up", "into", "than", "more", "has", "have",
+    "get", "gets", "use", "uses", "instead", "also", "if", "only", "which", "there"],
+  "synonyms": {
+    "twice": "double", "duplicate": "double", "route": "endpoint", "routes": "endpoint", "call": "request",
+    "calls": "request", "receiver": "endpoint", "renamed": "rename", "replaced": "rename", "page": "page",
+    "removal": "remove", "removed": "remove", "retried": "retry", "retries": "retry", "supported": "accept",
+    "accepts": "accept", "takes": "accept"
+  },
+  "migration_words": ["migrate", "migration", "update your", "change your", "replace", "switch to",
+    "upgrade", "search your code", "before upgrading"],
+  "placeholders": ["TODO", "TBD", "XXX"],
+  "severity": {
+    "invented": "BLOCK",
+    "unknown_ref": "BLOCK",
+    "breaking_not_called_out": "BLOCK",
+    "breaking_no_migration": "BLOCK",
+    "code_does_not_parse": "BLOCK",
+    "version_mismatch": "BLOCK",
+    "placeholder": "BLOCK",
+    "missing": "FIX"
+  },
+  "glossary": {
+    "double-sends": "sends twice",
+    "502 from receiver": "a 502 from your endpoint",
+    "skipped last page": "skipped the last page of results",
+    "scheduled for removal in": "will be removed in"
+  },
+  "llm": {
+    "env_key": "ANTHROPIC_API_KEY",
+    "env_model": "RELEASE_NOTES_MODEL",
+    "default_model": "claude-sonnet-5-6",
+    "max_tokens": 1200
+  }
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Battlecard check: live demo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root { --bg:#ffffff; --plate:#f3f4f5; --ink:#14181a; --mute:#536068; --line:#b4bbbd; --sig:#2446b5;
+    --sans:"IBM Plex Sans",Arial,sans-serif; --head:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;
+    --mono:"IBM Plex Mono","Courier New",monospace; }
+  * { box-sizing:border-box; border-radius:0; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 var(--sans); }
+  main { max-width:980px; margin:0 auto; padding:32px 24px 64px; }
+  header { border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); padding:10px 0; display:flex; gap:16px; align-items:baseline; }
+  .code { font:500 13px var(--mono); color:var(--sig); letter-spacing:.06em; }
+  h1 { font:600 30px/1.1 var(--head); margin:0; }
+  h2 { font:600 17px var(--head); text-transform:uppercase; letter-spacing:.05em; border-bottom:1px solid var(--line); padding-bottom:4px; margin:28px 0 10px; }
+  p.lede { color:var(--mute); margin:12px 0 0; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:16px 0; }
+  button, select { font:500 14px var(--sans); background:var(--bg); color:var(--ink); border:1px solid var(--ink); padding:6px 12px; cursor:pointer; }
+  button.go { background:var(--ink); color:var(--bg); }
+  button:hover { border-color:var(--sig); color:var(--sig); }
+  button.go:hover { background:var(--sig); color:#fff; }
+  textarea { width:100%; height:220px; font:13px/1.4 var(--mono); border:1px solid var(--line); padding:8px; color:var(--ink); }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font:600 12px var(--mono); text-transform:uppercase; color:var(--mute); border-bottom:1px solid var(--ink); }
+  td.num { font-family:var(--mono); text-align:right; }
+  .verdict { font:700 40px var(--head); letter-spacing:.02em; }
+  .verdict.flag { color:var(--sig); }
+  ul.reasons { padding-left:18px; } ul.reasons li { margin:4px 0; }
+  .note { font-size:13px; color:var(--mute); border-left:2px solid var(--sig); padding-left:10px; margin-top:24px; }
+  .mono { font-family:var(--mono); font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+<header><span class="code">CI-01</span><h1>Battlecard check</h1></header>
+<p class="lede">Checks every claim on a battlecard for a source, its age and agreement with the competitor's own pricing page, then scores freshness and lists fixes. It never rewrites a claim. A person decides what changes.</p>
+
+<div class="bar">
+  <select id="card">
+    <option value="examples/trackvale.md">Sample card with planted problems (Markdown)</option>
+    <option value="examples/trackvale-fixed.json">Same card after the fixes (JSON)</option>
+  </select>
+  <label class="mono">Review: days after the pricing page was saved <input id="today" type="number" min="0" step="1" value="5" style="width:6em"></label>
+  <button class="go" id="run">Run the check</button>
+</div>
+<style>details{display:none!important}</style><details><summary class="mono">Edit the battlecard</summary><textarea id="text" spellcheck="false"></textarea></details>
+
+<div id="out"></div>
+<p class="note">Sample data only: Planmoor, Trackvale and every claim are invented. The competitor pricing page is a made-up saved copy.</p>
+</main>
+<script src="check.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
+let rules, snapshot, key;
+async function fetchCard() { $("text").value = await fetch($("card").value).then((r) => r.text()); }
+function run() {
+  let r;
+  const text = $("text").value;
+  const today = dayNumber(snapshot.captured) + (Number($("today").value) || 0);
+  try { r = checkCard(loadCard(text, text.trim().startsWith("{")), snapshot, today, rules); }
+  catch (e) { $("out").innerHTML = "<p>Can't read that card: " + esc(e.message) + "</p>"; return; }
+  const planted = $("card").value.endsWith(".md") && today === key.today ? scorePlanted(r, key) : null;
+  $("out").innerHTML = `<h2>Verdict</h2><div class="verdict ${r.verdict === "SHIP" ? "" : "flag"}">${r.verdict}</div>
+    <p><span class="mono">Freshness ${r.score}/100</span>: ${r.good} of ${r.claims} claims sourced, dated, fresh and uncontradicted. Snapshot is ${r.snapshot_age} days old.</p>
+    ${planted ? `<p class="mono">Planted problems caught: ${planted.caught} of ${planted.planted}, ${planted.false_alarms} false alarms.</p>` : ""}
+    <h2>Fix list for a person to review</h2>
+    ${r.issues.length ? `<table><tr><th>Problem</th><th>Item</th><th>Detail</th><th>Suggested fix</th></tr>${r.issues.map((i) =>
+      `<tr><td class="mono">${esc(i.kind)}</td><td>${esc(i.id)}</td><td>${esc(i.detail)}</td><td>${esc(i.action)}</td></tr>`).join("")}</table>` : "<p>Nothing to fix.</p>"}`;
+}
+(async () => {
+  [rules, snapshot, key] = await Promise.all(["rules.json", "examples/snapshots/trackvale.json", "tests/planted.json"].map((f) => fetch(f).then((r) => r.json())));
+  await fetchCard(); run();
+})();
+$("card").onchange = () => fetchCard().then(run);
+$("run").onclick = run;
+$("today").onchange = run;
+</script>
+<script>window.CLEAN={"rules": [["Snapshot is (\\d+) days old", "The saved pricing page is $1 days old"]]};(window.CLEAN.rules||[]).forEach(function(r){r[0]=new RegExp(r[0],"g")});</script><script src="clean.js"></script>
+</body>
+</html>

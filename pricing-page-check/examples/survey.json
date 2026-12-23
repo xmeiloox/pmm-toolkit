@@ -1,0 +1,3739 @@
+{
+ "note": "Sample data. Every respondent is made up.",
+ "responses": [
+  {
+   "id": "R001",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 1,
+    "projects": 2,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 8,
+    "cheap": 11,
+    "expensive": 17,
+    "too_expensive": 20
+   }
+  },
+  {
+   "id": "R002",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 5,
+    "projects": 4,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 7,
+    "cheap": 9,
+    "expensive": 17,
+    "too_expensive": 19
+   }
+  },
+  {
+   "id": "R003",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 1,
+    "projects": 5,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 17,
+    "cheap": 29,
+    "expensive": 40,
+    "too_expensive": 57
+   }
+  },
+  {
+   "id": "R004",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 1,
+    "projects": 2,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 18,
+    "cheap": 23,
+    "expensive": 37,
+    "too_expensive": 51
+   }
+  },
+  {
+   "id": "R005",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 4,
+    "projects": 11,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 8,
+    "cheap": 11,
+    "expensive": 18,
+    "too_expensive": 26
+   }
+  },
+  {
+   "id": "R006",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 1,
+    "projects": 6,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 10,
+    "cheap": 13,
+    "expensive": 23,
+    "too_expensive": 28
+   }
+  },
+  {
+   "id": "R007",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 1,
+    "projects": 9,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 12,
+    "cheap": 24,
+    "expensive": 34,
+    "too_expensive": 44
+   }
+  },
+  {
+   "id": "R008",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 4,
+    "projects": 12,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 8,
+    "cheap": 14,
+    "expensive": 22,
+    "too_expensive": 28
+   }
+  },
+  {
+   "id": "R009",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 4,
+    "projects": 6,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 6,
+    "cheap": 11,
+    "expensive": 16,
+    "too_expensive": 24
+   }
+  },
+  {
+   "id": "R010",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 3,
+    "projects": 10,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 23,
+    "cheap": 32,
+    "expensive": 40,
+    "too_expensive": 62
+   }
+  },
+  {
+   "id": "R011",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 4,
+    "projects": 10,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 13,
+    "cheap": 23,
+    "expensive": 32,
+    "too_expensive": 44
+   }
+  },
+  {
+   "id": "R012",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 2,
+    "projects": 12,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 16,
+    "cheap": 24,
+    "expensive": 34,
+    "too_expensive": 43
+   }
+  },
+  {
+   "id": "R013",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 4,
+    "projects": 3,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 17,
+    "cheap": 28,
+    "expensive": 42,
+    "too_expensive": 62
+   }
+  },
+  {
+   "id": "R014",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 1,
+    "projects": 7,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 9,
+    "cheap": 18,
+    "expensive": 25,
+    "too_expensive": 37
+   }
+  },
+  {
+   "id": "R015",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 3,
+    "projects": 11,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 6,
+    "cheap": 9,
+    "expensive": 14,
+    "too_expensive": 22
+   }
+  },
+  {
+   "id": "R016",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 3,
+    "projects": 6,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 18,
+    "cheap": 25,
+    "expensive": 41,
+    "too_expensive": 51
+   }
+  },
+  {
+   "id": "R017",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 2,
+    "projects": 6,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 13,
+    "cheap": 25,
+    "expensive": 37,
+    "too_expensive": 41
+   }
+  },
+  {
+   "id": "R018",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 5,
+    "projects": 10,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 6,
+    "cheap": 10,
+    "expensive": 14,
+    "too_expensive": 19
+   }
+  },
+  {
+   "id": "R019",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 1,
+    "projects": 9,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 20,
+    "cheap": 26,
+    "expensive": 37,
+    "too_expensive": 54
+   }
+  },
+  {
+   "id": "R020",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 2,
+    "projects": 12,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 19,
+    "cheap": 31,
+    "expensive": 45,
+    "too_expensive": 56
+   }
+  },
+  {
+   "id": "R021",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 1,
+    "projects": 12,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 12,
+    "cheap": 17,
+    "expensive": 23,
+    "too_expensive": 33
+   }
+  },
+  {
+   "id": "R022",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 5,
+    "projects": 6,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 13,
+    "cheap": 17,
+    "expensive": 25,
+    "too_expensive": 33
+   }
+  },
+  {
+   "id": "R023",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 1,
+    "projects": 4,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 12,
+    "cheap": 14,
+    "expensive": 23,
+    "too_expensive": 34
+   }
+  },
+  {
+   "id": "R024",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 4,
+    "projects": 11,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 10,
+    "cheap": 12,
+    "expensive": 16,
+    "too_expensive": 23
+   }
+  },
+  {
+   "id": "R025",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 1,
+    "projects": 8,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 9,
+    "cheap": 10,
+    "expensive": 15,
+    "too_expensive": 19
+   }
+  },
+  {
+   "id": "R026",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 2,
+    "projects": 8,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 15,
+    "cheap": 27,
+    "expensive": 41,
+    "too_expensive": 62
+   }
+  },
+  {
+   "id": "R027",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 1,
+    "projects": 8,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 16,
+    "cheap": 29,
+    "expensive": 39,
+    "too_expensive": 53
+   }
+  },
+  {
+   "id": "R028",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 2,
+    "projects": 6,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 11,
+    "cheap": 18,
+    "expensive": 29,
+    "too_expensive": 38
+   }
+  },
+  {
+   "id": "R029",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 5,
+    "projects": 6,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 10,
+    "cheap": 15,
+    "expensive": 24,
+    "too_expensive": 32
+   }
+  },
+  {
+   "id": "R030",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 3,
+    "projects": 3,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 5,
+    "cheap": 9,
+    "expensive": 15,
+    "too_expensive": 18
+   }
+  },
+  {
+   "id": "R031",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 5,
+    "projects": 9,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 21,
+    "cheap": 27,
+    "expensive": 44,
+    "too_expensive": 47
+   }
+  },
+  {
+   "id": "R032",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 3,
+    "projects": 6,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 18,
+    "cheap": 23,
+    "expensive": 40,
+    "too_expensive": 52
+   }
+  },
+  {
+   "id": "R033",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 4,
+    "projects": 9,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 18,
+    "cheap": 22,
+    "expensive": 31,
+    "too_expensive": 45
+   }
+  },
+  {
+   "id": "R034",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 1,
+    "projects": 4,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 17,
+    "cheap": 24,
+    "expensive": 36,
+    "too_expensive": 48
+   }
+  },
+  {
+   "id": "R035",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 4,
+    "projects": 6,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 7,
+    "cheap": 11,
+    "expensive": 15,
+    "too_expensive": 23
+   }
+  },
+  {
+   "id": "R036",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 4,
+    "projects": 10,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 10,
+    "cheap": 14,
+    "expensive": 22,
+    "too_expensive": 28
+   }
+  },
+  {
+   "id": "R037",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 1,
+    "projects": 5,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 10,
+    "cheap": 11,
+    "expensive": 18,
+    "too_expensive": 25
+   }
+  },
+  {
+   "id": "R038",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 5,
+    "projects": 8,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 8,
+    "cheap": 12,
+    "expensive": 17,
+    "too_expensive": 20
+   }
+  },
+  {
+   "id": "R039",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 4,
+    "projects": 11,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 9,
+    "cheap": 14,
+    "expensive": 22,
+    "too_expensive": 24
+   }
+  },
+  {
+   "id": "R040",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 2,
+    "projects": 7,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 11,
+    "cheap": 18,
+    "expensive": 27,
+    "too_expensive": 31
+   }
+  },
+  {
+   "id": "R041",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 3,
+    "projects": 8,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 19,
+    "cheap": 30,
+    "expensive": 44,
+    "too_expensive": 64
+   }
+  },
+  {
+   "id": "R042",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 4,
+    "projects": 10,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 12,
+    "cheap": 26,
+    "expensive": 38,
+    "too_expensive": 47
+   }
+  },
+  {
+   "id": "R043",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 4,
+    "projects": 9,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 6,
+    "cheap": 10,
+    "expensive": 16,
+    "too_expensive": 23
+   }
+  },
+  {
+   "id": "R044",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 4,
+    "projects": 12,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 12,
+    "cheap": 14,
+    "expensive": 21,
+    "too_expensive": 29
+   }
+  },
+  {
+   "id": "R045",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 2,
+    "projects": 11,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 18,
+    "cheap": 22,
+    "expensive": 37,
+    "too_expensive": 44
+   }
+  },
+  {
+   "id": "R046",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 4,
+    "projects": 4,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 11,
+    "cheap": 18,
+    "expensive": 27,
+    "too_expensive": 36
+   }
+  },
+  {
+   "id": "R047",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 3,
+    "projects": 8,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 10,
+    "cheap": 10,
+    "expensive": 15,
+    "too_expensive": 22
+   }
+  },
+  {
+   "id": "R048",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 4,
+    "projects": 11,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 21,
+    "cheap": 28,
+    "expensive": 41,
+    "too_expensive": 52
+   }
+  },
+  {
+   "id": "R049",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 4,
+    "projects": 11,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 16,
+    "cheap": 23,
+    "expensive": 40,
+    "too_expensive": 53
+   }
+  },
+  {
+   "id": "R050",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 3,
+    "projects": 5,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 20,
+    "cheap": 28,
+    "expensive": 43,
+    "too_expensive": 66
+   }
+  },
+  {
+   "id": "R051",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 4,
+    "projects": 12,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 17,
+    "cheap": 20,
+    "expensive": 34,
+    "too_expensive": 48
+   }
+  },
+  {
+   "id": "R052",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 2,
+    "projects": 11,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 10,
+    "cheap": 20,
+    "expensive": 31,
+    "too_expensive": 42
+   }
+  },
+  {
+   "id": "R053",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 4,
+    "projects": 9,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 21,
+    "cheap": 25,
+    "expensive": 36,
+    "too_expensive": 47
+   }
+  },
+  {
+   "id": "R054",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 3,
+    "projects": 6,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 5,
+    "cheap": 8,
+    "expensive": 15,
+    "too_expensive": 17
+   }
+  },
+  {
+   "id": "R055",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 1,
+    "projects": 6,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 11,
+    "cheap": 21,
+    "expensive": 35,
+    "too_expensive": 41
+   }
+  },
+  {
+   "id": "R056",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 2,
+    "projects": 11,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 8,
+    "cheap": 13,
+    "expensive": 23,
+    "too_expensive": 26
+   }
+  },
+  {
+   "id": "R057",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 1,
+    "projects": 10,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 6,
+    "cheap": 11,
+    "expensive": 19,
+    "too_expensive": 21
+   }
+  },
+  {
+   "id": "R058",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 5,
+    "projects": 10,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 11,
+    "cheap": 17,
+    "expensive": 28,
+    "too_expensive": 38
+   }
+  },
+  {
+   "id": "R059",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 3,
+    "projects": 8,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 6,
+    "cheap": 10,
+    "expensive": 16,
+    "too_expensive": 23
+   }
+  },
+  {
+   "id": "R060",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 4,
+    "projects": 2,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 16,
+    "cheap": 26,
+    "expensive": 37,
+    "too_expensive": 49
+   }
+  },
+  {
+   "id": "R061",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 3,
+    "projects": 3,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 17,
+    "cheap": 24,
+    "expensive": 34,
+    "too_expensive": 44
+   }
+  },
+  {
+   "id": "R062",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 4,
+    "projects": 2,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 19,
+    "cheap": 31,
+    "expensive": 41,
+    "too_expensive": 53
+   }
+  },
+  {
+   "id": "R063",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 5,
+    "projects": 6,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 13,
+    "cheap": 21,
+    "expensive": 35,
+    "too_expensive": 46
+   }
+  },
+  {
+   "id": "R064",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 1,
+    "projects": 9,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 7,
+    "cheap": 15,
+    "expensive": 21,
+    "too_expensive": 30
+   }
+  },
+  {
+   "id": "R065",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 4,
+    "projects": 7,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 8,
+    "cheap": 10,
+    "expensive": 14,
+    "too_expensive": 17
+   }
+  },
+  {
+   "id": "R066",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 2,
+    "projects": 5,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 16,
+    "cheap": 21,
+    "expensive": 32,
+    "too_expensive": 38
+   }
+  },
+  {
+   "id": "R067",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 5,
+    "projects": 11,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 26,
+    "cheap": 27,
+    "expensive": 40,
+    "too_expensive": 64
+   }
+  },
+  {
+   "id": "R068",
+   "tier": "Starter",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 4,
+    "projects": 7,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 15,
+    "cheap": 20,
+    "expensive": 30,
+    "too_expensive": 41
+   }
+  },
+  {
+   "id": "R069",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 3,
+    "projects": 9,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 7,
+    "cheap": 11,
+    "expensive": 17,
+    "too_expensive": 24
+   }
+  },
+  {
+   "id": "R070",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 4,
+    "projects": 5,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 25,
+    "cheap": 29,
+    "expensive": 42,
+    "too_expensive": 59
+   }
+  },
+  {
+   "id": "R071",
+   "tier": "Starter",
+   "segment": "agency",
+   "needs": {
+    "seats": 2,
+    "projects": 9,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 11,
+    "cheap": 13,
+    "expensive": 19,
+    "too_expensive": 26
+   }
+  },
+  {
+   "id": "R072",
+   "tier": "Starter",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 2,
+    "projects": 11,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 9,
+    "cheap": 13,
+    "expensive": 22,
+    "too_expensive": 30
+   }
+  },
+  {
+   "id": "R073",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 5,
+    "projects": 17,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 29,
+    "cheap": 36,
+    "expensive": 54,
+    "too_expensive": 65
+   }
+  },
+  {
+   "id": "R074",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 6,
+    "projects": 14,
+    "features": [
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 31,
+    "cheap": 47,
+    "expensive": 78,
+    "too_expensive": 93
+   }
+  },
+  {
+   "id": "R075",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 15,
+    "projects": 11,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 31,
+    "cheap": 33,
+    "expensive": 55,
+    "too_expensive": 79
+   }
+  },
+  {
+   "id": "R076",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 18,
+    "projects": 10,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 33,
+    "cheap": 53,
+    "expensive": 89,
+    "too_expensive": 113
+   }
+  },
+  {
+   "id": "R077",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 13,
+    "projects": 34,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 17,
+    "cheap": 33,
+    "expensive": 52,
+    "too_expensive": 69
+   }
+  },
+  {
+   "id": "R078",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 13,
+    "projects": 25,
+    "features": [
+     "guest access"
+    ]
+   },
+   "prices": {
+    "too_cheap": 41,
+    "cheap": 51,
+    "expensive": 96,
+    "too_expensive": 118
+   }
+  },
+  {
+   "id": "R079",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 19,
+    "projects": 20,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 17,
+    "cheap": 28,
+    "expensive": 38,
+    "too_expensive": 51
+   }
+  },
+  {
+   "id": "R080",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 17,
+    "projects": 16,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 51,
+    "cheap": 64,
+    "expensive": 102,
+    "too_expensive": 131
+   }
+  },
+  {
+   "id": "R081",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 14,
+    "projects": 28,
+    "features": [
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 31,
+    "cheap": 46,
+    "expensive": 67,
+    "too_expensive": 96
+   }
+  },
+  {
+   "id": "R082",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 16,
+    "projects": 13,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 48,
+    "cheap": 62,
+    "expensive": 83,
+    "too_expensive": 125
+   }
+  },
+  {
+   "id": "R083",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 5,
+    "projects": 30,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 39,
+    "cheap": 56,
+    "expensive": 89,
+    "too_expensive": 108
+   }
+  },
+  {
+   "id": "R084",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 11,
+    "projects": 27,
+    "features": [
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 40,
+    "cheap": 58,
+    "expensive": 85,
+    "too_expensive": 119
+   }
+  },
+  {
+   "id": "R085",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 19,
+    "projects": 39,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 53,
+    "cheap": 63,
+    "expensive": 93,
+    "too_expensive": 124
+   }
+  },
+  {
+   "id": "R086",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 17,
+    "projects": 23,
+    "features": [
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 36,
+    "cheap": 46,
+    "expensive": 71,
+    "too_expensive": 97
+   }
+  },
+  {
+   "id": "R087",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 19,
+    "projects": 17,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 41,
+    "cheap": 74,
+    "expensive": 106,
+    "too_expensive": 137
+   }
+  },
+  {
+   "id": "R088",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 8,
+    "projects": 15,
+    "features": [
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 38,
+    "cheap": 66,
+    "expensive": 91,
+    "too_expensive": 114
+   }
+  },
+  {
+   "id": "R089",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 14,
+    "projects": 14,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 30,
+    "cheap": 54,
+    "expensive": 78,
+    "too_expensive": 109
+   }
+  },
+  {
+   "id": "R090",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 11,
+    "projects": 37,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 22,
+    "cheap": 34,
+    "expensive": 57,
+    "too_expensive": 79
+   }
+  },
+  {
+   "id": "R091",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 6,
+    "projects": 39,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 34,
+    "cheap": 37,
+    "expensive": 62,
+    "too_expensive": 77
+   }
+  },
+  {
+   "id": "R092",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 12,
+    "projects": 17,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 17,
+    "cheap": 20,
+    "expensive": 33,
+    "too_expensive": 48
+   }
+  },
+  {
+   "id": "R093",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 18,
+    "projects": 27,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 28,
+    "cheap": 32,
+    "expensive": 60,
+    "too_expensive": 73
+   }
+  },
+  {
+   "id": "R094",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 7,
+    "projects": 8,
+    "features": []
+   },
+   "prices": {
+    "too_cheap": 31,
+    "cheap": 39,
+    "expensive": 59,
+    "too_expensive": 75
+   }
+  },
+  {
+   "id": "R095",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 12,
+    "projects": 34,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 28,
+    "cheap": 34,
+    "expensive": 58,
+    "too_expensive": 75
+   }
+  },
+  {
+   "id": "R096",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 12,
+    "projects": 35,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 32,
+    "cheap": 51,
+    "expensive": 77,
+    "too_expensive": 89
+   }
+  },
+  {
+   "id": "R097",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 18,
+    "projects": 38,
+    "features": [
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 31,
+    "cheap": 51,
+    "expensive": 92,
+    "too_expensive": 125
+   }
+  },
+  {
+   "id": "R098",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 5,
+    "projects": 36,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 23,
+    "cheap": 34,
+    "expensive": 53,
+    "too_expensive": 73
+   }
+  },
+  {
+   "id": "R099",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 6,
+    "projects": 7,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 32,
+    "cheap": 43,
+    "expensive": 70,
+    "too_expensive": 92
+   }
+  },
+  {
+   "id": "R100",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 13,
+    "projects": 26,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 47,
+    "cheap": 52,
+    "expensive": 98,
+    "too_expensive": 122
+   }
+  },
+  {
+   "id": "R101",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 18,
+    "projects": 23,
+    "features": [
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 46,
+    "cheap": 51,
+    "expensive": 83,
+    "too_expensive": 98
+   }
+  },
+  {
+   "id": "R102",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 19,
+    "projects": 31,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 46,
+    "cheap": 51,
+    "expensive": 92,
+    "too_expensive": 112
+   }
+  },
+  {
+   "id": "R103",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 19,
+    "projects": 24,
+    "features": [
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 36,
+    "cheap": 62,
+    "expensive": 89,
+    "too_expensive": 128
+   }
+  },
+  {
+   "id": "R104",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 19,
+    "projects": 28,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 21,
+    "cheap": 22,
+    "expensive": 35,
+    "too_expensive": 48
+   }
+  },
+  {
+   "id": "R105",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 5,
+    "projects": 7,
+    "features": [
+     "guest access",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 16,
+    "cheap": 23,
+    "expensive": 40,
+    "too_expensive": 50
+   }
+  },
+  {
+   "id": "R106",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 10,
+    "projects": 39,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 37,
+    "cheap": 56,
+    "expensive": 81,
+    "too_expensive": 102
+   }
+  },
+  {
+   "id": "R107",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 11,
+    "projects": 22,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 20,
+    "cheap": 28,
+    "expensive": 49,
+    "too_expensive": 59
+   }
+  },
+  {
+   "id": "R108",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 12,
+    "projects": 22,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 26,
+    "cheap": 50,
+    "expensive": 74,
+    "too_expensive": 96
+   }
+  },
+  {
+   "id": "R109",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 21,
+    "projects": 32,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 18,
+    "cheap": 27,
+    "expensive": 35,
+    "too_expensive": 56
+   }
+  },
+  {
+   "id": "R110",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 11,
+    "projects": 22,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 32,
+    "cheap": 68,
+    "expensive": 96,
+    "too_expensive": 134
+   }
+  },
+  {
+   "id": "R111",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 5,
+    "projects": 25,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 15,
+    "cheap": 24,
+    "expensive": 37,
+    "too_expensive": 46
+   }
+  },
+  {
+   "id": "R112",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 22,
+    "projects": 8,
+    "features": [
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 30,
+    "cheap": 31,
+    "expensive": 49,
+    "too_expensive": 66
+   }
+  },
+  {
+   "id": "R113",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 18,
+    "projects": 7,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 40,
+    "cheap": 50,
+    "expensive": 71,
+    "too_expensive": 87
+   }
+  },
+  {
+   "id": "R114",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 8,
+    "projects": 24,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 34,
+    "cheap": 55,
+    "expensive": 94,
+    "too_expensive": 108
+   }
+  },
+  {
+   "id": "R115",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 20,
+    "projects": 14,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 25,
+    "cheap": 41,
+    "expensive": 63,
+    "too_expensive": 81
+   }
+  },
+  {
+   "id": "R116",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 8,
+    "projects": 30,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 33,
+    "cheap": 41,
+    "expensive": 67,
+    "too_expensive": 84
+   }
+  },
+  {
+   "id": "R117",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 15,
+    "projects": 21,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 16,
+    "cheap": 26,
+    "expensive": 44,
+    "too_expensive": 51
+   }
+  },
+  {
+   "id": "R118",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 16,
+    "projects": 38,
+    "features": [
+     "guest access"
+    ]
+   },
+   "prices": {
+    "too_cheap": 27,
+    "cheap": 40,
+    "expensive": 73,
+    "too_expensive": 78
+   }
+  },
+  {
+   "id": "R119",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 16,
+    "projects": 9,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 16,
+    "cheap": 29,
+    "expensive": 50,
+    "too_expensive": 68
+   }
+  },
+  {
+   "id": "R120",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 16,
+    "projects": 18,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 39,
+    "cheap": 53,
+    "expensive": 80,
+    "too_expensive": 111
+   }
+  },
+  {
+   "id": "R121",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 12,
+    "projects": 32,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 24,
+    "cheap": 36,
+    "expensive": 62,
+    "too_expensive": 76
+   }
+  },
+  {
+   "id": "R122",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 14,
+    "projects": 33,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 22,
+    "cheap": 28,
+    "expensive": 40,
+    "too_expensive": 52
+   }
+  },
+  {
+   "id": "R123",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 18,
+    "projects": 24,
+    "features": [
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 26,
+    "cheap": 33,
+    "expensive": 48,
+    "too_expensive": 63
+   }
+  },
+  {
+   "id": "R124",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 9,
+    "projects": 20,
+    "features": [
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 32,
+    "cheap": 45,
+    "expensive": 73,
+    "too_expensive": 97
+   }
+  },
+  {
+   "id": "R125",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 5,
+    "projects": 7,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 11,
+    "cheap": 22,
+    "expensive": 32,
+    "too_expensive": 43
+   }
+  },
+  {
+   "id": "R126",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 13,
+    "projects": 26,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 32,
+    "cheap": 35,
+    "expensive": 60,
+    "too_expensive": 75
+   }
+  },
+  {
+   "id": "R127",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 20,
+    "projects": 16,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 29,
+    "cheap": 34,
+    "expensive": 58,
+    "too_expensive": 75
+   }
+  },
+  {
+   "id": "R128",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 10,
+    "projects": 14,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 47,
+    "cheap": 58,
+    "expensive": 89,
+    "too_expensive": 115
+   }
+  },
+  {
+   "id": "R129",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 7,
+    "projects": 5,
+    "features": [
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 36,
+    "cheap": 56,
+    "expensive": 93,
+    "too_expensive": 98
+   }
+  },
+  {
+   "id": "R130",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 18,
+    "projects": 11,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 19,
+    "cheap": 31,
+    "expensive": 47,
+    "too_expensive": 64
+   }
+  },
+  {
+   "id": "R131",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 5,
+    "projects": 40,
+    "features": [
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 37,
+    "cheap": 63,
+    "expensive": 97,
+    "too_expensive": 104
+   }
+  },
+  {
+   "id": "R132",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 8,
+    "projects": 39,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 45,
+    "cheap": 59,
+    "expensive": 79,
+    "too_expensive": 110
+   }
+  },
+  {
+   "id": "R133",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 8,
+    "projects": 21,
+    "features": [
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 48,
+    "cheap": 75,
+    "expensive": 98,
+    "too_expensive": 152
+   }
+  },
+  {
+   "id": "R134",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 19,
+    "projects": 36,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 38,
+    "cheap": 56,
+    "expensive": 88,
+    "too_expensive": 108
+   }
+  },
+  {
+   "id": "R135",
+   "tier": "Team",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 22,
+    "projects": 8,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 25,
+    "cheap": 30,
+    "expensive": 45,
+    "too_expensive": 51
+   }
+  },
+  {
+   "id": "R136",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 20,
+    "projects": 13,
+    "features": [
+     "guest access",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 30,
+    "cheap": 53,
+    "expensive": 90,
+    "too_expensive": 113
+   }
+  },
+  {
+   "id": "R137",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 11,
+    "projects": 35,
+    "features": [
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 16,
+    "cheap": 29,
+    "expensive": 40,
+    "too_expensive": 50
+   }
+  },
+  {
+   "id": "R138",
+   "tier": "Team",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 7,
+    "projects": 12,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 33,
+    "cheap": 49,
+    "expensive": 72,
+    "too_expensive": 100
+   }
+  },
+  {
+   "id": "R139",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 20,
+    "projects": 10,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 22,
+    "cheap": 27,
+    "expensive": 39,
+    "too_expensive": 50
+   }
+  },
+  {
+   "id": "R140",
+   "tier": "Team",
+   "segment": "agency",
+   "needs": {
+    "seats": 4,
+    "projects": 33,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 15,
+    "cheap": 28,
+    "expensive": 41,
+    "too_expensive": 52
+   }
+  },
+  {
+   "id": "R141",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 35,
+    "projects": 74,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 36,
+    "cheap": 41,
+    "expensive": 63,
+    "too_expensive": 92
+   }
+  },
+  {
+   "id": "R142",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 61,
+    "projects": 113,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 63,
+    "cheap": 97,
+    "expensive": 163,
+    "too_expensive": 227
+   }
+  },
+  {
+   "id": "R143",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 13,
+    "projects": 160,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso"
+    ]
+   },
+   "prices": {
+    "too_cheap": 36,
+    "cheap": 49,
+    "expensive": 88,
+    "too_expensive": 114
+   }
+  },
+  {
+   "id": "R144",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 12,
+    "projects": 76,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 24,
+    "cheap": 46,
+    "expensive": 66,
+    "too_expensive": 101
+   }
+  },
+  {
+   "id": "R145",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 17,
+    "projects": 157,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 31,
+    "cheap": 62,
+    "expensive": 87,
+    "too_expensive": 115
+   }
+  },
+  {
+   "id": "R146",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 66,
+    "projects": 21,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso"
+    ]
+   },
+   "prices": {
+    "too_cheap": 63,
+    "cheap": 101,
+    "expensive": 152,
+    "too_expensive": 198
+   }
+  },
+  {
+   "id": "R147",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 64,
+    "projects": 123,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 30,
+    "cheap": 47,
+    "expensive": 78,
+    "too_expensive": 87
+   }
+  },
+  {
+   "id": "R148",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 79,
+    "projects": 164,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 32,
+    "cheap": 49,
+    "expensive": 86,
+    "too_expensive": 105
+   }
+  },
+  {
+   "id": "R149",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 50,
+    "projects": 56,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 51,
+    "cheap": 73,
+    "expensive": 118,
+    "too_expensive": 170
+   }
+  },
+  {
+   "id": "R150",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 55,
+    "projects": 197,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 66,
+    "cheap": 78,
+    "expensive": 119,
+    "too_expensive": 158
+   }
+  },
+  {
+   "id": "R151",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 79,
+    "projects": 132,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 76,
+    "cheap": 123,
+    "expensive": 157,
+    "too_expensive": 204
+   }
+  },
+  {
+   "id": "R152",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 19,
+    "projects": 81,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso"
+    ]
+   },
+   "prices": {
+    "too_cheap": 27,
+    "cheap": 50,
+    "expensive": 65,
+    "too_expensive": 99
+   }
+  },
+  {
+   "id": "R153",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 32,
+    "projects": 73,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 36,
+    "cheap": 49,
+    "expensive": 78,
+    "too_expensive": 111
+   }
+  },
+  {
+   "id": "R154",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 33,
+    "projects": 81,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 55,
+    "cheap": 89,
+    "expensive": 123,
+    "too_expensive": 165
+   }
+  },
+  {
+   "id": "R155",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 23,
+    "projects": 55,
+    "features": [
+     "integrations",
+     "sso"
+    ]
+   },
+   "prices": {
+    "too_cheap": 44,
+    "cheap": 54,
+    "expensive": 87,
+    "too_expensive": 104
+   }
+  },
+  {
+   "id": "R156",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 38,
+    "projects": 125,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso"
+    ]
+   },
+   "prices": {
+    "too_cheap": 34,
+    "cheap": 60,
+    "expensive": 100,
+    "too_expensive": 118
+   }
+  },
+  {
+   "id": "R157",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 34,
+    "projects": 127,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso"
+    ]
+   },
+   "prices": {
+    "too_cheap": 27,
+    "cheap": 42,
+    "expensive": 66,
+    "too_expensive": 81
+   }
+  },
+  {
+   "id": "R158",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 25,
+    "projects": 142,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 29,
+    "cheap": 51,
+    "expensive": 69,
+    "too_expensive": 97
+   }
+  },
+  {
+   "id": "R159",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 68,
+    "projects": 111,
+    "features": [
+     "audit log",
+     "integrations",
+     "sso"
+    ]
+   },
+   "prices": {
+    "too_cheap": 44,
+    "cheap": 53,
+    "expensive": 92,
+    "too_expensive": 116
+   }
+  },
+  {
+   "id": "R160",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 28,
+    "projects": 139,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 49,
+    "cheap": 78,
+    "expensive": 129,
+    "too_expensive": 165
+   }
+  },
+  {
+   "id": "R161",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 44,
+    "projects": 194,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 69,
+    "cheap": 121,
+    "expensive": 172,
+    "too_expensive": 232
+   }
+  },
+  {
+   "id": "R162",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 37,
+    "projects": 35,
+    "features": [
+     "audit log",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 46,
+    "cheap": 58,
+    "expensive": 89,
+    "too_expensive": 117
+   }
+  },
+  {
+   "id": "R163",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 58,
+    "projects": 185,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso"
+    ]
+   },
+   "prices": {
+    "too_cheap": 28,
+    "cheap": 40,
+    "expensive": 64,
+    "too_expensive": 92
+   }
+  },
+  {
+   "id": "R164",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 22,
+    "projects": 49,
+    "features": [
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 59,
+    "cheap": 106,
+    "expensive": 183,
+    "too_expensive": 237
+   }
+  },
+  {
+   "id": "R165",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 27,
+    "projects": 118,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 83,
+    "cheap": 121,
+    "expensive": 194,
+    "too_expensive": 249
+   }
+  },
+  {
+   "id": "R166",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 62,
+    "projects": 137,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 84,
+    "cheap": 112,
+    "expensive": 185,
+    "too_expensive": 256
+   }
+  },
+  {
+   "id": "R167",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 38,
+    "projects": 115,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 28,
+    "cheap": 51,
+    "expensive": 72,
+    "too_expensive": 99
+   }
+  },
+  {
+   "id": "R168",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 64,
+    "projects": 123,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 84,
+    "cheap": 119,
+    "expensive": 154,
+    "too_expensive": 220
+   }
+  },
+  {
+   "id": "R169",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 60,
+    "projects": 74,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 64,
+    "cheap": 109,
+    "expensive": 148,
+    "too_expensive": 220
+   }
+  },
+  {
+   "id": "R170",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 34,
+    "projects": 142,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso"
+    ]
+   },
+   "prices": {
+    "too_cheap": 50,
+    "cheap": 94,
+    "expensive": 126,
+    "too_expensive": 174
+   }
+  },
+  {
+   "id": "R171",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 67,
+    "projects": 109,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 109,
+    "cheap": 138,
+    "expensive": 207,
+    "too_expensive": 284
+   }
+  },
+  {
+   "id": "R172",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 62,
+    "projects": 138,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 95,
+    "cheap": 109,
+    "expensive": 161,
+    "too_expensive": 244
+   }
+  },
+  {
+   "id": "R173",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 68,
+    "projects": 148,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 67,
+    "cheap": 86,
+    "expensive": 127,
+    "too_expensive": 157
+   }
+  },
+  {
+   "id": "R174",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 13,
+    "projects": 45,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 29,
+    "cheap": 53,
+    "expensive": 81,
+    "too_expensive": 113
+   }
+  },
+  {
+   "id": "R175",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 59,
+    "projects": 53,
+    "features": [
+     "audit log",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 53,
+    "cheap": 94,
+    "expensive": 123,
+    "too_expensive": 178
+   }
+  },
+  {
+   "id": "R176",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 67,
+    "projects": 83,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 87,
+    "cheap": 106,
+    "expensive": 162,
+    "too_expensive": 251
+   }
+  },
+  {
+   "id": "R177",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 20,
+    "projects": 114,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 72,
+    "cheap": 86,
+    "expensive": 133,
+    "too_expensive": 184
+   }
+  },
+  {
+   "id": "R178",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 39,
+    "projects": 143,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 71,
+    "cheap": 115,
+    "expensive": 189,
+    "too_expensive": 255
+   }
+  },
+  {
+   "id": "R179",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 47,
+    "projects": 46,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso"
+    ]
+   },
+   "prices": {
+    "too_cheap": 75,
+    "cheap": 121,
+    "expensive": 183,
+    "too_expensive": 208
+   }
+  },
+  {
+   "id": "R180",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 64,
+    "projects": 187,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 25,
+    "cheap": 41,
+    "expensive": 57,
+    "too_expensive": 91
+   }
+  },
+  {
+   "id": "R181",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 29,
+    "projects": 115,
+    "features": [
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 80,
+    "cheap": 118,
+    "expensive": 167,
+    "too_expensive": 195
+   }
+  },
+  {
+   "id": "R182",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 24,
+    "projects": 89,
+    "features": [
+     "integrations",
+     "sso"
+    ]
+   },
+   "prices": {
+    "too_cheap": 37,
+    "cheap": 66,
+    "expensive": 109,
+    "too_expensive": 127
+   }
+  },
+  {
+   "id": "R183",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 44,
+    "projects": 143,
+    "features": [
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 81,
+    "cheap": 102,
+    "expensive": 144,
+    "too_expensive": 216
+   }
+  },
+  {
+   "id": "R184",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 41,
+    "projects": 158,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 87,
+    "cheap": 106,
+    "expensive": 155,
+    "too_expensive": 222
+   }
+  },
+  {
+   "id": "R185",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 38,
+    "projects": 109,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations"
+    ]
+   },
+   "prices": {
+    "too_cheap": 40,
+    "cheap": 52,
+    "expensive": 75,
+    "too_expensive": 92
+   }
+  },
+  {
+   "id": "R186",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 28,
+    "projects": 35,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 54,
+    "cheap": 72,
+    "expensive": 108,
+    "too_expensive": 143
+   }
+  },
+  {
+   "id": "R187",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 43,
+    "projects": 188,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso"
+    ]
+   },
+   "prices": {
+    "too_cheap": 71,
+    "cheap": 84,
+    "expensive": 152,
+    "too_expensive": 188
+   }
+  },
+  {
+   "id": "R188",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 15,
+    "projects": 84,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 72,
+    "cheap": 116,
+    "expensive": 201,
+    "too_expensive": 231
+   }
+  },
+  {
+   "id": "R189",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 56,
+    "projects": 135,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 52,
+    "cheap": 81,
+    "expensive": 135,
+    "too_expensive": 160
+   }
+  },
+  {
+   "id": "R190",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 28,
+    "projects": 87,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso"
+    ]
+   },
+   "prices": {
+    "too_cheap": 77,
+    "cheap": 98,
+    "expensive": 160,
+    "too_expensive": 193
+   }
+  },
+  {
+   "id": "R191",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 57,
+    "projects": 125,
+    "features": [
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 35,
+    "cheap": 57,
+    "expensive": 81,
+    "too_expensive": 109
+   }
+  },
+  {
+   "id": "R192",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 24,
+    "projects": 172,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations",
+     "sso"
+    ]
+   },
+   "prices": {
+    "too_cheap": 63,
+    "cheap": 83,
+    "expensive": 117,
+    "too_expensive": 155
+   }
+  },
+  {
+   "id": "R193",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 14,
+    "projects": 32,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 38,
+    "cheap": 49,
+    "expensive": 78,
+    "too_expensive": 98
+   }
+  },
+  {
+   "id": "R194",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 21,
+    "projects": 182,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 52,
+    "cheap": 78,
+    "expensive": 112,
+    "too_expensive": 155
+   }
+  },
+  {
+   "id": "R195",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 21,
+    "projects": 21,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso"
+    ]
+   },
+   "prices": {
+    "too_cheap": 59,
+    "cheap": 69,
+    "expensive": 99,
+    "too_expensive": 150
+   }
+  },
+  {
+   "id": "R196",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 28,
+    "projects": 23,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 82,
+    "cheap": 135,
+    "expensive": 182,
+    "too_expensive": 248
+   }
+  },
+  {
+   "id": "R197",
+   "tier": "Business",
+   "segment": "in-house team",
+   "needs": {
+    "seats": 36,
+    "projects": 191,
+    "features": [
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 57,
+    "cheap": 81,
+    "expensive": 129,
+    "too_expensive": 195
+   }
+  },
+  {
+   "id": "R198",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 69,
+    "projects": 114,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 80,
+    "cheap": 107,
+    "expensive": 191,
+    "too_expensive": 238
+   }
+  },
+  {
+   "id": "R199",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 58,
+    "projects": 108,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 39,
+    "cheap": 42,
+    "expensive": 67,
+    "too_expensive": 84
+   }
+  },
+  {
+   "id": "R200",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 61,
+    "projects": 76,
+    "features": [
+     "audit log",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 71,
+    "cheap": 96,
+    "expensive": 160,
+    "too_expensive": 213
+   }
+  },
+  {
+   "id": "R201",
+   "tier": "Business",
+   "segment": "consultancy",
+   "needs": {
+    "seats": 77,
+    "projects": 175,
+    "features": [
+     "guest access",
+     "integrations",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 78,
+    "cheap": 131,
+    "expensive": 195,
+    "too_expensive": 236
+   }
+  },
+  {
+   "id": "R202",
+   "tier": "Business",
+   "segment": "agency",
+   "needs": {
+    "seats": 43,
+    "projects": 36,
+    "features": [
+     "audit log",
+     "guest access",
+     "integrations",
+     "sso",
+     "time tracking"
+    ]
+   },
+   "prices": {
+    "too_cheap": 55,
+    "cheap": 103,
+    "expensive": 157,
+    "too_expensive": 177
+   }
+  }
+ ]
+}

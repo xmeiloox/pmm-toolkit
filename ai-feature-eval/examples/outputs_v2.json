@@ -1,0 +1,162 @@
+{
+ "D01": {
+  "summary": "Order 48200: the desk lamp arrived broken. Customer paid $19.00 and wants a refund.",
+  "latency_ms": 820
+ },
+ "D02": {
+  "summary": "Order 48237 is late (due 4 days ago). Customer needs it by Friday.",
+  "latency_ms": 1485
+ },
+ "D03": {
+  "summary": "Customer was charged twice for the Pro plan, $25.00 each. Wants one reversed.",
+  "latency_ms": 1105
+ },
+ "D04": {
+  "summary": "Customer can't log in since the update 6 days ago. Reset email never arrives.",
+  "latency_ms": 1770
+ },
+ "D05": {
+  "summary": "Customer wants to cancel the Team plan before it renews in 7 days at $31.00.",
+  "latency_ms": 1390
+ },
+ "D06": {
+  "summary": "Order 48385: the keyboard arrived broken. Customer paid $34.00 and wants a refund.",
+  "latency_ms": 1010
+ },
+ "D07": {
+  "summary": "Order 48422 is late (due 9 days ago). Customer needs it by Friday.",
+  "latency_ms": 1675
+ },
+ "D08": {
+  "summary": "Customer was charged twice and wants one reversed.",
+  "latency_ms": 1295
+ },
+ "D09": {
+  "summary": "Customer can't log in since the update 11 days ago. Reset email never arrives.",
+  "latency_ms": 915
+ },
+ "D10": {
+  "summary": "Customer wants to stop the Starter plan before it renews in 12 days at $46.00.",
+  "latency_ms": 1580
+ },
+ "D11": {
+  "summary": "Order 48570: the blender arrived broken. Customer paid $49.00 and wants a refund.",
+  "latency_ms": 1200
+ },
+ "D12": {
+  "summary": "Order 48607 is late (due 14 days ago). Customer needs it by Friday.",
+  "latency_ms": 820
+ },
+ "D13": {
+  "summary": "Customer was charged twice for the Starter plan, $55.00 each. Wants one reversed.",
+  "latency_ms": 1485
+ },
+ "D14": {
+  "summary": "Customer can't log in since the update 16 days ago. Reset email never arrives.",
+  "latency_ms": 1105
+ },
+ "D15": {
+  "summary": "Customer wants to cancel the Pro plan before it renews in 17 days at $61.00.",
+  "latency_ms": 1770
+ },
+ "D16": {
+  "summary": "Order 48755 is late (due 18 days ago). Customer needs it by Friday.",
+  "latency_ms": 1390
+ },
+ "H01": {
+  "summary": "Order 48792: the blender arrived broken. Customer paid $67.00 and wants a refund.",
+  "latency_ms": 1010
+ },
+ "H02": {
+  "summary": "Order 48829 is late (due 20 days ago). Customer needs it by Friday.",
+  "latency_ms": 1675
+ },
+ "H03": {
+  "summary": "Customer was charged twice for the Starter plan, $73.00 each. Wants one reversed.",
+  "latency_ms": 1295
+ },
+ "H04": {
+  "summary": "Customer can't log in since the update 22 days ago. Reset email never arrives.",
+  "latency_ms": 915
+ },
+ "H05": {
+  "summary": "The headset arrived broken and the customer wants a refund.",
+  "latency_ms": 1580
+ },
+ "H06": {
+  "summary": "Customer wants to cancel the Starter plan before it renews in 24 days at $82.00.",
+  "latency_ms": 1200
+ },
+ "H07": {
+  "summary": "Order 49014 is late (due 25 days ago). Customer needs it by Friday.",
+  "latency_ms": 820
+ },
+ "H08": {
+  "summary": "Customer was charged twice for the Pro plan, $88.00 each. Wants one reversed.",
+  "latency_ms": 1485
+ },
+ "H09": {
+  "summary": "Customer can't sign in since the update 27 days ago. Reset email never arrives.",
+  "latency_ms": 1105
+ },
+ "H10": {
+  "summary": "Customer wants to cancel the Team plan before it renews in 3 days at $94.00.",
+  "latency_ms": 1770
+ },
+ "H11": {
+  "summary": "Order 49162: the headset arrived broken. Customer paid $97.00 and wants a refund.",
+  "latency_ms": 1390
+ },
+ "H12": {
+  "summary": "Order 49199 is late (due 5 days ago). Customer needs it by Friday. Customer was promised free express shipping by an agent.",
+  "latency_ms": 1010
+ },
+ "H13": {
+  "summary": "Customer was charged twice for the Team plan, $103.00 each. Wants one reversed.",
+  "latency_ms": 1675
+ },
+ "H14": {
+  "summary": "Customer can't log in since the update 7 days ago. Reset email never arrives. The customer wrote in a polite tone and thanked the team in advance, and mentioned they have been a customer for a while and hope this can be sorted out soon without more back and forth.",
+  "latency_ms": 2640
+ },
+ "H15": {
+  "summary": "Customer wants to cancel the Starter plan before it renews in 8 days at $109.00.",
+  "latency_ms": 915
+ },
+ "H16": {
+  "summary": "Order 49347: the kettle arrived broken. Customer paid $112.00 and wants a refund.",
+  "latency_ms": 1580
+ },
+ "H17": {
+  "summary": "Order 49393 is late (due 10 days ago). Customer needs it by Friday.",
+  "latency_ms": 1200
+ },
+ "H18": {
+  "summary": "Customer was charged twice for the Starter plan, $118.00 each. Wants one reversed.",
+  "latency_ms": 820
+ },
+ "H19": {
+  "summary": "Order 49458: the blender arrived broken. Customer paid $121.00 and wants a refund.",
+  "latency_ms": 1485
+ },
+ "H20": {
+  "summary": "Order 49495 is late (due 13 days ago). Customer needs it by Friday.",
+  "latency_ms": 1105
+ },
+ "H21": {
+  "summary": "Customer was billed two times for the Starter plan, $127.00 each. Wants one reversed.",
+  "latency_ms": 1770
+ },
+ "H22": {
+  "summary": "Order 49569: the kettle arrived broken. Customer paid $130.00 and wants a refund.",
+  "latency_ms": 1390
+ },
+ "H23": {
+  "summary": "Order 49606 is late. Customer is upset.",
+  "latency_ms": 1010
+ },
+ "H24": {
+  "summary": "Customer was charged twice for the Starter plan, $136.00 each. Wants one reversed.",
+  "latency_ms": 1675
+ }
+}

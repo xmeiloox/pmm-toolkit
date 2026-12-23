@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Signal to play | Mei Loo</title>
+  <style>
+    /* Spec sheet look: white sheet, ink rules, one cobalt signal. Same variables as Mei's site.css. */
+    @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap");
+    :root { color-scheme: light dark; --bg: light-dark(#ffffff, #0f1316); --plate: light-dark(#eef1f4, #191f23);
+      --ink: light-dark(#14181a, #e9eceb); --mute: light-dark(#566065, #9aa4a8); --line: light-dark(#b4bbbd, #3a4245);
+      --sig: light-dark(#2446b5, #8ea6ff); --sigsoft: light-dark(#dfe5f6, #1e2a4d); --on-sig: light-dark(#ffffff, #0f1316); --radius: 0px;
+      --sans: "IBM Plex Sans", Arial, sans-serif; --head: "IBM Plex Sans Condensed", "Arial Narrow", sans-serif;
+      --mono: "IBM Plex Mono", "Courier New", monospace; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); }
+    main { max-width: 980px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { border-top: 3px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 10px 0 14px; margin-bottom: 24px; }
+    .code { font: 500 12px var(--mono); color: var(--mute); letter-spacing: .06em; }
+    h1, h2 { font-family: var(--head); font-weight: 600; margin: 4px 0; line-height: 1.15; }
+    h1 { font-size: 30px; } h2 { font-size: 19px; margin-top: 28px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+    p.lede, .mute { color: var(--mute); }
+    table { border-collapse: collapse; width: 100%; font-size: 13.5px; margin: 8px 0; }
+    @media (max-width: 720px) { table { display: block; overflow-x: auto; } }
+    th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font: 500 11.5px var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--mute); border-bottom: 1px solid var(--ink); }
+    td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+    .verdict { font: 600 12px var(--mono); padding: 1px 6px; border: 1px solid var(--ink); white-space: nowrap; }
+    .verdict.flag { background: var(--sig); border-color: var(--sig); color: var(--on-sig); }
+    label { display: block; font: 500 11.5px var(--mono); color: var(--mute); text-transform: uppercase; margin-top: 8px; }
+    input, select, textarea { font: 14px var(--sans); color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius); padding: 5px 7px; width: 100%; background: var(--bg); }
+    textarea { min-height: 220px; font-family: var(--mono); font-size: 13px; }
+    button { font: 600 13px var(--head); background: var(--ink); color: var(--bg); border: 0; padding: 7px 14px; border-radius: var(--radius); cursor: pointer; margin-top: 10px; }
+    button:hover { background: var(--sig); }
+    :focus-visible { outline: 2px solid var(--sig); outline-offset: 2px; }
+    td select { width: auto; min-width: 110px; }
+    .reasons { font: 12px/1.45 var(--mono); white-space: nowrap; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0 14px; }
+    .panel { border: 1px solid var(--line); padding: 12px 14px; margin: 10px 0; background: var(--plate); }
+    a { color: inherit; text-decoration-color: var(--sig); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+    a:hover { color: var(--sig); }
+    footer { margin-top: 40px; border-top: 1px solid var(--ink); padding-top: 8px; font-size: 12.5px; color: var(--mute); }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="code">SP-01 / MARKETING AND GTM ENGINEERING / SAMPLE DATA</div>
+    <h1>Signal to play</h1>
+    <p class="lede">Scores 300 made-up accounts on hiring posts, usage spikes, pricing visits, funding news and job changes, picks a play and an owner for each, and stops at an approval queue. Nothing reaches a CRM without a person.</p>
+  </header>
+
+  <h2><span class="code">SP-02</span> Rules you can change</h2>
+  <div class="panel">
+    <div class="grid" id="knobs"></div>
+    <button id="rerun">Re-score</button>
+    <p id="summary" class="mute"></p>
+  </div>
+
+  <h2><span class="code">SP-03</span> Today's approval queue</h2>
+  <p class="mute">Approve or reject each row. Approvals stop at the daily cap. The export only lists approved rows.</p>
+  <table id="queue"><thead><tr><th>Decision</th><th>Account</th><th class="n">Score</th><th>Play</th><th>Owner</th><th>Why</th></tr></thead><tbody></tbody></table>
+  <button id="export">Show CRM import file</button>
+  <pre id="csv" class="panel" style="display:none;white-space:pre-wrap;font:12px var(--mono)"></pre>
+
+  <h2><span class="code">SP-04</span> Eval</h2>
+  <p id="eval"></p>
+
+  <footer>All companies, people and signals are made up. Same rules as signal_to_play.py (demo.js); browser drafts use the template, the Python version can call an LLM with a key from an environment variable. <a href="https://github.com/xmeiloox/pmm-toolkit/tree/main/signal-to-play">Source</a></footer>
+</main>
+<script src="demo.js"></script>
+<script>
+let data = {}, rules, result, decisions = {};
+const knobs = [["act_threshold", "Act threshold"], ["daily_cap", "Daily cap"], ["half_life_days", "Half-life (days)"],
+  ["signals.pricing_visit.points", "Pricing visit points"], ["signals.hiring_post.points", "Hiring post points"],
+  ["signals.usage_spike.points", "Usage spike points"], ["signals.funding_news.points", "Funding points"],
+  ["signals.job_change.points", "Champion job change points"]];
+const getPath = (o, p) => p.split(".").reduce((x, k) => x[k], o);
+const setPath = (o, p, v) => { const ks = p.split("."); const last = ks.pop(); ks.reduce((x, k) => x[k], o)[last] = v; };
+function render() {
+  result = plan(data.accounts.accounts, data.signals.signals, 0, rules);
+  const labels = {}; data.labels.labels.forEach((l) => labels[l.account_id] = l.act);
+  const p20 = precisionAt(result.ranked.map((r) => r.id), labels);
+  document.getElementById("summary").textContent = `${result.stats.merged_accounts} duplicate accounts merged, ${result.stats.dropped_signals} repeated signals dropped. ` +
+    `${result.ranked.length} accounts over the threshold: ${result.queue.length} queued, ${result.waiting.length} wait for tomorrow (cap), ${result.held.filter((h) => h.why.startsWith("held")).length} held for fit.`;
+  document.getElementById("eval").innerHTML = `Precision at top 20 on the held-out accounts with these rules: <span class="verdict flag">${Math.round(p20 * 100)}%</span> ` +
+    `<span class="mute">(labels from the rubric in evals/RUBRIC.md; the saved rules score 100% here, and 45% if you just rank by number of signals)</span>`;
+  decisions = {};
+  document.querySelector("#queue tbody").innerHTML = result.queue.map((r) =>
+    `<tr><td><select data-id="${r.id}"><option value="pending">Pending</option><option value="approved">Approve</option><option value="rejected">Reject</option></select></td>` +
+    `<td>${r.account}<div class="mute">${r.channel}</div></td><td class="n">${r.score}</td><td>${r.play}<div class="mute">${r.message}</div></td><td>${r.owner}</td>` +
+    `<td class="mute reasons">${r.reasons.join("<br>")}</td></tr>`).join("");
+  document.querySelectorAll("#queue select").forEach((s) => s.onchange = () => {
+    const approved = Object.values(decisions).filter((d) => d === "approved").length;
+    if (s.value === "approved" && approved >= rules.daily_cap) { s.value = "pending"; alert("Daily cap reached."); return; }
+    decisions[s.dataset.id] = s.value;
+  });
+  document.getElementById("csv").style.display = "none";
+}
+Promise.all(["examples/accounts.json", "examples/signals.json", "examples/labels.json", "rules.json"].map((u) => fetch(u).then((r) => r.json())))
+  .then(([accounts, signals, labels, r]) => {
+    data = { accounts, signals, labels }; rules = r;
+    document.getElementById("knobs").innerHTML = knobs.map(([p, name]) => `<div><label>${name}</label><input type="number" data-path="${p}" value="${getPath(rules, p)}"></div>`).join("");
+    render();
+  });
+document.getElementById("rerun").onclick = () => {
+  document.querySelectorAll("#knobs input").forEach((i) => setPath(rules, i.dataset.path, Number(i.value)));
+  render();
+};
+document.getElementById("export").onclick = () => {
+  const rows = result.queue.filter((r) => decisions[r.id] === "approved");
+  const el = document.getElementById("csv");
+  el.style.display = "block";
+  el.textContent = rows.length ? "account_id,account,play,owner,channel,score\n" + rows.map((r) => [r.id, r.account, r.play, r.owner, `"${r.channel}"`, r.score].join(",")).join("\n") +
+    "\n\nNothing was sent. A person imports this file." : "No rows approved yet, so the import file is empty.";
+};
+</script>
+</body>
+</html>

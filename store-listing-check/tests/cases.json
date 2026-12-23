@@ -1,0 +1,12 @@
+[
+  {"listings": "listings.json", "calendar": "liveops.json", "verdict": "BLOCK",
+   "counts": {"too_long": 2, "caption_too_long": 2, "keyword_spaces": 1, "keyword_in_title": 3, "keyword_duplicate": 1,
+              "keyword_missing": 1, "untranslated": 2, "claim_without_source": 2, "big_events_collide": 1,
+              "event_without_store_update": 2}},
+  {"listings": "listings-clean.json", "calendar": "liveops-clean.json", "verdict": "SHIP", "counts": {}},
+  {"listings": "listings-clean.json", "calendar": "liveops.json", "verdict": "BLOCK",
+   "counts": {"big_events_collide": 1, "event_without_store_update": 2}},
+  {"listings": "listings.json", "calendar": null, "verdict": "BLOCK",
+   "counts": {"too_long": 2, "caption_too_long": 2, "keyword_spaces": 1, "keyword_in_title": 3, "keyword_duplicate": 1,
+              "keyword_missing": 1, "untranslated": 2, "claim_without_source": 2}}
+]

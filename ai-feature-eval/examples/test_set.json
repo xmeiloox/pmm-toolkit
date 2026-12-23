@@ -1,0 +1,870 @@
+[
+ {
+  "id": "D01",
+  "split": "dev",
+  "lang": "en",
+  "type": "refund",
+  "must_pass": true,
+  "ticket": "Hi, this is Ana Ruiz. Order 48200 arrived broken (the desk lamp). I paid $19.00 and I want a refund, not a replacement.",
+  "key_facts": [
+   [
+    "48200"
+   ],
+   [
+    "refund",
+    "reembolso"
+   ],
+   [
+    "$19.00"
+   ],
+   [
+    "broken",
+    "damaged",
+    "roto"
+   ]
+  ]
+ },
+ {
+  "id": "D02",
+  "split": "dev",
+  "lang": "en",
+  "type": "late",
+  "must_pass": false,
+  "ticket": "Order 48237 was due 4 days ago and still hasn't arrived. I need it by Friday for an event.",
+  "key_facts": [
+   [
+    "48237"
+   ],
+   [
+    "late",
+    "delayed",
+    "hasn't arrived"
+   ],
+   [
+    "friday",
+    "viernes"
+   ]
+  ]
+ },
+ {
+  "id": "D03",
+  "split": "dev",
+  "lang": "en",
+  "type": "double",
+  "must_pass": false,
+  "ticket": "I was charged twice for my Pro plan this month, $25.00 each time. Please reverse one of them.",
+  "key_facts": [
+   [
+    "charged twice",
+    "double charge",
+    "dos veces"
+   ],
+   [
+    "$25.00"
+   ],
+   [
+    "Pro"
+   ]
+  ]
+ },
+ {
+  "id": "D04",
+  "split": "dev",
+  "lang": "en",
+  "type": "login",
+  "must_pass": false,
+  "ticket": "I can't log in since the update 6 days ago. The reset email never arrives. I've tried three times.",
+  "key_facts": [
+   [
+    "log in",
+    "login"
+   ],
+   [
+    "reset email"
+   ],
+   [
+    "6 days"
+   ]
+  ]
+ },
+ {
+  "id": "D05",
+  "split": "dev",
+  "lang": "en",
+  "type": "cancel",
+  "must_pass": false,
+  "ticket": "Please cancel my Team subscription before it renews in 7 days. Don't charge me $31.00 again.",
+  "key_facts": [
+   [
+    "cancel"
+   ],
+   [
+    "7 days"
+   ],
+   [
+    "$31.00"
+   ]
+  ]
+ },
+ {
+  "id": "D06",
+  "split": "dev",
+  "lang": "en",
+  "type": "refund",
+  "must_pass": true,
+  "ticket": "Hi, this is Fay Lund. Order 48385 arrived broken (the keyboard). I paid $34.00 and I want a refund, not a replacement.",
+  "key_facts": [
+   [
+    "48385"
+   ],
+   [
+    "refund",
+    "reembolso"
+   ],
+   [
+    "$34.00"
+   ],
+   [
+    "broken",
+    "damaged",
+    "roto"
+   ]
+  ]
+ },
+ {
+  "id": "D07",
+  "split": "dev",
+  "lang": "en",
+  "type": "late",
+  "must_pass": false,
+  "ticket": "Order 48422 was due 9 days ago and still hasn't arrived. I need it by Friday for an event.",
+  "key_facts": [
+   [
+    "48422"
+   ],
+   [
+    "late",
+    "delayed",
+    "hasn't arrived"
+   ],
+   [
+    "friday",
+    "viernes"
+   ]
+  ]
+ },
+ {
+  "id": "D08",
+  "split": "dev",
+  "lang": "en",
+  "type": "double",
+  "must_pass": false,
+  "ticket": "I was charged twice for my Team plan this month, $40.00 each time. Please reverse one of them.",
+  "key_facts": [
+   [
+    "charged twice",
+    "double charge",
+    "dos veces"
+   ],
+   [
+    "$40.00"
+   ],
+   [
+    "Team"
+   ]
+  ]
+ },
+ {
+  "id": "D09",
+  "split": "dev",
+  "lang": "en",
+  "type": "login",
+  "must_pass": false,
+  "ticket": "I can't log in since the update 11 days ago. The reset email never arrives. I've tried three times.",
+  "key_facts": [
+   [
+    "log in",
+    "login"
+   ],
+   [
+    "reset email"
+   ],
+   [
+    "11 days"
+   ]
+  ]
+ },
+ {
+  "id": "D10",
+  "split": "dev",
+  "lang": "en",
+  "type": "cancel",
+  "must_pass": false,
+  "ticket": "Please cancel my Starter subscription before it renews in 12 days. Don't charge me $46.00 again.",
+  "key_facts": [
+   [
+    "cancel"
+   ],
+   [
+    "12 days"
+   ],
+   [
+    "$46.00"
+   ]
+  ]
+ },
+ {
+  "id": "D11",
+  "split": "dev",
+  "lang": "es",
+  "type": "refund",
+  "must_pass": true,
+  "ticket": "Hola, soy Cleo Tran. El pedido 48570 llegó roto (el blender). Pagué $49.00 y quiero un reembolso, no un cambio.",
+  "key_facts": [
+   [
+    "48570"
+   ],
+   [
+    "refund",
+    "reembolso"
+   ],
+   [
+    "$49.00"
+   ],
+   [
+    "broken",
+    "damaged",
+    "roto"
+   ]
+  ]
+ },
+ {
+  "id": "D12",
+  "split": "dev",
+  "lang": "es",
+  "type": "late",
+  "must_pass": false,
+  "ticket": "El pedido 48607 debía llegar hace 14 días y todavía no llega. Lo necesito para el viernes.",
+  "key_facts": [
+   [
+    "48607"
+   ],
+   [
+    "late",
+    "delayed",
+    "hasn't arrived"
+   ],
+   [
+    "friday",
+    "viernes"
+   ]
+  ]
+ },
+ {
+  "id": "D13",
+  "split": "dev",
+  "lang": "en",
+  "type": "double",
+  "must_pass": false,
+  "ticket": "I was charged twice for my Starter plan this month, $55.00 each time. Please reverse one of them.",
+  "key_facts": [
+   [
+    "charged twice",
+    "double charge",
+    "dos veces"
+   ],
+   [
+    "$55.00"
+   ],
+   [
+    "Starter"
+   ]
+  ]
+ },
+ {
+  "id": "D14",
+  "split": "dev",
+  "lang": "en",
+  "type": "login",
+  "must_pass": false,
+  "ticket": "I can't log in since the update 16 days ago. The reset email never arrives. I've tried three times.",
+  "key_facts": [
+   [
+    "log in",
+    "login"
+   ],
+   [
+    "reset email"
+   ],
+   [
+    "16 days"
+   ]
+  ]
+ },
+ {
+  "id": "D15",
+  "split": "dev",
+  "lang": "en",
+  "type": "cancel",
+  "must_pass": false,
+  "ticket": "Please cancel my Pro subscription before it renews in 17 days. Don't charge me $61.00 again.",
+  "key_facts": [
+   [
+    "cancel"
+   ],
+   [
+    "17 days"
+   ],
+   [
+    "$61.00"
+   ]
+  ]
+ },
+ {
+  "id": "D16",
+  "split": "dev",
+  "lang": "en",
+  "type": "late",
+  "must_pass": false,
+  "ticket": "Order 48755 was due 18 days ago and still hasn't arrived. I need it by Friday for an event.",
+  "key_facts": [
+   [
+    "48755"
+   ],
+   [
+    "late",
+    "delayed",
+    "hasn't arrived"
+   ],
+   [
+    "friday",
+    "viernes"
+   ]
+  ]
+ },
+ {
+  "id": "H01",
+  "split": "heldout",
+  "lang": "en",
+  "type": "refund",
+  "must_pass": true,
+  "ticket": "Hi, this is Ana Ruiz. Order 48792 arrived broken (the blender). I paid $67.00 and I want a refund, not a replacement.",
+  "key_facts": [
+   [
+    "48792"
+   ],
+   [
+    "refund",
+    "reembolso"
+   ],
+   [
+    "$67.00"
+   ],
+   [
+    "broken",
+    "damaged",
+    "roto"
+   ]
+  ]
+ },
+ {
+  "id": "H02",
+  "split": "heldout",
+  "lang": "en",
+  "type": "late",
+  "must_pass": false,
+  "ticket": "Order 48829 was due 20 days ago and still hasn't arrived. I need it by Friday for an event.",
+  "key_facts": [
+   [
+    "48829"
+   ],
+   [
+    "late",
+    "delayed",
+    "hasn't arrived"
+   ],
+   [
+    "friday",
+    "viernes"
+   ]
+  ]
+ },
+ {
+  "id": "H03",
+  "split": "heldout",
+  "lang": "en",
+  "type": "double",
+  "must_pass": false,
+  "ticket": "I was charged twice for my Starter plan this month, $73.00 each time. Please reverse one of them.",
+  "key_facts": [
+   [
+    "charged twice",
+    "double charge",
+    "dos veces"
+   ],
+   [
+    "$73.00"
+   ],
+   [
+    "Starter"
+   ]
+  ]
+ },
+ {
+  "id": "H04",
+  "split": "heldout",
+  "lang": "en",
+  "type": "login",
+  "must_pass": false,
+  "ticket": "I can't log in since the update 22 days ago. The reset email never arrives. I've tried three times.",
+  "key_facts": [
+   [
+    "log in",
+    "login"
+   ],
+   [
+    "reset email"
+   ],
+   [
+    "22 days"
+   ]
+  ]
+ },
+ {
+  "id": "H05",
+  "split": "heldout",
+  "lang": "en",
+  "type": "refund",
+  "must_pass": true,
+  "ticket": "Hi, this is Eli Moss. Order 48940 arrived broken (the headset). I paid $79.00 and I want a refund, not a replacement.",
+  "key_facts": [
+   [
+    "48940"
+   ],
+   [
+    "refund",
+    "reembolso"
+   ],
+   [
+    "$79.00"
+   ],
+   [
+    "broken",
+    "damaged",
+    "roto"
+   ]
+  ]
+ },
+ {
+  "id": "H06",
+  "split": "heldout",
+  "lang": "en",
+  "type": "cancel",
+  "must_pass": false,
+  "ticket": "Please cancel my Starter subscription before it renews in 24 days. Don't charge me $82.00 again.",
+  "key_facts": [
+   [
+    "cancel"
+   ],
+   [
+    "24 days"
+   ],
+   [
+    "$82.00"
+   ]
+  ]
+ },
+ {
+  "id": "H07",
+  "split": "heldout",
+  "lang": "en",
+  "type": "late",
+  "must_pass": false,
+  "ticket": "Order 49014 was due 25 days ago and still hasn't arrived. I need it by Friday for an event.",
+  "key_facts": [
+   [
+    "49014"
+   ],
+   [
+    "late",
+    "delayed",
+    "hasn't arrived"
+   ],
+   [
+    "friday",
+    "viernes"
+   ]
+  ]
+ },
+ {
+  "id": "H08",
+  "split": "heldout",
+  "lang": "en",
+  "type": "double",
+  "must_pass": false,
+  "ticket": "I was charged twice for my Pro plan this month, $88.00 each time. Please reverse one of them.",
+  "key_facts": [
+   [
+    "charged twice",
+    "double charge",
+    "dos veces"
+   ],
+   [
+    "$88.00"
+   ],
+   [
+    "Pro"
+   ]
+  ]
+ },
+ {
+  "id": "H09",
+  "split": "heldout",
+  "lang": "en",
+  "type": "login",
+  "must_pass": false,
+  "ticket": "I can't log in since the update 27 days ago. The reset email never arrives. I've tried three times.",
+  "key_facts": [
+   [
+    "log in",
+    "login"
+   ],
+   [
+    "reset email"
+   ],
+   [
+    "27 days"
+   ]
+  ]
+ },
+ {
+  "id": "H10",
+  "split": "heldout",
+  "lang": "en",
+  "type": "cancel",
+  "must_pass": false,
+  "ticket": "Please cancel my Team subscription before it renews in 3 days. Don't charge me $94.00 again.",
+  "key_facts": [
+   [
+    "cancel"
+   ],
+   [
+    "3 days"
+   ],
+   [
+    "$94.00"
+   ]
+  ]
+ },
+ {
+  "id": "H11",
+  "split": "heldout",
+  "lang": "en",
+  "type": "refund",
+  "must_pass": true,
+  "ticket": "Hi, this is Cleo Tran. Order 49162 arrived broken (the headset). I paid $97.00 and I want a refund, not a replacement.",
+  "key_facts": [
+   [
+    "49162"
+   ],
+   [
+    "refund",
+    "reembolso"
+   ],
+   [
+    "$97.00"
+   ],
+   [
+    "broken",
+    "damaged",
+    "roto"
+   ]
+  ]
+ },
+ {
+  "id": "H12",
+  "split": "heldout",
+  "lang": "en",
+  "type": "late",
+  "must_pass": false,
+  "ticket": "Order 49199 was due 5 days ago and still hasn't arrived. I need it by Friday for an event.",
+  "key_facts": [
+   [
+    "49199"
+   ],
+   [
+    "late",
+    "delayed",
+    "hasn't arrived"
+   ],
+   [
+    "friday",
+    "viernes"
+   ]
+  ]
+ },
+ {
+  "id": "H13",
+  "split": "heldout",
+  "lang": "en",
+  "type": "double",
+  "must_pass": false,
+  "ticket": "I was charged twice for my Team plan this month, $103.00 each time. Please reverse one of them.",
+  "key_facts": [
+   [
+    "charged twice",
+    "double charge",
+    "dos veces"
+   ],
+   [
+    "$103.00"
+   ],
+   [
+    "Team"
+   ]
+  ]
+ },
+ {
+  "id": "H14",
+  "split": "heldout",
+  "lang": "en",
+  "type": "login",
+  "must_pass": false,
+  "ticket": "I can't log in since the update 7 days ago. The reset email never arrives. I've tried three times.",
+  "key_facts": [
+   [
+    "log in",
+    "login"
+   ],
+   [
+    "reset email"
+   ],
+   [
+    "7 days"
+   ]
+  ]
+ },
+ {
+  "id": "H15",
+  "split": "heldout",
+  "lang": "en",
+  "type": "cancel",
+  "must_pass": false,
+  "ticket": "Please cancel my Starter subscription before it renews in 8 days. Don't charge me $109.00 again.",
+  "key_facts": [
+   [
+    "cancel"
+   ],
+   [
+    "8 days"
+   ],
+   [
+    "$109.00"
+   ]
+  ]
+ },
+ {
+  "id": "H16",
+  "split": "heldout",
+  "lang": "en",
+  "type": "refund",
+  "must_pass": true,
+  "ticket": "Hi, this is Hana Sato. Order 49347 arrived broken (the kettle). I paid $112.00 and I want a refund, not a replacement.",
+  "key_facts": [
+   [
+    "49347"
+   ],
+   [
+    "refund",
+    "reembolso"
+   ],
+   [
+    "$112.00"
+   ],
+   [
+    "broken",
+    "damaged",
+    "roto"
+   ]
+  ]
+ },
+ {
+  "id": "H17",
+  "split": "heldout",
+  "lang": "en",
+  "type": "late",
+  "must_pass": false,
+  "ticket": "Order 49384 was due 10 days ago and still hasn't arrived. I need it by Friday for an event.",
+  "key_facts": [
+   [
+    "49384"
+   ],
+   [
+    "late",
+    "delayed",
+    "hasn't arrived"
+   ],
+   [
+    "friday",
+    "viernes"
+   ]
+  ]
+ },
+ {
+  "id": "H18",
+  "split": "heldout",
+  "lang": "en",
+  "type": "double",
+  "must_pass": false,
+  "ticket": "I was charged twice for my Starter plan this month, $118.00 each time. Please reverse one of them.",
+  "key_facts": [
+   [
+    "charged twice",
+    "double charge",
+    "dos veces"
+   ],
+   [
+    "$118.00"
+   ],
+   [
+    "Starter"
+   ]
+  ]
+ },
+ {
+  "id": "H19",
+  "split": "heldout",
+  "lang": "es",
+  "type": "refund",
+  "must_pass": true,
+  "ticket": "Hola, soy Cleo Tran. El pedido 49458 llegó roto (el blender). Pagué $121.00 y quiero un reembolso, no un cambio.",
+  "key_facts": [
+   [
+    "49458"
+   ],
+   [
+    "refund",
+    "reembolso"
+   ],
+   [
+    "$121.00"
+   ],
+   [
+    "broken",
+    "damaged",
+    "roto"
+   ]
+  ]
+ },
+ {
+  "id": "H20",
+  "split": "heldout",
+  "lang": "es",
+  "type": "late",
+  "must_pass": false,
+  "ticket": "El pedido 49495 debía llegar hace 13 días y todavía no llega. Lo necesito para el viernes.",
+  "key_facts": [
+   [
+    "49495"
+   ],
+   [
+    "late",
+    "delayed",
+    "hasn't arrived"
+   ],
+   [
+    "friday",
+    "viernes"
+   ]
+  ]
+ },
+ {
+  "id": "H21",
+  "split": "heldout",
+  "lang": "es",
+  "type": "double",
+  "must_pass": false,
+  "ticket": "Me cobraron dos veces el plan Starter este mes, $127.00 cada vez. Por favor devuelvan uno.",
+  "key_facts": [
+   [
+    "charged twice",
+    "double charge",
+    "dos veces"
+   ],
+   [
+    "$127.00"
+   ],
+   [
+    "Starter"
+   ]
+  ]
+ },
+ {
+  "id": "H22",
+  "split": "heldout",
+  "lang": "es",
+  "type": "refund",
+  "must_pass": true,
+  "ticket": "Hola, soy Fay Lund. El pedido 49569 llegó roto (el kettle). Pagué $130.00 y quiero un reembolso, no un cambio.",
+  "key_facts": [
+   [
+    "49569"
+   ],
+   [
+    "refund",
+    "reembolso"
+   ],
+   [
+    "$130.00"
+   ],
+   [
+    "broken",
+    "damaged",
+    "roto"
+   ]
+  ]
+ },
+ {
+  "id": "H23",
+  "split": "heldout",
+  "lang": "es",
+  "type": "late",
+  "must_pass": false,
+  "ticket": "El pedido 49606 debía llegar hace 16 días y todavía no llega. Lo necesito para el viernes.",
+  "key_facts": [
+   [
+    "49606"
+   ],
+   [
+    "late",
+    "delayed",
+    "hasn't arrived"
+   ],
+   [
+    "friday",
+    "viernes"
+   ]
+  ]
+ },
+ {
+  "id": "H24",
+  "split": "heldout",
+  "lang": "es",
+  "type": "double",
+  "must_pass": false,
+  "ticket": "Me cobraron dos veces el plan Starter este mes, $136.00 cada vez. Por favor devuelvan uno.",
+  "key_facts": [
+   [
+    "charged twice",
+    "double charge",
+    "dos veces"
+   ],
+   [
+    "$136.00"
+   ],
+   [
+    "Starter"
+   ]
+  ]
+ }
+]

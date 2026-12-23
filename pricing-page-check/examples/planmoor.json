@@ -1,0 +1,10 @@
+{
+  "product": "Planmoor project tracker (sample pricing page)",
+  "note": "Made-up product. Prices are per workspace per month.",
+  "tiers": [
+    {"name": "Free", "price": 0, "limits": {"seats": 2, "projects": 3}, "features": []},
+    {"name": "Starter", "price": 19, "limits": {"seats": 25, "projects": null}, "features": ["integrations", "time tracking"]},
+    {"name": "Team", "price": 49, "limits": {"seats": 40, "projects": null}, "features": ["integrations", "time tracking", "guest access"]},
+    {"name": "Business", "price": 149, "limits": {"seats": null, "projects": null}, "features": ["integrations", "time tracking", "guest access", "sso", "audit log"]}
+  ]
+}

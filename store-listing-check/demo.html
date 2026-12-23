@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Store listing check</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  /* Spec sheet look, same variable names as the portfolio's assets/theme.css. One signal color. */
+  :root { --bg:#ffffff; --plate:#f3f4f5; --ink:#14181a; --mute:#536068; --line:#b4bbbd; --sig:#2446b5;
+    --sans:"IBM Plex Sans",Arial,sans-serif; --head:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;
+    --mono:"IBM Plex Mono","Courier New",monospace; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 var(--sans); }
+  main { max-width:1080px; margin:0 auto; padding:32px 24px 64px; }
+  header { border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); padding:10px 0 14px; margin-bottom:24px;
+    display:grid; grid-template-columns:auto 1fr auto; gap:16px; align-items:baseline; }
+  .code { font:500 13px var(--mono); color:var(--sig); letter-spacing:.06em; }
+  h1 { font:600 30px/1.1 var(--head); margin:0; }
+  h2 { font:600 18px var(--head); margin:28px 0 8px; padding-bottom:4px; border-bottom:1px solid var(--line); }
+  .meta { font:12px var(--mono); color:var(--mute); text-align:right; }
+  p.lede { color:var(--mute); max-width:70ch; margin:0 0 16px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th { font:500 11px var(--mono); text-transform:uppercase; letter-spacing:.06em; color:var(--mute); text-align:left;
+    border-bottom:1px solid var(--ink); padding:6px 8px; }
+  td { border-bottom:1px solid var(--line); padding:7px 8px; vertical-align:top; }
+  td.num { font-family:var(--mono); text-align:right; white-space:nowrap; }
+  .flag { color:var(--sig); font-weight:600; }
+  .verdict { font:600 22px var(--head); border:1px solid var(--ink); padding:10px 14px; display:inline-block; margin:8px 0; }
+  .verdict.bad { border-color:var(--sig); color:var(--sig); }
+  textarea { width:100%; min-height:220px; font:12px/1.45 var(--mono); border:1px solid var(--line); padding:10px; color:var(--ink); }
+  button { font:600 13px var(--mono); background:var(--ink); color:#fff; border:0; padding:8px 14px; cursor:pointer; }
+  label { font:12px var(--mono); color:var(--mute); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px 24px; }
+  ul.why { margin:4px 0 0; padding-left:18px; color:var(--mute); font-size:13px; }
+  footer { margin-top:40px; border-top:1px solid var(--ink); padding-top:8px; font:12px var(--mono); color:var(--mute); }
+  input[type=range] { width:100%; accent-color:var(--sig); }
+  select { font:13px var(--mono); padding:6px; border:1px solid var(--line); }
+  /* Phones: wide tables scroll inside themselves, never the page. */
+  input[type=file] { max-width:100%; }
+  @media (max-width:640px) { table { display:block; overflow-x:auto; } }
+</style>
+</head>
+<body>
+<main>
+<header><span class="code">SL-03</span><h1>Store listing check</h1><span class="meta">Consumer and mobile PMM<br>sample data</span></header>
+<p class="lede">Six made-up App Store and Google Play listings in four languages, plus a LiveOps calendar. The check flags fields over
+the store limit, wasted or missing keywords, text left in English, claims with no source, big events stacked in one week
+and events with no store update in time for review. Edit the JSON and press Check.</p>
+<p><label for="pick">Sample</label>
+<select id="pick"><option value="">With planted problems</option><option value="-clean">After fixes</option></select>
+<button id="go">Check</button></p>
+<div class="grid">
+<div><label for="ls">Listings</label><textarea id="ls"></textarea></div>
+<div><label for="cal">LiveOps calendar</label><textarea id="cal"></textarea></div>
+</div>
+<div id="verdict"></div>
+<table><thead><tr><th>Level</th><th>Where</th><th>What to fix</th></tr></thead><tbody id="rows"></tbody></table>
+<footer>Same rules as store_listing_check.py, run in your browser by check.js. Limits live in limits.json. Sunvel Habits is made up.</footer>
+</main>
+<script src="check.js"></script>
+<script>
+let limits;
+const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const get = (f) => fetch(f).then((r) => r.text());
+function run() {
+  let r;
+  try { r = checkStore(JSON.parse(document.getElementById("ls").value), JSON.parse(document.getElementById("cal").value || "null"), limits); }
+  catch (e) { document.getElementById("verdict").innerHTML = '<div class="verdict bad">Can\'t read the JSON: ' + esc(e.message) + "</div>"; return; }
+  document.getElementById("verdict").innerHTML = '<div class="verdict' + (r.verdict === "SHIP" ? "" : " bad") + '">' + r.verdict +
+    ": " + r.issues.length + " issues across " + r.listings + " listings</div>";
+  document.getElementById("rows").innerHTML = r.issues.map((i) => "<tr><td class='" + (i.severity === "BLOCK" ? "flag" : "") + "'>" +
+    i.severity + "</td><td class='num' style='text-align:left'>" + esc(i.where) + "</td><td>" + esc(i.message) + "</td></tr>").join("");
+}
+async function load() {
+  const s = document.getElementById("pick").value;
+  document.getElementById("ls").value = await get("examples/listings" + s + ".json");
+  document.getElementById("cal").value = await get("examples/liveops" + s + ".json");
+  run();
+}
+get("limits.json").then((t) => { limits = JSON.parse(t); load(); })
+  .catch(() => { document.getElementById("verdict").textContent = "Open this page from a web server (python3 -m http.server) so it can load the sample files."; });
+document.getElementById("pick").onchange = load;
+document.getElementById("go").onclick = run;
+</script>
+</body>
+</html>

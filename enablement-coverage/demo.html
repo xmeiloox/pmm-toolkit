@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EC · Enablement coverage · Mei Loo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root { --bg:#fff; --ink:#14181a; --mute:#536068; --line:#b4bbbd; --sig:#2446b5;
+          --sans:"IBM Plex Sans",Arial,sans-serif; --head:"IBM Plex Sans Condensed","Arial Narrow",sans-serif; --mono:"IBM Plex Mono",monospace; }
+  body { background:var(--bg); color:var(--ink); font:15px/1.5 var(--sans); max-width:980px; margin:0 auto; padding:32px 20px; }
+  header { border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); padding:10px 0; display:flex; gap:16px; align-items:baseline; }
+  .code { font:500 13px var(--mono); color:var(--sig); }
+  h1 { font:600 28px var(--head); margin:0; }
+  p.lede { color:var(--mute); margin:12px 0 20px; }
+  .bar { display:flex; flex-wrap:wrap; gap:12px; align-items:center; border-bottom:1px solid var(--line); padding-bottom:12px; font:13px var(--mono); }
+  button { font:500 13px var(--mono); background:var(--bg); color:var(--ink); border:1px solid var(--ink); padding:6px 12px; cursor:pointer; }
+  button:hover { color:var(--sig); border-color:var(--sig); }
+  table { width:100%; border-collapse:collapse; margin-top:16px; font-size:14px; }
+  th { font:500 12px var(--mono); text-transform:uppercase; color:var(--mute); text-align:left; border-bottom:1px solid var(--ink); padding:6px 8px; }
+  td { border-bottom:1px solid var(--line); padding:6px 8px; font-variant-numeric:tabular-nums; }
+  td.v { font:500 12px var(--mono); }
+  td.v.hit { color:var(--sig); }
+  .note { font-size:13px; color:var(--mute); border-left:2px solid var(--sig); padding-left:10px; margin-top:16px; }
+  h2 { font:600 18px var(--head); border-top:1px solid var(--ink); padding-top:8px; margin-top:28px; }
+  ol li { margin-bottom:10px; }
+  .ans { font:12px var(--mono); color:var(--mute); }
+  /* Phones: wide tables scroll inside themselves, never the page. */
+  input[type=file] { max-width:100%; }
+  @media (max-width:640px) { table { display:block; overflow-x:auto; } }
+</style>
+</head>
+<body>
+<header><span class="code">EC</span><h1>Enablement coverage</h1></header>
+<p class="lede">Compares a message house with sales call snippets: objections reps hear with no approved answer, value props nobody says, proof points past their date, and a certification quiz built from the message house. Sample product, reps and calls are made up. This page runs the plain rules only; the optional AI pass runs from the command line.</p>
+<div class="bar"><button id="sample">Run on sample (12 calls)</button><label>message house <input type="file" id="house" accept=".json"></label><label>calls <input type="file" id="calls" accept=".json"></label></div>
+<div id="out"></div>
+<script src="demo.js"></script>
+<script>
+  let rules, house, calls;
+  const esc = s => s.replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+  function show() {
+    if (!rules || !house || !calls) return;
+    const r = analyzeCalls(house, calls, rules), q = makeQuiz(house, rules);
+    let h = `<h2>Objections with no approved answer</h2><table><tr><th>Topic</th><th>Calls</th><th>What buyers said</th></tr>` +
+      r.unanswered.map(g => `<tr><td class="v hit">${g.topic}</td><td>${g.calls.length}</td><td>${g.lines.map(l => esc(l.call + ": " + l.text)).join("<br>")}</td></tr>`).join("") +
+      r.one_offs.map(l => `<tr><td class="v">one-off</td><td>1</td><td>${esc(l.call + ": " + l.text)}</td></tr>`).join("") + "</table>";
+    h += `<h2>Value props</h2><table><tr><th>ID</th><th>Value prop</th><th>Said in</th><th>Current proof</th></tr>` +
+      r.value_props.map(v => `<tr><td>${v.id}</td><td>${esc(v.text)}</td><td class="v ${v.said_in.length ? "" : "hit"}">${v.said_in.length ? v.said_in.length + " of " + r.calls + " calls" : "NEVER SAID"}</td><td class="v ${v.current_proof.length ? "" : "hit"}">${v.current_proof.join(", ") || "none"}</td></tr>`).join("") + "</table>";
+    h += `<h2>Proof points (checked ${r.check_date})</h2><table><tr><th>ID</th><th>Claim</th><th>Age</th><th>Status</th><th>Cited in</th></tr>` +
+      r.proof_points.map(p => `<tr><td>${p.id}</td><td>${esc(p.claim)}</td><td>${p.age_days} days</td><td class="v ${p.stale ? "hit" : ""}">${p.stale ? "OUT OF DATE" : "current"}</td><td>${p.cited_in.join(", ")}</td></tr>`).join("") + "</table>";
+    h += `<h2>Known objections</h2><table><tr><th>ID</th><th>Objection</th><th>Heard</th><th>Approved answer used</th></tr>` +
+      r.objections.map(o => `<tr><td>${o.id}</td><td>${esc(o.objection)}</td><td>${o.heard}</td><td>${o.heard ? o.on_message + " of " + o.heard : ""}</td></tr>`).join("") + "</table>";
+    h += `<h2>Certification quiz</h2><ol>` + q.map(x => `<li>${esc(x.ask)}<br>${x.options.map((o, i) => "ABCD"[i] + ". " + esc(o)).join("<br>")}</li>`).join("") +
+      `</ol><p class="ans">Answer key: ${q.map((x, i) => (i + 1) + x.key).join(" ")}</p>`;
+    document.getElementById("out").innerHTML = h;
+  }
+  fetch("rules.json").then(r => r.json()).then(r => { rules = r; });
+  document.getElementById("sample").onclick = () => Promise.all([fetch("examples/message_house.json").then(r => r.json()), fetch("examples/calls.json").then(r => r.json())])
+    .then(([h, c]) => { house = h; calls = c.calls; show(); });
+  document.getElementById("house").onchange = e => e.target.files[0].text().then(t => { house = JSON.parse(t); show(); });
+  document.getElementById("calls").onchange = e => e.target.files[0].text().then(t => { calls = JSON.parse(t).calls; show(); });
+</script>
+</body>
+</html>

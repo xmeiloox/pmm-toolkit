@@ -1,0 +1,159 @@
+{
+  "_note": "Sample rules for a made-up fintech. These are general categories of risky wording, not legal advice. A real team sets these rules with its compliance team. Patterns are regular expressions, matched without case.",
+  "reviewer": "Compliance reviewer (set this to the real person or queue)",
+  "risky_phrases": [
+    {
+      "id": "guaranteed-returns",
+      "pattern": "\\bguarantee[ds]?\\b[^.!?]{0,40}\\b(returns?|growth|income|profits?|gains?|earnings)\\b|\\brisk[- ]free\\b|\\bzero risk\\b|\\bno risk\\b|\\bcan'?t lose\\b",
+      "category": "Guaranteed or risk-free returns",
+      "explain": "Promising returns or no risk can mislead: savings rates can change and investments can lose value.",
+      "suggest": "Describe the rate or feature as it is today and say it can change."
+    },
+    {
+      "id": "approval-promise",
+      "pattern": "\\bpre-?approved\\b|\\bguaranteed approval\\b|\\beveryone (is|gets) approved\\b|\\bno credit check\\b|\\binstant approval\\b",
+      "category": "Approval promises",
+      "explain": "Credit decisions depend on the applicant. Calling an offer pre-approved, or promising approval, instant decisions or no credit check, can mislead if any applicant can be declined or checked.",
+      "suggest": "Say what actually happens, for example that checking your rate won't affect your credit score, if that is true."
+    },
+    {
+      "id": "free-with-conditions",
+      "pattern": "\\b(free|no fees?|zero fees?|fee[- ]free)\\b[^.!?*]{0,30}\\*|\\b(free|no fees?|zero fees?|fee[- ]free)\\b[^.!?]{0,60}\\b(when you|if you|with (a )?(qualifying |direct )?deposit|minimum balance|for the first|for \\d+ (days|months))\\b",
+      "category": "Free, with conditions",
+      "explain": "A free or no fee claim that only holds under conditions has to state those conditions as clearly and as close as the claim. Burying them behind an asterisk can mislead.",
+      "suggest": "Put the condition in the same sentence at the same size, or drop the word free."
+    },
+    {
+      "id": "fdic-direct",
+      "pattern": "\\b(we are|we're|penharbor is|penharbor accounts are) (fdic|federally) insured\\b|\\bfdic[- ]insured (crypto|investments?|stocks?|funds?)\\b|\\binvestments? (are|is) fdic",
+      "category": "FDIC language",
+      "explain": "Penharbor is not a bank. Deposit insurance comes from the partner bank, applies to eligible deposits up to the limit, and never covers investments or crypto.",
+      "suggest": "Say deposits are held at the partner bank, Member FDIC, and keep FDIC wording away from investment products."
+    },
+    {
+      "id": "superlative",
+      "pattern": "\\b(the best|number one|the lowest|the highest|the fastest|the safest)\\b|#1\\b",
+      "category": "Superlatives",
+      "explain": "Best, lowest or number one claims need current proof and a date. Without it they read as unsupported.",
+      "suggest": "Add an evidence link with the source and date, or say what is true without the superlative."
+    }
+  ],
+  "conditional_disclosures": [
+    {
+      "id": "apr-range",
+      "if": "\\b\\d+(\\.\\d+)?%\\s*APR\\b",
+      "require_any": [
+        "APR ranges? from",
+        "APRs? (range )?from \\d+(\\.\\d+)?% to",
+        "representative example"
+      ],
+      "explain": "An APR in the copy needs the full range or a representative example near it, not only the lowest rate."
+    },
+    {
+      "id": "apr-credit-approval",
+      "if": "\\b\\d+(\\.\\d+)?%\\s*APR\\b",
+      "require_any": [
+        "subject to credit approval"
+      ],
+      "explain": "Rates shown for credit products should say they depend on credit approval."
+    },
+    {
+      "id": "apy-date",
+      "if": "\\b\\d+(\\.\\d+)?%\\s*APY\\b",
+      "require_any": [
+        "APY[^.]{0,40}as of [A-Z][a-z]+ \\d{1,2}, \\d{4}",
+        "as of \\d{1,2}/\\d{1,2}/\\d{2,4}",
+        "as of \\d+ days? ago"
+      ],
+      "explain": "An APY needs the date it was accurate on."
+    },
+    {
+      "id": "apy-variable",
+      "if": "\\b\\d+(\\.\\d+)?%\\s*APY\\b",
+      "require_any": [
+        "variable",
+        "may change",
+        "can change"
+      ],
+      "explain": "A savings rate that can change should say so."
+    },
+    {
+      "id": "testimonial-disclosure",
+      "if": "^\\s*[\"'][^\"']{10,}[\"']\\s*-\\s*[A-Z]",
+      "require_any": [
+        "not paid",
+        "was paid",
+        "were paid",
+        "compensated",
+        "results (may vary|are not typical|not typical)",
+        "individual results"
+      ],
+      "explain": "Customer quotes need to say whether the person was paid and that results vary, when that is the case."
+    }
+  ],
+  "product_disclosures": {
+    "savings": [
+      {
+        "id": "partner-bank",
+        "require_any": [
+          "member FDIC"
+        ],
+        "explain": "Savings copy should name the partner bank and say Member FDIC."
+      }
+    ],
+    "personal_loan": [
+      {
+        "id": "loan-credit-approval",
+        "require_any": [
+          "subject to credit approval"
+        ],
+        "explain": "Loan copy should say offers are subject to credit approval."
+      }
+    ],
+    "investing": [
+      {
+        "id": "not-fdic",
+        "require_any": [
+          "not FDIC insured"
+        ],
+        "explain": "Investing copy should say investments are not FDIC insured."
+      },
+      {
+        "id": "investing-risk",
+        "require_any": [
+          "may lose value",
+          "loss of principal",
+          "involves risk"
+        ],
+        "explain": "Investing copy should say investments can lose value."
+      }
+    ],
+    "card": [
+      {
+        "id": "card-terms",
+        "require_any": [
+          "terms apply",
+          "rates and fees"
+        ],
+        "explain": "Card copy should point to the rates, fees and terms."
+      }
+    ]
+  },
+  "evidence": {
+    "marker": "\\[evidence:\\s*[^\\]]+\\]",
+    "claim_patterns": [
+      "\\b\\d+(\\.\\d+)?\\s?(%|x\\b|times\\b)(?!\\s*(APR|APY|cash back))",
+      "\\b(faster|cheaper|more|less|higher|lower|better) than\\b",
+      "\\b(the best|number one|the lowest|the highest|the fastest|the safest)\\b|#1\\b",
+      "\\bsaves? (you |customers |members )?(an average of )?\\$\\d"
+    ],
+    "skip_lines_with": [
+      "APR ranges? from",
+      "APRs? (range )?from",
+      "as of [A-Z][a-z]+ \\d{1,2}, \\d{4}",
+      "as of \\d+ days? ago",
+      "member FDIC"
+    ],
+    "explain": "A number, comparison or superlative needs an evidence link the reviewer can open, written as [evidence: source and date]."
+  }
+}

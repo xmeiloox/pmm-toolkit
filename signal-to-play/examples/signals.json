@@ -1,0 +1,6261 @@
+{
+ "note": "Sample data. Every company, person and number is made up.",
+ "signals": [
+  {
+   "account_id": "A136",
+   "type": "job_change",
+   "days_ago": 1,
+   "detail": {
+    "person": "Pat Lee",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A225",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A181",
+   "type": "pricing_visit",
+   "days_ago": 150,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A018",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A009",
+   "type": "usage_spike",
+   "days_ago": 5,
+   "detail": {
+    "users_involved": 12,
+    "change_pct": 156
+   }
+  },
+  {
+   "account_id": "A241",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A196",
+   "type": "job_change",
+   "days_ago": 5,
+   "detail": {
+    "person": "Ari Benton",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A194",
+   "type": "hiring_post",
+   "days_ago": 15,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A192",
+   "type": "hiring_post",
+   "days_ago": 3,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A096",
+   "type": "usage_spike",
+   "days_ago": 3,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 836
+   }
+  },
+  {
+   "account_id": "A252",
+   "type": "funding_news",
+   "days_ago": 146,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 34
+   }
+  },
+  {
+   "account_id": "A233",
+   "type": "hiring_post",
+   "days_ago": 22,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A018",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A115",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A250",
+   "type": "hiring_post",
+   "days_ago": 58,
+   "detail": {
+    "role": "Graphic Designer"
+   }
+  },
+  {
+   "account_id": "A025",
+   "type": "pricing_visit",
+   "days_ago": 117,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A242",
+   "type": "funding_news",
+   "days_ago": 95,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 16
+   }
+  },
+  {
+   "account_id": "A034",
+   "type": "funding_news",
+   "days_ago": 85,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 25
+   }
+  },
+  {
+   "account_id": "A235",
+   "type": "usage_spike",
+   "days_ago": 4,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 401
+   }
+  },
+  {
+   "account_id": "A058",
+   "type": "pricing_visit",
+   "days_ago": 113,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A264",
+   "type": "pricing_visit",
+   "days_ago": 122,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A113",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A172",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A011",
+   "type": "hiring_post",
+   "days_ago": 4,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A111",
+   "type": "job_change",
+   "days_ago": 3,
+   "detail": {
+    "person": "Ari Benton",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A287",
+   "type": "hiring_post",
+   "days_ago": 13,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A274",
+   "type": "hiring_post",
+   "days_ago": 24,
+   "detail": {
+    "role": "Barista"
+   }
+  },
+  {
+   "account_id": "A046",
+   "type": "pricing_visit",
+   "days_ago": 102,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A215",
+   "type": "pricing_visit",
+   "days_ago": 101,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A220",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A223",
+   "type": "hiring_post",
+   "days_ago": 0,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A110",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A216",
+   "type": "job_change",
+   "days_ago": 14,
+   "detail": {
+    "person": "Lee Tran",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A148",
+   "type": "hiring_post",
+   "days_ago": 22,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A161",
+   "type": "funding_news",
+   "days_ago": 155,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 28
+   }
+  },
+  {
+   "account_id": "A046",
+   "type": "pricing_visit",
+   "days_ago": 70,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A302",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A195",
+   "type": "hiring_post",
+   "days_ago": 3,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A188",
+   "type": "hiring_post",
+   "days_ago": 9,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A029",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A284",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A057",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A186",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A129",
+   "type": "hiring_post",
+   "days_ago": 0,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A017",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A117",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A014",
+   "type": "hiring_post",
+   "days_ago": 2,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A124",
+   "type": "pricing_visit",
+   "days_ago": 13,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A240",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A004",
+   "type": "pricing_visit",
+   "days_ago": 41,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A253",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A219",
+   "type": "hiring_post",
+   "days_ago": 13,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A300",
+   "type": "hiring_post",
+   "days_ago": 24,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A282",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A044",
+   "type": "pricing_visit",
+   "days_ago": 45,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A031",
+   "type": "usage_spike",
+   "days_ago": 0,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 355
+   }
+  },
+  {
+   "account_id": "A292",
+   "type": "job_change",
+   "days_ago": 10,
+   "detail": {
+    "person": "Ari Benton",
+    "new_title": "Director of Finance",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A095",
+   "type": "pricing_visit",
+   "days_ago": 73,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A141",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A046",
+   "type": "funding_news",
+   "days_ago": 120,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 39
+   }
+  },
+  {
+   "account_id": "A259",
+   "type": "hiring_post",
+   "days_ago": 18,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A176",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A011",
+   "type": "funding_news",
+   "days_ago": 13,
+   "detail": {
+    "round": "Series A",
+    "amount_m": 13
+   }
+  },
+  {
+   "account_id": "A046",
+   "type": "pricing_visit",
+   "days_ago": 150,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A049",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A288",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A193",
+   "type": "hiring_post",
+   "days_ago": 9,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A028",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A177",
+   "type": "pricing_visit",
+   "days_ago": 56,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A057",
+   "type": "usage_spike",
+   "days_ago": 10,
+   "detail": {
+    "users_involved": 11,
+    "change_pct": 145
+   }
+  },
+  {
+   "account_id": "A192",
+   "type": "funding_news",
+   "days_ago": 4,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 17
+   }
+  },
+  {
+   "account_id": "A261",
+   "type": "hiring_post",
+   "days_ago": 11,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A069",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A158",
+   "type": "funding_news",
+   "days_ago": 7,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 16
+   }
+  },
+  {
+   "account_id": "A217",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A114",
+   "type": "pricing_visit",
+   "days_ago": 127,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A092",
+   "type": "job_change",
+   "days_ago": 7,
+   "detail": {
+    "person": "Jo Marsh",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A124",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A141",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A103",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A156",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A069",
+   "type": "hiring_post",
+   "days_ago": 13,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A289",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A079",
+   "type": "hiring_post",
+   "days_ago": 8,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A018",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A230",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A028",
+   "type": "hiring_post",
+   "days_ago": 20,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A214",
+   "type": "funding_news",
+   "days_ago": 69,
+   "detail": {
+    "round": "Seed",
+    "amount_m": 1
+   }
+  },
+  {
+   "account_id": "A147",
+   "type": "hiring_post",
+   "days_ago": 37,
+   "detail": {
+    "role": "Warehouse Associate"
+   }
+  },
+  {
+   "account_id": "A199",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A006",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A199",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A192",
+   "type": "hiring_post",
+   "days_ago": 24,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A186",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A259",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A265",
+   "type": "funding_news",
+   "days_ago": 20,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 25
+   }
+  },
+  {
+   "account_id": "A172",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A190",
+   "type": "hiring_post",
+   "days_ago": 17,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A023",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A301",
+   "type": "usage_spike",
+   "days_ago": 2,
+   "detail": {
+    "users_involved": 16,
+    "change_pct": 71
+   }
+  },
+  {
+   "account_id": "A009",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A271",
+   "type": "hiring_post",
+   "days_ago": 17,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A066",
+   "type": "pricing_visit",
+   "days_ago": 74,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A179",
+   "type": "pricing_visit",
+   "days_ago": 142,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A025",
+   "type": "pricing_visit",
+   "days_ago": 128,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A227",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A255",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A201",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A254",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A045",
+   "type": "hiring_post",
+   "days_ago": 20,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A103",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A093",
+   "type": "funding_news",
+   "days_ago": 5,
+   "detail": {
+    "round": "Series A",
+    "amount_m": 32
+   }
+  },
+  {
+   "account_id": "A130",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A208",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A096",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A113",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A172",
+   "type": "hiring_post",
+   "days_ago": 8,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A192",
+   "type": "hiring_post",
+   "days_ago": 17,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A172",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A264",
+   "type": "pricing_visit",
+   "days_ago": 128,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A027",
+   "type": "hiring_post",
+   "days_ago": 4,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A063",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A034",
+   "type": "pricing_visit",
+   "days_ago": 121,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A157",
+   "type": "hiring_post",
+   "days_ago": 14,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A117",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A019",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A167",
+   "type": "pricing_visit",
+   "days_ago": 26,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A079",
+   "type": "hiring_post",
+   "days_ago": 15,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A264",
+   "type": "pricing_visit",
+   "days_ago": 88,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A074",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A040",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A198",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A056",
+   "type": "pricing_visit",
+   "days_ago": 19,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A212",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A100",
+   "type": "hiring_post",
+   "days_ago": 2,
+   "detail": {
+    "role": "Graphic Designer"
+   }
+  },
+  {
+   "account_id": "A027",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A124",
+   "type": "usage_spike",
+   "days_ago": 3,
+   "detail": {
+    "users_involved": 30,
+    "change_pct": 69
+   }
+  },
+  {
+   "account_id": "A058",
+   "type": "funding_news",
+   "days_ago": 117,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 25
+   }
+  },
+  {
+   "account_id": "A271",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A193",
+   "type": "hiring_post",
+   "days_ago": 9,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A191",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A261",
+   "type": "funding_news",
+   "days_ago": 9,
+   "detail": {
+    "round": "Series A",
+    "amount_m": 50
+   }
+  },
+  {
+   "account_id": "A271",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A113",
+   "type": "hiring_post",
+   "days_ago": 4,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A232",
+   "type": "job_change",
+   "days_ago": 0,
+   "detail": {
+    "person": "Lee Tran",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A047",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A186",
+   "type": "hiring_post",
+   "days_ago": 4,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A275",
+   "type": "funding_news",
+   "days_ago": 126,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 18
+   }
+  },
+  {
+   "account_id": "A034",
+   "type": "pricing_visit",
+   "days_ago": 110,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A154",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A194",
+   "type": "hiring_post",
+   "days_ago": 4,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A024",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A068",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A144",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A069",
+   "type": "hiring_post",
+   "days_ago": 14,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A223",
+   "type": "funding_news",
+   "days_ago": 13,
+   "detail": {
+    "round": "Series A",
+    "amount_m": 33
+   }
+  },
+  {
+   "account_id": "A152",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A022",
+   "type": "job_change",
+   "days_ago": 1,
+   "detail": {
+    "person": "Rae Lindqvist",
+    "new_title": "Director of Finance",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A118",
+   "type": "funding_news",
+   "days_ago": 10,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 15
+   }
+  },
+  {
+   "account_id": "A243",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A199",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A234",
+   "type": "usage_spike",
+   "days_ago": 9,
+   "detail": {
+    "users_involved": 6,
+    "change_pct": 61
+   }
+  },
+  {
+   "account_id": "A018",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A036",
+   "type": "funding_news",
+   "days_ago": 94,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 11
+   }
+  },
+  {
+   "account_id": "A038",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A128",
+   "type": "pricing_visit",
+   "days_ago": 108,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A154",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A075",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A001",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A267",
+   "type": "hiring_post",
+   "days_ago": 0,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A159",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A304",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A269",
+   "type": "job_change",
+   "days_ago": 10,
+   "detail": {
+    "person": "Jo Marsh",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A212",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A011",
+   "type": "hiring_post",
+   "days_ago": 15,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A134",
+   "type": "pricing_visit",
+   "days_ago": 30,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A165",
+   "type": "pricing_visit",
+   "days_ago": 104,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A077",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A006",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A201",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A206",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A180",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A014",
+   "type": "hiring_post",
+   "days_ago": 23,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A123",
+   "type": "pricing_visit",
+   "days_ago": 59,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A284",
+   "type": "job_change",
+   "days_ago": 11,
+   "detail": {
+    "person": "Sam Okafor",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A217",
+   "type": "hiring_post",
+   "days_ago": 12,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A062",
+   "type": "pricing_visit",
+   "days_ago": 34,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A162",
+   "type": "usage_spike",
+   "days_ago": 5,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 579
+   }
+  },
+  {
+   "account_id": "A019",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A209",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A204",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A200",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A239",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A090",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A086",
+   "type": "funding_news",
+   "days_ago": 44,
+   "detail": {
+    "round": "Seed",
+    "amount_m": 4
+   }
+  },
+  {
+   "account_id": "A114",
+   "type": "funding_news",
+   "days_ago": 125,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 13
+   }
+  },
+  {
+   "account_id": "A105",
+   "type": "usage_spike",
+   "days_ago": 9,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 657
+   }
+  },
+  {
+   "account_id": "A160",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A068",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A230",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A253",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A038",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A012",
+   "type": "pricing_visit",
+   "days_ago": 40,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A119",
+   "type": "job_change",
+   "days_ago": 1,
+   "detail": {
+    "person": "Pat Lee",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A001",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A243",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A220",
+   "type": "usage_spike",
+   "days_ago": 9,
+   "detail": {
+    "users_involved": 17,
+    "change_pct": 149
+   }
+  },
+  {
+   "account_id": "A267",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A040",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A170",
+   "type": "hiring_post",
+   "days_ago": 36,
+   "detail": {
+    "role": "Barista"
+   }
+  },
+  {
+   "account_id": "A188",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A219",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A286",
+   "type": "pricing_visit",
+   "days_ago": 78,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A025",
+   "type": "funding_news",
+   "days_ago": 95,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 35
+   }
+  },
+  {
+   "account_id": "A276",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A041",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A153",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A241",
+   "type": "hiring_post",
+   "days_ago": 17,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A206",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A001",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A014",
+   "type": "funding_news",
+   "days_ago": 6,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 34
+   }
+  },
+  {
+   "account_id": "A038",
+   "type": "hiring_post",
+   "days_ago": 13,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A259",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A024",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A300",
+   "type": "hiring_post",
+   "days_ago": 12,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A122",
+   "type": "pricing_visit",
+   "days_ago": 135,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A130",
+   "type": "hiring_post",
+   "days_ago": 2,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A070",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A094",
+   "type": "hiring_post",
+   "days_ago": 19,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A130",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A186",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A297",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A110",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A068",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A195",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A179",
+   "type": "pricing_visit",
+   "days_ago": 123,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A055",
+   "type": "usage_spike",
+   "days_ago": 1,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 651
+   }
+  },
+  {
+   "account_id": "A169",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A185",
+   "type": "job_change",
+   "days_ago": 2,
+   "detail": {
+    "person": "Kit Moreno",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A062",
+   "type": "pricing_visit",
+   "days_ago": 34,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A287",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A271",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A094",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A206",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A225",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A027",
+   "type": "hiring_post",
+   "days_ago": 0,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A101",
+   "type": "usage_spike",
+   "days_ago": 10,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 694
+   }
+  },
+  {
+   "account_id": "A207",
+   "type": "funding_news",
+   "days_ago": 114,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 15
+   }
+  },
+  {
+   "account_id": "A152",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A278",
+   "type": "pricing_visit",
+   "days_ago": 19,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A108",
+   "type": "hiring_post",
+   "days_ago": 6,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A219",
+   "type": "hiring_post",
+   "days_ago": 15,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A200",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A281",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A218",
+   "type": "hiring_post",
+   "days_ago": 12,
+   "detail": {
+    "role": "Graphic Designer"
+   }
+  },
+  {
+   "account_id": "A028",
+   "type": "hiring_post",
+   "days_ago": 20,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A225",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A191",
+   "type": "hiring_post",
+   "days_ago": 17,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A159",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A205",
+   "type": "usage_spike",
+   "days_ago": 6,
+   "detail": {
+    "users_involved": 8,
+    "change_pct": 163
+   }
+  },
+  {
+   "account_id": "A173",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A272",
+   "type": "pricing_visit",
+   "days_ago": 135,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A174",
+   "type": "job_change",
+   "days_ago": 9,
+   "detail": {
+    "person": "Jo Marsh",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A093",
+   "type": "hiring_post",
+   "days_ago": 4,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A222",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A003",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A094",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A287",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A177",
+   "type": "pricing_visit",
+   "days_ago": 56,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A158",
+   "type": "hiring_post",
+   "days_ago": 15,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A213",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A118",
+   "type": "hiring_post",
+   "days_ago": 16,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A169",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A275",
+   "type": "pricing_visit",
+   "days_ago": 122,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A149",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A157",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A188",
+   "type": "hiring_post",
+   "days_ago": 4,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A189",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A094",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A220",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A196",
+   "type": "pricing_visit",
+   "days_ago": 14,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A253",
+   "type": "usage_spike",
+   "days_ago": 0,
+   "detail": {
+    "users_involved": 29,
+    "change_pct": 40
+   }
+  },
+  {
+   "account_id": "A302",
+   "type": "pricing_visit",
+   "days_ago": 13,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A160",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A280",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A090",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A059",
+   "type": "funding_news",
+   "days_ago": 109,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 23
+   }
+  },
+  {
+   "account_id": "A180",
+   "type": "hiring_post",
+   "days_ago": 3,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A161",
+   "type": "pricing_visit",
+   "days_ago": 82,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A285",
+   "type": "hiring_post",
+   "days_ago": 37,
+   "detail": {
+    "role": "Warehouse Associate"
+   }
+  },
+  {
+   "account_id": "A027",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A303",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A288",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A257",
+   "type": "hiring_post",
+   "days_ago": 2,
+   "detail": {
+    "role": "Graphic Designer"
+   }
+  },
+  {
+   "account_id": "A046",
+   "type": "pricing_visit",
+   "days_ago": 105,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A233",
+   "type": "funding_news",
+   "days_ago": 5,
+   "detail": {
+    "round": "Series A",
+    "amount_m": 10
+   }
+  },
+  {
+   "account_id": "A271",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A181",
+   "type": "pricing_visit",
+   "days_ago": 89,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A041",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A267",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A006",
+   "type": "hiring_post",
+   "days_ago": 8,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A013",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A077",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A030",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A282",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A211",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A219",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A146",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A006",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A003",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A005",
+   "type": "funding_news",
+   "days_ago": 8,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 40
+   }
+  },
+  {
+   "account_id": "A042",
+   "type": "usage_spike",
+   "days_ago": 4,
+   "detail": {
+    "users_involved": 26,
+    "change_pct": 109
+   }
+  },
+  {
+   "account_id": "A156",
+   "type": "usage_spike",
+   "days_ago": 7,
+   "detail": {
+    "users_involved": 15,
+    "change_pct": 144
+   }
+  },
+  {
+   "account_id": "A238",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A264",
+   "type": "pricing_visit",
+   "days_ago": 127,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A043",
+   "type": "pricing_visit",
+   "days_ago": 14,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A243",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A181",
+   "type": "pricing_visit",
+   "days_ago": 150,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A045",
+   "type": "hiring_post",
+   "days_ago": 20,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A061",
+   "type": "hiring_post",
+   "days_ago": 32,
+   "detail": {
+    "role": "Barista"
+   }
+  },
+  {
+   "account_id": "A165",
+   "type": "pricing_visit",
+   "days_ago": 86,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A217",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A182",
+   "type": "hiring_post",
+   "days_ago": 24,
+   "detail": {
+    "role": "Barista"
+   }
+  },
+  {
+   "account_id": "A016",
+   "type": "hiring_post",
+   "days_ago": 6,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A171",
+   "type": "pricing_visit",
+   "days_ago": 55,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A117",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A286",
+   "type": "funding_news",
+   "days_ago": 134,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 14
+   }
+  },
+  {
+   "account_id": "A223",
+   "type": "hiring_post",
+   "days_ago": 3,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A114",
+   "type": "pricing_visit",
+   "days_ago": 101,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A113",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A200",
+   "type": "hiring_post",
+   "days_ago": 1,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A222",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A072",
+   "type": "hiring_post",
+   "days_ago": 21,
+   "detail": {
+    "role": "Warehouse Associate"
+   }
+  },
+  {
+   "account_id": "A301",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A197",
+   "type": "pricing_visit",
+   "days_ago": 147,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A220",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A152",
+   "type": "hiring_post",
+   "days_ago": 4,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A239",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A074",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A001",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A202",
+   "type": "pricing_visit",
+   "days_ago": 20,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A287",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A217",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A286",
+   "type": "pricing_visit",
+   "days_ago": 125,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A172",
+   "type": "hiring_post",
+   "days_ago": 14,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A163",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A207",
+   "type": "pricing_visit",
+   "days_ago": 75,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A097",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A143",
+   "type": "usage_spike",
+   "days_ago": 5,
+   "detail": {
+    "users_involved": 14,
+    "change_pct": 137
+   }
+  },
+  {
+   "account_id": "A235",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A081",
+   "type": "hiring_post",
+   "days_ago": 60,
+   "detail": {
+    "role": "Warehouse Associate"
+   }
+  },
+  {
+   "account_id": "A040",
+   "type": "hiring_post",
+   "days_ago": 15,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A199",
+   "type": "hiring_post",
+   "days_ago": 13,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A242",
+   "type": "pricing_visit",
+   "days_ago": 96,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A023",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A135",
+   "type": "job_change",
+   "days_ago": 17,
+   "detail": {
+    "person": "Rae Lindqvist",
+    "new_title": "Director of Finance",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A013",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A021",
+   "type": "job_change",
+   "days_ago": 6,
+   "detail": {
+    "person": "Kit Moreno",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A144",
+   "type": "hiring_post",
+   "days_ago": 20,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A124",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A126",
+   "type": "job_change",
+   "days_ago": 20,
+   "detail": {
+    "person": "Sam Okafor",
+    "new_title": "Director of Finance",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A066",
+   "type": "funding_news",
+   "days_ago": 86,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 40
+   }
+  },
+  {
+   "account_id": "A117",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A215",
+   "type": "pricing_visit",
+   "days_ago": 131,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A263",
+   "type": "hiring_post",
+   "days_ago": 18,
+   "detail": {
+    "role": "Barista"
+   }
+  },
+  {
+   "account_id": "A037",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A156",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A138",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A181",
+   "type": "funding_news",
+   "days_ago": 85,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 36
+   }
+  },
+  {
+   "account_id": "A297",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A268",
+   "type": "usage_spike",
+   "days_ago": 8,
+   "detail": {
+    "users_involved": 29,
+    "change_pct": 49
+   }
+  },
+  {
+   "account_id": "A190",
+   "type": "funding_news",
+   "days_ago": 2,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 21
+   }
+  },
+  {
+   "account_id": "A243",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A094",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A268",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A148",
+   "type": "hiring_post",
+   "days_ago": 14,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A283",
+   "type": "hiring_post",
+   "days_ago": 22,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A035",
+   "type": "pricing_visit",
+   "days_ago": 16,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A122",
+   "type": "pricing_visit",
+   "days_ago": 86,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A172",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A103",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A249",
+   "type": "pricing_visit",
+   "days_ago": 56,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A188",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A038",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A280",
+   "type": "hiring_post",
+   "days_ago": 14,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A239",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A200",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A247",
+   "type": "pricing_visit",
+   "days_ago": 45,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A276",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A130",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A158",
+   "type": "hiring_post",
+   "days_ago": 15,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A018",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A074",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A205",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A233",
+   "type": "hiring_post",
+   "days_ago": 23,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A040",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A265",
+   "type": "hiring_post",
+   "days_ago": 18,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A283",
+   "type": "hiring_post",
+   "days_ago": 5,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A190",
+   "type": "hiring_post",
+   "days_ago": 17,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A185",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A088",
+   "type": "usage_spike",
+   "days_ago": 10,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 705
+   }
+  },
+  {
+   "account_id": "A181",
+   "type": "pricing_visit",
+   "days_ago": 123,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A252",
+   "type": "pricing_visit",
+   "days_ago": 71,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A201",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A283",
+   "type": "funding_news",
+   "days_ago": 6,
+   "detail": {
+    "round": "Series A",
+    "amount_m": 25
+   }
+  },
+  {
+   "account_id": "A188",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A077",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A059",
+   "type": "pricing_visit",
+   "days_ago": 110,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A203",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A236",
+   "type": "hiring_post",
+   "days_ago": 53,
+   "detail": {
+    "role": "Barista"
+   }
+  },
+  {
+   "account_id": "A108",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A244",
+   "type": "funding_news",
+   "days_ago": 37,
+   "detail": {
+    "round": "Seed",
+    "amount_m": 4
+   }
+  },
+  {
+   "account_id": "A107",
+   "type": "usage_spike",
+   "days_ago": 7,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 712
+   }
+  },
+  {
+   "account_id": "A222",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A172",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A197",
+   "type": "pricing_visit",
+   "days_ago": 139,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A179",
+   "type": "funding_news",
+   "days_ago": 138,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 26
+   }
+  },
+  {
+   "account_id": "A230",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A160",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A213",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A273",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A198",
+   "type": "job_change",
+   "days_ago": 16,
+   "detail": {
+    "person": "Kit Moreno",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A122",
+   "type": "funding_news",
+   "days_ago": 149,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 14
+   }
+  },
+  {
+   "account_id": "A165",
+   "type": "pricing_visit",
+   "days_ago": 110,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A114",
+   "type": "pricing_visit",
+   "days_ago": 142,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A040",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A024",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A254",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A229",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A073",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A159",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A110",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A259",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A212",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A079",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A095",
+   "type": "pricing_visit",
+   "days_ago": 100,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A157",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A268",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A010",
+   "type": "hiring_post",
+   "days_ago": 15,
+   "detail": {
+    "role": "Graphic Designer"
+   }
+  },
+  {
+   "account_id": "A075",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A211",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A300",
+   "type": "hiring_post",
+   "days_ago": 24,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A076",
+   "type": "pricing_visit",
+   "days_ago": 30,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A169",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A293",
+   "type": "hiring_post",
+   "days_ago": 47,
+   "detail": {
+    "role": "Barista"
+   }
+  },
+  {
+   "account_id": "A019",
+   "type": "usage_spike",
+   "days_ago": 0,
+   "detail": {
+    "users_involved": 24,
+    "change_pct": 73
+   }
+  },
+  {
+   "account_id": "A226",
+   "type": "usage_spike",
+   "days_ago": 2,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 330
+   }
+  },
+  {
+   "account_id": "A272",
+   "type": "pricing_visit",
+   "days_ago": 116,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A165",
+   "type": "funding_news",
+   "days_ago": 126,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 18
+   }
+  },
+  {
+   "account_id": "A173",
+   "type": "hiring_post",
+   "days_ago": 1,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A039",
+   "type": "usage_spike",
+   "days_ago": 0,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 366
+   }
+  },
+  {
+   "account_id": "A114",
+   "type": "pricing_visit",
+   "days_ago": 73,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A297",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A261",
+   "type": "hiring_post",
+   "days_ago": 15,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A180",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A077",
+   "type": "hiring_post",
+   "days_ago": 20,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A216",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A170",
+   "type": "hiring_post",
+   "days_ago": 36,
+   "detail": {
+    "role": "Barista"
+   }
+  },
+  {
+   "account_id": "A003",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A215",
+   "type": "funding_news",
+   "days_ago": 126,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 23
+   }
+  },
+  {
+   "account_id": "A265",
+   "type": "hiring_post",
+   "days_ago": 19,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A090",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A030",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A204",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A067",
+   "type": "hiring_post",
+   "days_ago": 29,
+   "detail": {
+    "role": "Warehouse Associate"
+   }
+  },
+  {
+   "account_id": "A229",
+   "type": "usage_spike",
+   "days_ago": 1,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 410
+   }
+  },
+  {
+   "account_id": "A079",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A276",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A189",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A013",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A029",
+   "type": "job_change",
+   "days_ago": 25,
+   "detail": {
+    "person": "Jo Marsh",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A286",
+   "type": "pricing_visit",
+   "days_ago": 143,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A186",
+   "type": "hiring_post",
+   "days_ago": 17,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A042",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A165",
+   "type": "pricing_visit",
+   "days_ago": 94,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A128",
+   "type": "funding_news",
+   "days_ago": 149,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 26
+   }
+  },
+  {
+   "account_id": "A066",
+   "type": "pricing_visit",
+   "days_ago": 146,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A197",
+   "type": "pricing_visit",
+   "days_ago": 117,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A074",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A095",
+   "type": "funding_news",
+   "days_ago": 135,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 32
+   }
+  },
+  {
+   "account_id": "A065",
+   "type": "hiring_post",
+   "days_ago": 8,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A239",
+   "type": "hiring_post",
+   "days_ago": 19,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A230",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A259",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A299",
+   "type": "hiring_post",
+   "days_ago": 4,
+   "detail": {
+    "role": "Warehouse Associate"
+   }
+  },
+  {
+   "account_id": "A059",
+   "type": "pricing_visit",
+   "days_ago": 138,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A173",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A200",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A160",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A276",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A234",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A282",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A176",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A127",
+   "type": "hiring_post",
+   "days_ago": 52,
+   "detail": {
+    "role": "Graphic Designer"
+   }
+  },
+  {
+   "account_id": "A272",
+   "type": "funding_news",
+   "days_ago": 135,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 34
+   }
+  },
+  {
+   "account_id": "A149",
+   "type": "hiring_post",
+   "days_ago": 6,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A117",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A159",
+   "type": "hiring_post",
+   "days_ago": 0,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A159",
+   "type": "hiring_post",
+   "days_ago": 12,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A260",
+   "type": "job_change",
+   "days_ago": 18,
+   "detail": {
+    "person": "Lee Tran",
+    "new_title": "Director of Finance",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A288",
+   "type": "hiring_post",
+   "days_ago": 3,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A108",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A201",
+   "type": "hiring_post",
+   "days_ago": 5,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A207",
+   "type": "pricing_visit",
+   "days_ago": 144,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A133",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A153",
+   "type": "usage_spike",
+   "days_ago": 5,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 712
+   }
+  },
+  {
+   "account_id": "A256",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A217",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A127",
+   "type": "hiring_post",
+   "days_ago": 52,
+   "detail": {
+    "role": "Graphic Designer"
+   }
+  },
+  {
+   "account_id": "A039",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A001",
+   "type": "hiring_post",
+   "days_ago": 7,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A304",
+   "type": "hiring_post",
+   "days_ago": 1,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A212",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A179",
+   "type": "pricing_visit",
+   "days_ago": 75,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A189",
+   "type": "usage_spike",
+   "days_ago": 5,
+   "detail": {
+    "users_involved": 13,
+    "change_pct": 151
+   }
+  },
+  {
+   "account_id": "A030",
+   "type": "hiring_post",
+   "days_ago": 9,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A087",
+   "type": "usage_spike",
+   "days_ago": 0,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 764
+   }
+  },
+  {
+   "account_id": "A015",
+   "type": "usage_spike",
+   "days_ago": 10,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 848
+   }
+  },
+  {
+   "account_id": "A243",
+   "type": "hiring_post",
+   "days_ago": 4,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A001",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A144",
+   "type": "hiring_post",
+   "days_ago": 6,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A176",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A211",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A195",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A261",
+   "type": "hiring_post",
+   "days_ago": 2,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A070",
+   "type": "hiring_post",
+   "days_ago": 12,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A117",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A254",
+   "type": "usage_spike",
+   "days_ago": 1,
+   "detail": {
+    "users_involved": 23,
+    "change_pct": 151
+   }
+  },
+  {
+   "account_id": "A275",
+   "type": "pricing_visit",
+   "days_ago": 130,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A013",
+   "type": "hiring_post",
+   "days_ago": 8,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A245",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A151",
+   "type": "funding_news",
+   "days_ago": 35,
+   "detail": {
+    "round": "Seed",
+    "amount_m": 1
+   }
+  },
+  {
+   "account_id": "A273",
+   "type": "usage_spike",
+   "days_ago": 0,
+   "detail": {
+    "users_involved": 12,
+    "change_pct": 114
+   }
+  },
+  {
+   "account_id": "A069",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A054",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A288",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A219",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A207",
+   "type": "pricing_visit",
+   "days_ago": 104,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A175",
+   "type": "pricing_visit",
+   "days_ago": 38,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A225",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A150",
+   "type": "usage_spike",
+   "days_ago": 0,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 874
+   }
+  },
+  {
+   "account_id": "A280",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A021",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A156",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A222",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A277",
+   "type": "hiring_post",
+   "days_ago": 44,
+   "detail": {
+    "role": "Warehouse Associate"
+   }
+  },
+  {
+   "account_id": "A068",
+   "type": "hiring_post",
+   "days_ago": 1,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A034",
+   "type": "pricing_visit",
+   "days_ago": 123,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A281",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A283",
+   "type": "hiring_post",
+   "days_ago": 7,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A222",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A238",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A301",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A241",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A108",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A259",
+   "type": "hiring_post",
+   "days_ago": 4,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A128",
+   "type": "pricing_visit",
+   "days_ago": 90,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A282",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A136",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A252",
+   "type": "pricing_visit",
+   "days_ago": 97,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A256",
+   "type": "job_change",
+   "days_ago": 18,
+   "detail": {
+    "person": "Lee Tran",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A253",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A030",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A204",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A141",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A063",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A228",
+   "type": "hiring_post",
+   "days_ago": 42,
+   "detail": {
+    "role": "Warehouse Associate"
+   }
+  },
+  {
+   "account_id": "A261",
+   "type": "hiring_post",
+   "days_ago": 2,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A079",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A242",
+   "type": "pricing_visit",
+   "days_ago": 78,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A270",
+   "type": "hiring_post",
+   "days_ago": 23,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A305",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A090",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A034",
+   "type": "pricing_visit",
+   "days_ago": 143,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A159",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A289",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A036",
+   "type": "pricing_visit",
+   "days_ago": 103,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A008",
+   "type": "hiring_post",
+   "days_ago": 44,
+   "detail": {
+    "role": "Warehouse Associate"
+   }
+  },
+  {
+   "account_id": "A103",
+   "type": "hiring_post",
+   "days_ago": 4,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A009",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A088",
+   "type": "pricing_visit",
+   "days_ago": 13,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A070",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A085",
+   "type": "funding_news",
+   "days_ago": 65,
+   "detail": {
+    "round": "Seed",
+    "amount_m": 3
+   }
+  },
+  {
+   "account_id": "A078",
+   "type": "pricing_visit",
+   "days_ago": 38,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A191",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A206",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A090",
+   "type": "hiring_post",
+   "days_ago": 9,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A016",
+   "type": "funding_news",
+   "days_ago": 0,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 59
+   }
+  },
+  {
+   "account_id": "A206",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A032",
+   "type": "pricing_visit",
+   "days_ago": 25,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A014",
+   "type": "hiring_post",
+   "days_ago": 7,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A219",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A144",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A270",
+   "type": "hiring_post",
+   "days_ago": 3,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A154",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A143",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A271",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A117",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A303",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A149",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A168",
+   "type": "usage_spike",
+   "days_ago": 9,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 309
+   }
+  },
+  {
+   "account_id": "A026",
+   "type": "pricing_visit",
+   "days_ago": 48,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A254",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A065",
+   "type": "hiring_post",
+   "days_ago": 16,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A065",
+   "type": "funding_news",
+   "days_ago": 10,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 31
+   }
+  },
+  {
+   "account_id": "A152",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A157",
+   "type": "hiring_post",
+   "days_ago": 20,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A186",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A137",
+   "type": "pricing_visit",
+   "days_ago": 33,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A290",
+   "type": "hiring_post",
+   "days_ago": 5,
+   "detail": {
+    "role": "Barista"
+   }
+  },
+  {
+   "account_id": "A155",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A065",
+   "type": "hiring_post",
+   "days_ago": 7,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A275",
+   "type": "pricing_visit",
+   "days_ago": 137,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A208",
+   "type": "hiring_post",
+   "days_ago": 5,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A282",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A073",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A080",
+   "type": "hiring_post",
+   "days_ago": 40,
+   "detail": {
+    "role": "Graphic Designer"
+   }
+  },
+  {
+   "account_id": "A144",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A034",
+   "type": "pricing_visit",
+   "days_ago": 123,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A295",
+   "type": "usage_spike",
+   "days_ago": 4,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 735
+   }
+  },
+  {
+   "account_id": "A027",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A208",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A071",
+   "type": "pricing_visit",
+   "days_ago": 28,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A025",
+   "type": "pricing_visit",
+   "days_ago": 146,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A037",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A197",
+   "type": "funding_news",
+   "days_ago": 112,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 16
+   }
+  },
+  {
+   "account_id": "A240",
+   "type": "job_change",
+   "days_ago": 2,
+   "detail": {
+    "person": "Kit Moreno",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A131",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A005",
+   "type": "hiring_post",
+   "days_ago": 7,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A189",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A135",
+   "type": "job_change",
+   "days_ago": 17,
+   "detail": {
+    "person": "Rae Lindqvist",
+    "new_title": "Director of Finance",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A117",
+   "type": "hiring_post",
+   "days_ago": 11,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A075",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A129",
+   "type": "funding_news",
+   "days_ago": 2,
+   "detail": {
+    "round": "Series A",
+    "amount_m": 19
+   }
+  },
+  {
+   "account_id": "A172",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A145",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A231",
+   "type": "hiring_post",
+   "days_ago": 8,
+   "detail": {
+    "role": "Warehouse Associate"
+   }
+  },
+  {
+   "account_id": "A300",
+   "type": "funding_news",
+   "days_ago": 15,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 28
+   }
+  },
+  {
+   "account_id": "A184",
+   "type": "usage_spike",
+   "days_ago": 0,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 767
+   }
+  },
+  {
+   "account_id": "A270",
+   "type": "funding_news",
+   "days_ago": 8,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 42
+   }
+  },
+  {
+   "account_id": "A230",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A103",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A211",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A160",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A092",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A150",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A259",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A145",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A149",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A209",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A121",
+   "type": "job_change",
+   "days_ago": 13,
+   "detail": {
+    "person": "Pat Lee",
+    "new_title": "Director of Finance",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A017",
+   "type": "job_change",
+   "days_ago": 19,
+   "detail": {
+    "person": "Sam Okafor",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A259",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A264",
+   "type": "funding_news",
+   "days_ago": 96,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 37
+   }
+  },
+  {
+   "account_id": "A057",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A074",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A241",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A188",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A070",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A203",
+   "type": "hiring_post",
+   "days_ago": 6,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A239",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A269",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A186",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A287",
+   "type": "hiring_post",
+   "days_ago": 4,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A288",
+   "type": "hiring_post",
+   "days_ago": 15,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A020",
+   "type": "hiring_post",
+   "days_ago": 18,
+   "detail": {
+    "role": "Graphic Designer"
+   }
+  },
+  {
+   "account_id": "A069",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A157",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A043",
+   "type": "usage_spike",
+   "days_ago": 3,
+   "detail": {
+    "users_involved": 21,
+    "change_pct": 171
+   }
+  },
+  {
+   "account_id": "A176",
+   "type": "usage_spike",
+   "days_ago": 2,
+   "detail": {
+    "users_involved": 19,
+    "change_pct": 43
+   }
+  },
+  {
+   "account_id": "A174",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A094",
+   "type": "hiring_post",
+   "days_ago": 9,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A038",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A064",
+   "type": "usage_spike",
+   "days_ago": 10,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 844
+   }
+  },
+  {
+   "account_id": "A215",
+   "type": "pricing_visit",
+   "days_ago": 114,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A248",
+   "type": "pricing_visit",
+   "days_ago": 59,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A028",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A249",
+   "type": "pricing_visit",
+   "days_ago": 56,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A068",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A288",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A195",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A200",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A045",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A207",
+   "type": "pricing_visit",
+   "days_ago": 109,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A073",
+   "type": "usage_spike",
+   "days_ago": 3,
+   "detail": {
+    "users_involved": 23,
+    "change_pct": 59
+   }
+  },
+  {
+   "account_id": "A119",
+   "type": "job_change",
+   "days_ago": 1,
+   "detail": {
+    "person": "Pat Lee",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A149",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A154",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A050",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A023",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A287",
+   "type": "hiring_post",
+   "days_ago": 4,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A217",
+   "type": "pricing_visit",
+   "days_ago": 7,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A297",
+   "type": "hiring_post",
+   "days_ago": 5,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A129",
+   "type": "hiring_post",
+   "days_ago": 0,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A054",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A011",
+   "type": "hiring_post",
+   "days_ago": 15,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A013",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A225",
+   "type": "pricing_visit",
+   "days_ago": 12,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A154",
+   "type": "hiring_post",
+   "days_ago": 16,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A304",
+   "type": "hiring_post",
+   "days_ago": 13,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A301",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A238",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A193",
+   "type": "funding_news",
+   "days_ago": 14,
+   "detail": {
+    "round": "Series A",
+    "amount_m": 16
+   }
+  },
+  {
+   "account_id": "A190",
+   "type": "hiring_post",
+   "days_ago": 9,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A111",
+   "type": "pricing_visit",
+   "days_ago": 9,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A079",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A159",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A272",
+   "type": "pricing_visit",
+   "days_ago": 135,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A036",
+   "type": "pricing_visit",
+   "days_ago": 107,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A023",
+   "type": "hiring_post",
+   "days_ago": 1,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A161",
+   "type": "pricing_visit",
+   "days_ago": 105,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A241",
+   "type": "hiring_post",
+   "days_ago": 17,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A069",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A212",
+   "type": "hiring_post",
+   "days_ago": 12,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A203",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A132",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A241",
+   "type": "hiring_post",
+   "days_ago": 5,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A102",
+   "type": "pricing_visit",
+   "days_ago": 14,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A243",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A194",
+   "type": "hiring_post",
+   "days_ago": 24,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A154",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A016",
+   "type": "hiring_post",
+   "days_ago": 9,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A036",
+   "type": "pricing_visit",
+   "days_ago": 117,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A276",
+   "type": "hiring_post",
+   "days_ago": 8,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A141",
+   "type": "pricing_visit",
+   "days_ago": 11,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A232",
+   "type": "pricing_visit",
+   "days_ago": 14,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A233",
+   "type": "hiring_post",
+   "days_ago": 9,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A148",
+   "type": "funding_news",
+   "days_ago": 16,
+   "detail": {
+    "round": "Series A",
+    "amount_m": 44
+   }
+  },
+  {
+   "account_id": "A215",
+   "type": "pricing_visit",
+   "days_ago": 114,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A207",
+   "type": "pricing_visit",
+   "days_ago": 104,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A204",
+   "type": "hiring_post",
+   "days_ago": 13,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A118",
+   "type": "hiring_post",
+   "days_ago": 14,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A110",
+   "type": "pricing_visit",
+   "days_ago": 4,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A016",
+   "type": "hiring_post",
+   "days_ago": 6,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A119",
+   "type": "pricing_visit",
+   "days_ago": 14,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A058",
+   "type": "pricing_visit",
+   "days_ago": 100,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A025",
+   "type": "pricing_visit",
+   "days_ago": 102,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A063",
+   "type": "hiring_post",
+   "days_ago": 6,
+   "detail": {
+    "role": "Controller"
+   }
+  },
+  {
+   "account_id": "A097",
+   "type": "usage_spike",
+   "days_ago": 9,
+   "detail": {
+    "users_involved": 27,
+    "change_pct": 150
+   }
+  },
+  {
+   "account_id": "A128",
+   "type": "pricing_visit",
+   "days_ago": 112,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A262",
+   "type": "pricing_visit",
+   "days_ago": 31,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A079",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A223",
+   "type": "hiring_post",
+   "days_ago": 6,
+   "detail": {
+    "role": "Head of Finance Ops"
+   }
+  },
+  {
+   "account_id": "A212",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A280",
+   "type": "hiring_post",
+   "days_ago": 6,
+   "detail": {
+    "role": "Billing Analyst"
+   }
+  },
+  {
+   "account_id": "A069",
+   "type": "hiring_post",
+   "days_ago": 14,
+   "detail": {
+    "role": "RevOps Manager"
+   }
+  },
+  {
+   "account_id": "A006",
+   "type": "pricing_visit",
+   "days_ago": 6,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A050",
+   "type": "job_change",
+   "days_ago": 12,
+   "detail": {
+    "person": "Jo Marsh",
+    "new_title": "VP Operations",
+    "was_champion": true
+   }
+  },
+  {
+   "account_id": "A188",
+   "type": "pricing_visit",
+   "days_ago": 2,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A251",
+   "type": "pricing_visit",
+   "days_ago": 40,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A069",
+   "type": "pricing_visit",
+   "days_ago": 8,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A027",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A179",
+   "type": "pricing_visit",
+   "days_ago": 79,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A017",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A068",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A047",
+   "type": "usage_spike",
+   "days_ago": 3,
+   "detail": {
+    "users_involved": 17,
+    "change_pct": 130
+   }
+  },
+  {
+   "account_id": "A194",
+   "type": "funding_news",
+   "days_ago": 22,
+   "detail": {
+    "round": "Series B",
+    "amount_m": 11
+   }
+  },
+  {
+   "account_id": "A246",
+   "type": "pricing_visit",
+   "days_ago": 25,
+   "detail": {
+    "pages": 1
+   }
+  },
+  {
+   "account_id": "A238",
+   "type": "pricing_visit",
+   "days_ago": 5,
+   "detail": {
+    "pages": 2
+   }
+  },
+  {
+   "account_id": "A195",
+   "type": "pricing_visit",
+   "days_ago": 1,
+   "detail": {
+    "pages": 3
+   }
+  },
+  {
+   "account_id": "A063",
+   "type": "pricing_visit",
+   "days_ago": 10,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A224",
+   "type": "usage_spike",
+   "days_ago": 0,
+   "detail": {
+    "users_involved": 1,
+    "change_pct": 343
+   }
+  },
+  {
+   "account_id": "A070",
+   "type": "pricing_visit",
+   "days_ago": 3,
+   "detail": {
+    "pages": 4
+   }
+  },
+  {
+   "account_id": "A141",
+   "type": "pricing_visit",
+   "days_ago": 0,
+   "detail": {
+    "pages": 3
+   }
+  }
+ ]
+}

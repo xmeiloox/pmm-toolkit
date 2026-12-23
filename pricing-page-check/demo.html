@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing page check: live demo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root { --bg:#ffffff; --plate:#f3f4f5; --ink:#14181a; --mute:#536068; --line:#b4bbbd; --sig:#2446b5;
+    --sans:"IBM Plex Sans",Arial,sans-serif; --head:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;
+    --mono:"IBM Plex Mono","Courier New",monospace; }
+  * { box-sizing:border-box; border-radius:0; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 var(--sans); }
+  main { max-width:980px; margin:0 auto; padding:32px 24px 64px; }
+  header { border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); padding:10px 0; display:flex; gap:16px; align-items:baseline; }
+  .code { font:500 13px var(--mono); color:var(--sig); letter-spacing:.06em; }
+  h1 { font:600 30px/1.1 var(--head); margin:0; }
+  h2 { font:600 17px var(--head); text-transform:uppercase; letter-spacing:.05em; border-bottom:1px solid var(--line); padding-bottom:4px; margin:28px 0 10px; }
+  p.lede { color:var(--mute); margin:12px 0 0; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:16px 0; }
+  button, select { font:500 14px var(--sans); background:var(--bg); color:var(--ink); border:1px solid var(--ink); padding:6px 12px; cursor:pointer; }
+  button.go { background:var(--ink); color:var(--bg); }
+  button:hover { border-color:var(--sig); color:var(--sig); }
+  button.go:hover { background:var(--sig); color:#fff; }
+  textarea { width:100%; height:220px; font:13px/1.4 var(--mono); border:1px solid var(--line); padding:8px; color:var(--ink); }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font:600 12px var(--mono); text-transform:uppercase; color:var(--mute); border-bottom:1px solid var(--ink); }
+  td.num { font-family:var(--mono); text-align:right; }
+  .verdict { font:700 40px var(--head); letter-spacing:.02em; }
+  .verdict.flag { color:var(--sig); }
+  ul.reasons { padding-left:18px; } ul.reasons li { margin:4px 0; }
+  .note { font-size:13px; color:var(--mute); border-left:2px solid var(--sig); padding-left:10px; margin-top:24px; }
+  .mono { font-family:var(--mono); font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+<header><span class="code">PP-01</span><h1>Pricing page check</h1></header>
+<p class="lede">Checks a SaaS pricing page against a price sensitivity survey before it goes live. Runs the same rules as the Python version, in your browser, on made-up sample data.</p>
+
+<div class="bar">
+  <select id="plan">
+    <option value="examples/planmoor.json">Sample page: original</option>
+    <option value="examples/planmoor-fixed.json">Sample page: revised</option>
+  </select>
+  <button class="go" id="run">Run the check</button>
+  <button id="planted">Run the planted error test</button>
+</div>
+<details><summary class="mono">Edit the pricing page JSON</summary><textarea id="json" spellcheck="false"></textarea></details>
+
+<div id="out"></div>
+<p class="note">Sample data only: Planmoor and all 202 survey answers are invented. The verdict is a starting point for a pricing review. A person decides what changes.</p>
+</main>
+<script src="check.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const get = (f) => fetch(f).then((r) => r.json());
+const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
+let rules, survey;
+async function loadPlan() { $("json").value = JSON.stringify(await get($("plan").value), null, 1); }
+async function run() {
+  let plan;
+  try { plan = JSON.parse($("json").value); } catch (e) { $("out").innerHTML = "<p>That JSON doesn't parse: " + esc(e.message) + "</p>"; return; }
+  const r = checkPricing(plan, survey, rules);
+  const rows = r.tiers.map((t) => `<tr><td>${esc(t.name)}</td><td class="num">$${t.price}</td><td class="num">${t.responses}</td>
+    <td class="num">${t.range ? "$" + t.range.low + " to $" + t.range.high : "-"}</td><td class="num">${t.range ? "$" + t.range.best : "-"}</td><td>${esc(t.status)}</td></tr>`).join("");
+  $("out").innerHTML = `<h2>Verdict</h2><div class="verdict ${r.verdict === "SHIP" ? "" : "flag"}">${r.verdict}</div>
+    ${r.reasons.length ? "<ul class='reasons'>" + r.reasons.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul>" : "<p>No leaks, no prices outside the range, no jumps that outrun value.</p>"}
+    <h2>Price range per tier</h2><table><tr><th>Tier</th><th>Price</th><th>Answers</th><th>Buyers accept</th><th>Best</th><th>Status</th></tr>${rows}</table>`;
+}
+async function planted() {
+  const p = await get("tests/planted/cases.json"), base = await get(p.base);
+  const s = runPlanted(p, base, survey, rules);
+  $("out").innerHTML = `<h2>Planted error test</h2><div class="verdict">${s.caught} of ${s.planted}</div><p>planted leaks caught, ${s.false_alarms} false alarms on the control pages.</p>
+    <table><tr><th>Case</th><th>Expected</th><th>Found</th></tr>${s.rows.map((x) => `<tr><td>${esc(x.name)}</td><td class="mono">${x.expected.join(", ") || "none"}</td><td class="mono">${x.found.join(", ") || "none"}</td></tr>`).join("")}</table>`;
+}
+(async () => {
+  [rules, survey] = await Promise.all([get("rules.json"), get("examples/survey.json")]);
+  await loadPlan(); run();
+})();
+$("plan").onchange = () => loadPlan().then(run);
+$("run").onclick = run;
+$("planted").onclick = planted;
+</script>
+</body>
+</html>

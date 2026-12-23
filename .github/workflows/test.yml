@@ -1,0 +1,33 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        folder:
+          - activation-finder
+          - ai-feature-eval
+          - battlecard-check
+          - enablement-coverage
+          - fintech-claims-precheck
+          - launch-tiering
+          - lifecycle-journey-check
+          - partner-fit-score
+          - pricing-page-check
+          - release-notes-check
+          - roi-case-builder
+          - signal-to-play
+          - store-listing-check
+          - win-loss-themes
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install pytest
+      - run: cd ${{ matrix.folder }} && python3 -m pytest -q

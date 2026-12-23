@@ -1,0 +1,3065 @@
+{
+ "note": "Sample data. Every company, person and number is made up.",
+ "accounts": [
+  {
+   "id": "A001",
+   "name": "Thornquist Labs",
+   "domain": "thornquistlabs.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 1381,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A002",
+   "name": "Umberfield Builders",
+   "domain": "umberfieldbuilders.example",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 1604,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A003",
+   "name": "Zellmark Foods",
+   "domain": "zellmarkfoods.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 8,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A004",
+   "name": "Everlind Builders",
+   "domain": "everlindbuilders.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 1814,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A005",
+   "name": "Yarrowgate Dental",
+   "domain": "yarrowgatedental.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 375,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A006",
+   "name": "Zephrane Analytics",
+   "domain": "zephraneanalytics.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 683,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A007",
+   "name": "Galewright Labs",
+   "domain": "galewrightlabs.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 1476,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A008",
+   "name": "Dunmarch Clinics",
+   "domain": "dunmarchclinics.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 2092,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A009",
+   "name": "Zellmark Energy",
+   "domain": "zellmarkenergy.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 1305,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A010",
+   "name": "Silverlade Studios",
+   "domain": "silverladestudios.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 241,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A011",
+   "name": "Kestrelmont Studios",
+   "domain": "kestrelmontstudios.example",
+   "region": "NA-Central",
+   "industry": "construction",
+   "employees": 112,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A012",
+   "name": "Cresswick Dental",
+   "domain": "cresswickdental.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 1144,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A013",
+   "name": "Bellmarch Logistics",
+   "domain": "bellmarchlogistics.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 803,
+   "is_customer": false,
+   "open_opportunity": true
+  },
+  {
+   "id": "A014",
+   "name": "Wrenhollis Foods",
+   "domain": "wrenhollisfoods.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 993,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A015",
+   "name": "Aldervane Energy",
+   "domain": "aldervaneenergy.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 2221,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A016",
+   "name": "Zellmark Analytics",
+   "domain": "zellmarkanalytics.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 1999,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A017",
+   "name": "Wrenhollis Labs",
+   "domain": "wrenhollislabs.example",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 86,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A018",
+   "name": "Fernholt Retail",
+   "domain": "fernholtretail.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 7,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A019",
+   "name": "Zephrane Foods",
+   "domain": "zephranefoods.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 1523,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A020",
+   "name": "Everlind Labs",
+   "domain": "everlindlabs.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 911,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A021",
+   "name": "Galewright Foods",
+   "domain": "galewrightfoods.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 1942,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A022",
+   "name": "Merrowgate Foods",
+   "domain": "merrowgatefoods.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 950,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A023",
+   "name": "Wexcombe Builders",
+   "domain": "wexcombebuilders.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 1416,
+   "is_customer": false,
+   "open_opportunity": true
+  },
+  {
+   "id": "A024",
+   "name": "Zellmark Dental",
+   "domain": "zellmarkdental.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 9,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A025",
+   "name": "Quorvale Foods",
+   "domain": "quorvalefoods.example",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 1930,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A026",
+   "name": "Aldervane Studios",
+   "domain": "aldervanestudios.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 1301,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A027",
+   "name": "Merrowgate Health",
+   "domain": "merrowgatehealth.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 1251,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A028",
+   "name": "Orrindale Logistics",
+   "domain": "orrindalelogistics.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 287,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A029",
+   "name": "Quorvale Retail",
+   "domain": "quorvaleretail.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 2144,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A030",
+   "name": "Bellmarch Builders",
+   "domain": "bellmarchbuilders.example",
+   "region": "NA-East",
+   "industry": "services",
+   "employees": 2428,
+   "is_customer": false,
+   "open_opportunity": true
+  },
+  {
+   "id": "A031",
+   "name": "Aldervane Logistics",
+   "domain": "aldervanelogistics.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 866,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A032",
+   "name": "Silverlade Labs",
+   "domain": "silverladelabs.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 722,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A033",
+   "name": "Galewright Health",
+   "domain": "galewrighthealth.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 2246,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A034",
+   "name": "Yarrowgate Health",
+   "domain": "yarrowgatehealth.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 1808,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A035",
+   "name": "Wrenhollis Studios",
+   "domain": "wrenhollisstudios.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 195,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A036",
+   "name": "Fernholt Builders",
+   "domain": "fernholtbuilders.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 2213,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A037",
+   "name": "Orrindale Studios",
+   "domain": "orrindalestudios.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 1370,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A038",
+   "name": "Vantreece Analytics",
+   "domain": "vantreeceanalytics.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 932,
+   "is_customer": false,
+   "open_opportunity": true
+  },
+  {
+   "id": "A039",
+   "name": "Jessamont Logistics",
+   "domain": "jessamontlogistics.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 860,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A040",
+   "name": "Pellworth Logistics",
+   "domain": "pellworthlogistics.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 1884,
+   "is_customer": false,
+   "open_opportunity": true
+  },
+  {
+   "id": "A041",
+   "name": "Silverlade Clinics",
+   "domain": "silverladeclinics.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 5,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A042",
+   "name": "Wexcombe Retail",
+   "domain": "wexcomberetail.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 153,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A043",
+   "name": "Galewright Logistics",
+   "domain": "galewrightlogistics.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 817,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A044",
+   "name": "Stavenmoor Retail",
+   "domain": "stavenmoorretail.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 570,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A045",
+   "name": "Zellmark Health",
+   "domain": "zellmarkhealth.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 494,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A046",
+   "name": "Thornquist Analytics",
+   "domain": "thornquistanalytics.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 1644,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A047",
+   "name": "Dunmarch Freight",
+   "domain": "dunmarchfreight.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 2210,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A048",
+   "name": "Jessamont Clinics",
+   "domain": "jessamontclinics.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 2106,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A049",
+   "name": "Wexcombe Labs",
+   "domain": "wexcombelabs.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 731,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A050",
+   "name": "Everlind Freight",
+   "domain": "everlindfreight.example",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 1376,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A051",
+   "name": "Kestrelmont Freight",
+   "domain": "kestrelmontfreight.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 1286,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A052",
+   "name": "Aldervane Health",
+   "domain": "aldervanehealth.example",
+   "region": "NA-Central",
+   "industry": "construction",
+   "employees": 1927,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A053",
+   "name": "Jessamont Foods",
+   "domain": "jessamontfoods.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 1835,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A054",
+   "name": "Umberfield Health",
+   "domain": "umberfieldhealth.example",
+   "region": "NA-Central",
+   "industry": "construction",
+   "employees": 4,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A055",
+   "name": "Vantreece Foods",
+   "domain": "vantreecefoods.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 296,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A056",
+   "name": "Quorvale Studios",
+   "domain": "quorvalestudios.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 2040,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A057",
+   "name": "Bellmarch Labs",
+   "domain": "bellmarchlabs.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 622,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A058",
+   "name": "Wexcombe Analytics",
+   "domain": "wexcombeanalytics.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 2224,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A059",
+   "name": "Vantreece Labs",
+   "domain": "vantreecelabs.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 1978,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A060",
+   "name": "Bellmarch Freight",
+   "domain": "bellmarchfreight.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 2255,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A061",
+   "name": "Galewright Analytics",
+   "domain": "galewrightanalytics.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 2010,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A062",
+   "name": "Zephrane Dental",
+   "domain": "zephranedental.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 1240,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A063",
+   "name": "Jessamont Analytics",
+   "domain": "jessamontanalytics.example",
+   "region": "NA-East",
+   "industry": "services",
+   "employees": 2310,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A064",
+   "name": "Orrindale Retail",
+   "domain": "orrindaleretail.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 1107,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A065",
+   "name": "Umberfield Freight",
+   "domain": "umberfieldfreight.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 284,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A066",
+   "name": "Jessamont Health",
+   "domain": "jessamonthealth.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 740,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A067",
+   "name": "Cresswick Builders",
+   "domain": "cresswickbuilders.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 786,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A068",
+   "name": "Quellmont Foods",
+   "domain": "quellmontfoods.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 2440,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A069",
+   "name": "Galewright Retail",
+   "domain": "galewrightretail.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 2289,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A070",
+   "name": "Zephrane Logistics",
+   "domain": "zephranelogistics.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 261,
+   "is_customer": false,
+   "open_opportunity": true
+  },
+  {
+   "id": "A071",
+   "name": "Pellworth Labs",
+   "domain": "pellworthlabs.example",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 1204,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A072",
+   "name": "Dellmarch Freight",
+   "domain": "dellmarchfreight.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 2079,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A073",
+   "name": "Vantreece Freight",
+   "domain": "vantreecefreight.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 765,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A074",
+   "name": "Vantreece Retail",
+   "domain": "vantreeceretail.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 3,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A075",
+   "name": "Bellmarch Analytics",
+   "domain": "bellmarchanalytics.edu.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 6,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A076",
+   "name": "Quellmont Analytics",
+   "domain": "quellmontanalytics.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 1608,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A077",
+   "name": "Everlind Dental",
+   "domain": "everlinddental.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 120,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A078",
+   "name": "Cresswick Logistics",
+   "domain": "cresswicklogistics.example",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 1296,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A079",
+   "name": "Jessamont Studios",
+   "domain": "jessamontstudios.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 2135,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A080",
+   "name": "Wexcombe Dental",
+   "domain": "wexcombedental.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 42,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A081",
+   "name": "Bellmarch Retail",
+   "domain": "bellmarchretail.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 45,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A082",
+   "name": "Dellmarch Foods",
+   "domain": "dellmarchfoods.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 205,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A083",
+   "name": "Yarrowgate Labs",
+   "domain": "yarrowgatelabs.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 868,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A084",
+   "name": "Silverlade Foods",
+   "domain": "silverladefoods.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 1198,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A085",
+   "name": "Orrindale Clinics",
+   "domain": "orrindaleclinics.example",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 888,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A086",
+   "name": "Quellmont Freight",
+   "domain": "quellmontfreight.example",
+   "region": "NA-East",
+   "industry": "services",
+   "employees": 1099,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A087",
+   "name": "Bellmarch Studios",
+   "domain": "bellmarchstudios.example",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 675,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A088",
+   "name": "Quellmont Studios",
+   "domain": "quellmontstudios.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 682,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A089",
+   "name": "Stavenmoor Dental",
+   "domain": "stavenmoordental.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 645,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A090",
+   "name": "Wexcombe Logistics",
+   "domain": "wexcombelogistics.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 527,
+   "is_customer": false,
+   "open_opportunity": true
+  },
+  {
+   "id": "A091",
+   "name": "Umberfield Dental",
+   "domain": "umberfielddental.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 1386,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A092",
+   "name": "Quorvale Builders",
+   "domain": "quorvalebuilders.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 1504,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A093",
+   "name": "Zephrane Labs",
+   "domain": "zephranelabs.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 2048,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A094",
+   "name": "Thornquist Studios",
+   "domain": "thornquiststudios.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 1978,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A095",
+   "name": "Jessamont Dental",
+   "domain": "jessamontdental.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 1280,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A096",
+   "name": "Dellmarch Studios",
+   "domain": "dellmarchstudios.example",
+   "region": "NA-Central",
+   "industry": "construction",
+   "employees": 690,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A097",
+   "name": "Stavenmoor Studios",
+   "domain": "stavenmoorstudios.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 2014,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A098",
+   "name": "Everlind Clinics",
+   "domain": "everlindclinics.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 1311,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A099",
+   "name": "Fernholt Energy",
+   "domain": "fernholtenergy.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 765,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A100",
+   "name": "Dellmarch Analytics",
+   "domain": "dellmarchanalytics.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 2329,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A101",
+   "name": "Stavenmoor Labs",
+   "domain": "stavenmoorlabs.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 1288,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A102",
+   "name": "Wexcombe Clinics",
+   "domain": "wexcombeclinics.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 409,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A103",
+   "name": "Galewright Clinics",
+   "domain": "galewrightclinics.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 1428,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A104",
+   "name": "Quorvale Logistics",
+   "domain": "quorvalelogistics.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 795,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A105",
+   "name": "Zephrane Builders",
+   "domain": "zephranebuilders.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 1102,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A106",
+   "name": "Silverlade Logistics",
+   "domain": "silverladelogistics.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 1819,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A107",
+   "name": "Dellmarch Labs",
+   "domain": "dellmarchlabs.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 2487,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A108",
+   "name": "Jessamont Builders",
+   "domain": "jessamontbuilders.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 1298,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A109",
+   "name": "Wrenhollis Energy",
+   "domain": "wrenhollisenergy.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 995,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A110",
+   "name": "Thornquist Clinics",
+   "domain": "thornquistclinics.example",
+   "region": "NA-East",
+   "industry": "services",
+   "employees": 9,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A111",
+   "name": "Thornquist Health",
+   "domain": "thornquisthealth.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 2208,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A112",
+   "name": "Zellmark Clinics",
+   "domain": "zellmarkclinics.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 1907,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A113",
+   "name": "Silverlade Retail",
+   "domain": "silverladeretail.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 2151,
+   "is_customer": false,
+   "open_opportunity": true
+  },
+  {
+   "id": "A114",
+   "name": "Silverlade Freight",
+   "domain": "silverladefreight.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 2352,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A115",
+   "name": "Vantreece Studios",
+   "domain": "vantreecestudios.example",
+   "region": "NA-Central",
+   "industry": "construction",
+   "employees": 774,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A116",
+   "name": "Wrenhollis Dental",
+   "domain": "wrenhollisdental.example",
+   "region": "NA-East",
+   "industry": "services",
+   "employees": 568,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A117",
+   "name": "Jessamont Freight",
+   "domain": "jessamontfreight.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 1225,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A118",
+   "name": "Zellmark Studios",
+   "domain": "zellmarkstudios.example",
+   "region": "NA-Central",
+   "industry": "construction",
+   "employees": 1953,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A119",
+   "name": "Dellmarch Health",
+   "domain": "dellmarchhealth.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 81,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A120",
+   "name": "Zephrane Health",
+   "domain": "zephranehealth.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 2223,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A121",
+   "name": "Umberfield Clinics",
+   "domain": "umberfieldclinics.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 390,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A122",
+   "name": "Kestrelmont Analytics",
+   "domain": "kestrelmontanalytics.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 119,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A123",
+   "name": "Dellmarch Builders",
+   "domain": "dellmarchbuilders.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 993,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A124",
+   "name": "Quellmont Builders",
+   "domain": "quellmontbuilders.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 739,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A125",
+   "name": "Orrindale Freight",
+   "domain": "orrindalefreight.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 1966,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A126",
+   "name": "Stavenmoor Freight",
+   "domain": "stavenmoorfreight.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 1982,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A127",
+   "name": "Zephrane Studios",
+   "domain": "zephranestudios.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 1427,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A128",
+   "name": "Yarrowgate Energy",
+   "domain": "yarrowgateenergy.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 639,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A129",
+   "name": "Fernholt Labs",
+   "domain": "fernholtlabs.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 2065,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A130",
+   "name": "Everlind Retail",
+   "domain": "everlindretail.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 1968,
+   "is_customer": false,
+   "open_opportunity": true
+  },
+  {
+   "id": "A131",
+   "name": "Quorvale Clinics",
+   "domain": "quorvaleclinics.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 238,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A132",
+   "name": "Quorvale Health",
+   "domain": "quorvalehealth.edu.example",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 3,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A133",
+   "name": "Everlind Foods",
+   "domain": "everlindfoods.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 1891,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A134",
+   "name": "Orrindale Health",
+   "domain": "orrindalehealth.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 2079,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A135",
+   "name": "Jessamont Labs",
+   "domain": "jessamontlabs.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 2352,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A136",
+   "name": "Wrenhollis Freight",
+   "domain": "wrenhollisfreight.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 300,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A137",
+   "name": "Thornquist Energy",
+   "domain": "thornquistenergy.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 673,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A138",
+   "name": "Thornquist Foods",
+   "domain": "thornquistfoods.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 1946,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A139",
+   "name": "Everlind Studios",
+   "domain": "everlindstudios.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 287,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A140",
+   "name": "Pellworth Health",
+   "domain": "pellworthhealth.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 695,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A141",
+   "name": "Cresswick Health",
+   "domain": "cresswickhealth.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 8,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A142",
+   "name": "Dunmarch Health",
+   "domain": "dunmarchhealth.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 1384,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A143",
+   "name": "Quorvale Dental",
+   "domain": "quorvaledental.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 1872,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A144",
+   "name": "Fernholt Studios",
+   "domain": "fernholtstudios.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 1889,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A145",
+   "name": "Kestrelmont Builders",
+   "domain": "kestrelmontbuilders.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 7,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A146",
+   "name": "Silverlade Dental",
+   "domain": "silverladedental.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 1635,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A147",
+   "name": "Kestrelmont Energy",
+   "domain": "kestrelmontenergy.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 1406,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A148",
+   "name": "Orrindale Analytics",
+   "domain": "orrindaleanalytics.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 2471,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A149",
+   "name": "Dellmarch Dental",
+   "domain": "dellmarchdental.example",
+   "region": "NA-East",
+   "industry": "services",
+   "employees": 2360,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A150",
+   "name": "Stavenmoor Analytics",
+   "domain": "stavenmooranalytics.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 2243,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A151",
+   "name": "Fernholt Freight",
+   "domain": "fernholtfreight.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 1980,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A152",
+   "name": "Everlind Analytics",
+   "domain": "everlindanalytics.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 2259,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A153",
+   "name": "Everlind Energy",
+   "domain": "everlindenergy.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 2441,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A154",
+   "name": "Zellmark Freight",
+   "domain": "zellmarkfreight.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 832,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A155",
+   "name": "Dunmarch Foods",
+   "domain": "dunmarchfoods.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 2378,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A156",
+   "name": "Orrindale Dental",
+   "domain": "orrindaledental.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 1403,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A157",
+   "name": "Orrindale Builders",
+   "domain": "orrindalebuilders.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 2315,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A158",
+   "name": "Dellmarch Energy",
+   "domain": "dellmarchenergy.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 1292,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A159",
+   "name": "Aldervane Analytics",
+   "domain": "aldervaneanalytics.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 1779,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A160",
+   "name": "Cresswick Clinics",
+   "domain": "cresswickclinics.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 5,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A161",
+   "name": "Wrenhollis Health",
+   "domain": "wrenhollishealth.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 1689,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A162",
+   "name": "Vantreece Health",
+   "domain": "vantreecehealth.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 393,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A163",
+   "name": "Yarrowgate Clinics",
+   "domain": "yarrowgateclinics.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 220,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A164",
+   "name": "Orrindale Labs",
+   "domain": "orrindalelabs.example",
+   "region": "NA-East",
+   "industry": "services",
+   "employees": 2266,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A165",
+   "name": "Wexcombe Studios",
+   "domain": "wexcombestudios.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 975,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A166",
+   "name": "Merrowgate Analytics",
+   "domain": "merrowgateanalytics.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 2212,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A167",
+   "name": "Dellmarch Clinics",
+   "domain": "dellmarchclinics.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 1816,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A168",
+   "name": "Stavenmoor Clinics",
+   "domain": "stavenmoorclinics.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 2225,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A169",
+   "name": "Stavenmoor Builders",
+   "domain": "stavenmoorbuilders.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 8,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A170",
+   "name": "Quorvale Freight",
+   "domain": "quorvalefreight.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 1123,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A171",
+   "name": "Thornquist Retail",
+   "domain": "thornquistretail.example",
+   "region": "NA-East",
+   "industry": "services",
+   "employees": 446,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A172",
+   "name": "Dellmarch Logistics",
+   "domain": "dellmarchlogistics.example",
+   "region": "NA-Central",
+   "industry": "construction",
+   "employees": 832,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A173",
+   "name": "Thornquist Logistics",
+   "domain": "thornquistlogistics.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 1108,
+   "is_customer": false,
+   "open_opportunity": true
+  },
+  {
+   "id": "A174",
+   "name": "Umberfield Studios",
+   "domain": "umberfieldstudios.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 104,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A175",
+   "name": "Kestrelmont Clinics",
+   "domain": "kestrelmontclinics.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 2496,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A176",
+   "name": "Silverlade Energy",
+   "domain": "silverladeenergy.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 2070,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A177",
+   "name": "Merrowgate Labs",
+   "domain": "merrowgatelabs.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 2198,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A178",
+   "name": "Yarrowgate Foods",
+   "domain": "yarrowgatefoods.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 372,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A179",
+   "name": "Kestrelmont Health",
+   "domain": "kestrelmonthealth.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 896,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A180",
+   "name": "Galewright Energy",
+   "domain": "galewrightenergy.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 1516,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A181",
+   "name": "Silverlade Builders",
+   "domain": "silverladebuilders.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 368,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A182",
+   "name": "Fernholt Analytics",
+   "domain": "fernholtanalytics.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 1299,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A183",
+   "name": "Merrowgate Dental",
+   "domain": "merrowgatedental.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 413,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A184",
+   "name": "Wrenhollis Analytics",
+   "domain": "wrenhollisanalytics.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 2264,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A185",
+   "name": "Zellmark Labs",
+   "domain": "zellmarklabs.example",
+   "region": "NA-East",
+   "industry": "services",
+   "employees": 1348,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A186",
+   "name": "Pellworth Dental",
+   "domain": "pellworthdental.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 2325,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A187",
+   "name": "Merrowgate Builders",
+   "domain": "merrowgatebuilders.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 413,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A188",
+   "name": "Dunmarch Builders",
+   "domain": "dunmarchbuilders.example",
+   "region": "NA-Central",
+   "industry": "construction",
+   "employees": 1408,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A189",
+   "name": "Kestrelmont Dental",
+   "domain": "kestrelmontdental.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 2467,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A190",
+   "name": "Quellmont Health",
+   "domain": "quellmonthealth.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 2251,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A191",
+   "name": "Cresswick Studios",
+   "domain": "cresswickstudios.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 1344,
+   "is_customer": true,
+   "open_opportunity": true
+  },
+  {
+   "id": "A192",
+   "name": "Vantreece Clinics",
+   "domain": "vantreececlinics.example",
+   "region": "NA-Central",
+   "industry": "construction",
+   "employees": 238,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A193",
+   "name": "Aldervane Foods",
+   "domain": "aldervanefoods.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 2362,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A194",
+   "name": "Merrowgate Energy",
+   "domain": "merrowgateenergy.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 1469,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A195",
+   "name": "Quellmont Retail",
+   "domain": "quellmontretail.example",
+   "region": "NA-East",
+   "industry": "services",
+   "employees": 533,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A196",
+   "name": "Yarrowgate Analytics",
+   "domain": "yarrowgateanalytics.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 1783,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A197",
+   "name": "Wexcombe Freight",
+   "domain": "wexcombefreight.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 52,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A198",
+   "name": "Cresswick Retail",
+   "domain": "cresswickretail.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 1742,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A199",
+   "name": "Wrenhollis Logistics",
+   "domain": "wrenhollislogistics.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 1434,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A200",
+   "name": "Dunmarch Labs",
+   "domain": "dunmarchlabs.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 2222,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A201",
+   "name": "Umberfield Logistics",
+   "domain": "umberfieldlogistics.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 760,
+   "is_customer": true,
+   "open_opportunity": true
+  },
+  {
+   "id": "A202",
+   "name": "Vantreece Dental",
+   "domain": "vantreecedental.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 2194,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A203",
+   "name": "Dunmarch Retail",
+   "domain": "dunmarchretail.example",
+   "region": "NA-Central",
+   "industry": "construction",
+   "employees": 725,
+   "is_customer": false,
+   "open_opportunity": true
+  },
+  {
+   "id": "A204",
+   "name": "Pellworth Builders",
+   "domain": "pellworthbuilders.example",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 709,
+   "is_customer": true,
+   "open_opportunity": true
+  },
+  {
+   "id": "A205",
+   "name": "Cresswick Labs",
+   "domain": "cresswicklabs.example",
+   "region": "NA-Central",
+   "industry": "construction",
+   "employees": 246,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A206",
+   "name": "Merrowgate Retail",
+   "domain": "merrowgateretail.edu.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 3,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A207",
+   "name": "Stavenmoor Energy",
+   "domain": "stavenmoorenergy.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 1992,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A208",
+   "name": "Umberfield Energy",
+   "domain": "umberfieldenergy.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 843,
+   "is_customer": false,
+   "open_opportunity": true
+  },
+  {
+   "id": "A209",
+   "name": "Pellworth Analytics",
+   "domain": "pellworthanalytics.edu.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 4,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A210",
+   "name": "Galewright Dental",
+   "domain": "galewrightdental.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 877,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A211",
+   "name": "Jessamont Retail",
+   "domain": "jessamontretail.edu.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 6,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A212",
+   "name": "Merrowgate Logistics",
+   "domain": "merrowgatelogistics.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 625,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A213",
+   "name": "Bellmarch Health",
+   "domain": "bellmarchhealth.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 4,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A214",
+   "name": "Fernholt Clinics",
+   "domain": "fernholtclinics.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 1501,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A215",
+   "name": "Quellmont Energy",
+   "domain": "quellmontenergy.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 287,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A216",
+   "name": "Kestrelmont Logistics",
+   "domain": "kestrelmontlogistics.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 1667,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A217",
+   "name": "Vantreece Builders",
+   "domain": "vantreecebuilders.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 2226,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A218",
+   "name": "Aldervane Builders",
+   "domain": "aldervanebuilders.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 71,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A219",
+   "name": "Zellmark Logistics",
+   "domain": "zellmarklogistics.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 1782,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A220",
+   "name": "Merrowgate Freight",
+   "domain": "merrowgatefreight.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 1925,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A221",
+   "name": "Dunmarch Logistics",
+   "domain": "dunmarchlogistics.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 1458,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A222",
+   "name": "Wrenhollis Retail",
+   "domain": "wrenhollisretail.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 7,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A223",
+   "name": "Bellmarch Dental",
+   "domain": "bellmarchdental.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 2131,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A224",
+   "name": "Zephrane Retail",
+   "domain": "zephraneretail.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 784,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A225",
+   "name": "Silverlade Health",
+   "domain": "silverladehealth.edu.example",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 7,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A226",
+   "name": "Stavenmoor Logistics",
+   "domain": "stavenmoorlogistics.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 1860,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A227",
+   "name": "Umberfield Labs",
+   "domain": "umberfieldlabs.example",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 1031,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A228",
+   "name": "Pellworth Clinics",
+   "domain": "pellworthclinics.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 979,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A229",
+   "name": "Jessamont Energy",
+   "domain": "jessamontenergy.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 2292,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A230",
+   "name": "Fernholt Logistics",
+   "domain": "fernholtlogistics.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 4,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A231",
+   "name": "Dunmarch Dental",
+   "domain": "dunmarchdental.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 2316,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A232",
+   "name": "Vantreece Logistics",
+   "domain": "vantreecelogistics.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 1586,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A233",
+   "name": "Pellworth Studios",
+   "domain": "pellworthstudios.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 899,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A234",
+   "name": "Quorvale Labs",
+   "domain": "quorvalelabs.example",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 302,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A235",
+   "name": "Cresswick Analytics",
+   "domain": "cresswickanalytics.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 882,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A236",
+   "name": "Cresswick Freight",
+   "domain": "cresswickfreight.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 2438,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A237",
+   "name": "Umberfield Analytics",
+   "domain": "umberfieldanalytics.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 2451,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A238",
+   "name": "Orrindale Energy",
+   "domain": "orrindaleenergy.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 6,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A239",
+   "name": "Yarrowgate Studios",
+   "domain": "yarrowgatestudios.example",
+   "region": "NA-Central",
+   "industry": "construction",
+   "employees": 1799,
+   "is_customer": false,
+   "open_opportunity": true
+  },
+  {
+   "id": "A240",
+   "name": "Merrowgate Clinics",
+   "domain": "merrowgateclinics.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 1000,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A241",
+   "name": "Merrowgate Studios",
+   "domain": "merrowgatestudios.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 1325,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A242",
+   "name": "Zellmark Retail",
+   "domain": "zellmarkretail.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 2014,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A243",
+   "name": "Everlind Health",
+   "domain": "everlindhealth.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 652,
+   "is_customer": false,
+   "open_opportunity": true
+  },
+  {
+   "id": "A244",
+   "name": "Pellworth Energy",
+   "domain": "pellworthenergy.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 2031,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A245",
+   "name": "Yarrowgate Logistics",
+   "domain": "yarrowgatelogistics.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 397,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A246",
+   "name": "Dunmarch Studios",
+   "domain": "dunmarchstudios.example",
+   "region": "NA-East",
+   "industry": "services",
+   "employees": 301,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A247",
+   "name": "Wexcombe Foods",
+   "domain": "wexcombefoods.example",
+   "region": "NA-East",
+   "industry": "services",
+   "employees": 1545,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A248",
+   "name": "Pellworth Retail",
+   "domain": "pellworthretail.example",
+   "region": "NA-Central",
+   "industry": "construction",
+   "employees": 445,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A249",
+   "name": "Zephrane Clinics",
+   "domain": "zephraneclinics.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 2404,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A250",
+   "name": "Thornquist Freight",
+   "domain": "thornquistfreight.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 1470,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A251",
+   "name": "Quorvale Energy",
+   "domain": "quorvaleenergy.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 289,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A252",
+   "name": "Quellmont Dental",
+   "domain": "quellmontdental.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 2256,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A253",
+   "name": "Zephrane Freight",
+   "domain": "zephranefreight.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 2151,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A254",
+   "name": "Quellmont Clinics",
+   "domain": "quellmontclinics.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 994,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A255",
+   "name": "Bellmarch Clinics",
+   "domain": "bellmarchclinics.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 751,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A256",
+   "name": "Kestrelmont Labs",
+   "domain": "kestrelmontlabs.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 1356,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A257",
+   "name": "Pellworth Freight",
+   "domain": "pellworthfreight.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 1176,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A258",
+   "name": "Aldervane Retail",
+   "domain": "aldervaneretail.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 1431,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A259",
+   "name": "Thornquist Builders",
+   "domain": "thornquistbuilders.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 2479,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A260",
+   "name": "Dunmarch Analytics",
+   "domain": "dunmarchanalytics.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 239,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A261",
+   "name": "Bellmarch Energy",
+   "domain": "bellmarchenergy.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 1119,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A262",
+   "name": "Galewright Studios",
+   "domain": "galewrightstudios.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 787,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A263",
+   "name": "Wrenhollis Clinics",
+   "domain": "wrenhollisclinics.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 1723,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A264",
+   "name": "Fernholt Dental",
+   "domain": "fernholtdental.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 1289,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A265",
+   "name": "Everlind Logistics",
+   "domain": "everlindlogistics.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 439,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A266",
+   "name": "Fernholt Foods",
+   "domain": "fernholtfoods.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 1666,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A267",
+   "name": "Orrindale Foods",
+   "domain": "orrindalefoods.example",
+   "region": "NA-East",
+   "industry": "services",
+   "employees": 1574,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A268",
+   "name": "Wexcombe Energy",
+   "domain": "wexcombeenergy.example",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 1053,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A269",
+   "name": "Zellmark Builders",
+   "domain": "zellmarkbuilders.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 756,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A270",
+   "name": "Zephrane Energy",
+   "domain": "zephraneenergy.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 2106,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A271",
+   "name": "Silverlade Analytics",
+   "domain": "silverladeanalytics.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 1190,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A272",
+   "name": "Thornquist Dental",
+   "domain": "thornquistdental.example",
+   "region": "NA-Central",
+   "industry": "construction",
+   "employees": 2089,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A273",
+   "name": "Vantreece Energy",
+   "domain": "vantreeceenergy.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 1177,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A274",
+   "name": "Quellmont Labs",
+   "domain": "quellmontlabs.example",
+   "region": "NA-Central",
+   "industry": "healthcare",
+   "employees": 2225,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A275",
+   "name": "Quellmont Logistics",
+   "domain": "quellmontlogistics.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 1274,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A276",
+   "name": "Galewright Freight",
+   "domain": "galewrightfreight.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 1282,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A277",
+   "name": "Yarrowgate Retail",
+   "domain": "yarrowgateretail.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 1172,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A278",
+   "name": "Stavenmoor Health",
+   "domain": "stavenmoorhealth.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 2493,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A279",
+   "name": "Kestrelmont Foods",
+   "domain": "kestrelmontfoods.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 2408,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A280",
+   "name": "Aldervane Clinics",
+   "domain": "aldervaneclinics.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 2272,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A281",
+   "name": "Cresswick Foods",
+   "domain": "cresswickfoods.edu.example",
+   "region": "NA-East",
+   "industry": "logistics",
+   "employees": 3,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A282",
+   "name": "Umberfield Retail",
+   "domain": "umberfieldretail.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 8,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A283",
+   "name": "Stavenmoor Foods",
+   "domain": "stavenmoorfoods.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 62,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A284",
+   "name": "Dellmarch Retail",
+   "domain": "dellmarchretail.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 1630,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A285",
+   "name": "Quorvale Analytics",
+   "domain": "quorvaleanalytics.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 590,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A286",
+   "name": "Kestrelmont Retail",
+   "domain": "kestrelmontretail.example",
+   "region": "NA-East",
+   "industry": "retail",
+   "employees": 1682,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A287",
+   "name": "Aldervane Labs",
+   "domain": "aldervanelabs.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 1570,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A288",
+   "name": "Umberfield Foods",
+   "domain": "umberfieldfoods.example",
+   "region": "NA-Central",
+   "industry": "services",
+   "employees": 1081,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A289",
+   "name": "Wrenhollis Builders",
+   "domain": "wrenhollisbuilders.edu.example",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 3,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A290",
+   "name": "Aldervane Freight",
+   "domain": "aldervanefreight.example",
+   "region": "NA-Central",
+   "industry": "retail",
+   "employees": 93,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A291",
+   "name": "Fernholt Health",
+   "domain": "fernholthealth.example",
+   "region": "NA-Central",
+   "industry": "construction",
+   "employees": 1466,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A292",
+   "name": "Dunmarch Energy",
+   "domain": "dunmarchenergy.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 654,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A293",
+   "name": "Galewright Builders",
+   "domain": "galewrightbuilders.example",
+   "region": "NA-West",
+   "industry": "logistics",
+   "employees": 273,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A294",
+   "name": "Wexcombe Health",
+   "domain": "wexcombehealth.example",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 1369,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A295",
+   "name": "Pellworth Foods",
+   "domain": "pellworthfoods.example",
+   "region": "NA-East",
+   "industry": "healthcare",
+   "employees": 607,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A296",
+   "name": "Bellmarch Foods",
+   "domain": "bellmarchfoods.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 1967,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A297",
+   "name": "Aldervane Dental",
+   "domain": "aldervanedental.example",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 366,
+   "is_customer": false,
+   "open_opportunity": true
+  },
+  {
+   "id": "A298",
+   "name": "Yarrowgate Freight",
+   "domain": "yarrowgatefreight.example",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 2437,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A299",
+   "name": "Yarrowgate Builders",
+   "domain": "yarrowgatebuilders.example",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 2075,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A300",
+   "name": "Cresswick Energy",
+   "domain": "cresswickenergy.example",
+   "region": "NA-West",
+   "industry": "construction",
+   "employees": 339,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A301",
+   "name": "Thornquist Foods",
+   "domain": "www.THORNQUISTFOODS.EXAMPLE",
+   "region": "NA-West",
+   "industry": "services",
+   "employees": 1946,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A302",
+   "name": "Dunmarch Freight",
+   "domain": "www.DUNMARCHFREIGHT.EXAMPLE",
+   "region": "NA-West",
+   "industry": "healthcare",
+   "employees": 2210,
+   "is_customer": true,
+   "open_opportunity": false
+  },
+  {
+   "id": "A303",
+   "name": "Quorvale Health",
+   "domain": "www.QUORVALEHEALTH.EDU.EXAMPLE",
+   "region": "NA-West",
+   "industry": "retail",
+   "employees": 3,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A304",
+   "name": "Orrindale Studios",
+   "domain": "www.ORRINDALESTUDIOS.EXAMPLE",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 1370,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A305",
+   "name": "Zellmark Health",
+   "domain": "www.ZELLMARKHEALTH.EXAMPLE",
+   "region": "NA-East",
+   "industry": "construction",
+   "employees": 494,
+   "is_customer": false,
+   "open_opportunity": false
+  },
+  {
+   "id": "A306",
+   "name": "Vantreece Foods",
+   "domain": "www.VANTREECEFOODS.EXAMPLE",
+   "region": "NA-Central",
+   "industry": "logistics",
+   "employees": 296,
+   "is_customer": true,
+   "open_opportunity": false
+  }
+ ]
+}

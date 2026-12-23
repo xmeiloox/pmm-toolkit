@@ -1,0 +1,7 @@
+{
+  "min_responses": 30,
+  "leak_fix": 0.5,
+  "leak_block": 0.7,
+  "weak_fence": 0.25,
+  "jump_gap": 1.25
+}

@@ -1,0 +1,9 @@
+[
+ {"id": "C1", "text": "Recap gets the key facts right in 9 out of 10 tickets.", "metric": "pass_rate", "threshold": 0.9},
+ {"id": "C2", "text": "Recap gets the key facts right in most tickets.", "metric": "pass_rate", "threshold": 0.5},
+ {"id": "C3", "text": "Summaries arrive in under 2 seconds.", "metric": "latency_p95", "threshold": 2000},
+ {"id": "C4", "text": "Recap never makes things up.", "metric": "zero_invented"},
+ {"id": "C5", "text": "Works in Spanish too.", "metric": "pass_rate", "threshold": 0.8, "subset": {"lang": "es"}},
+ {"id": "C6", "text": "The new Recap is more accurate than the last one.", "metric": "better_than", "baseline": "v1"},
+ {"id": "C7", "text": "Recap cuts handle time by 40%.", "metric": "not_measured", "needs": "a timed study of agents working with and without Recap"}
+]

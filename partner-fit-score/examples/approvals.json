@@ -1,0 +1,10 @@
+{
+  "note": "Sample decisions. A person reviews each tier the sensitivity check marks as fragile and records the call here.",
+  "decisions": {
+    "Wayfarrow": {"tier": "Tier 1", "by": "Sample partner lead", "note": "Live integration and a delivered campaign. Keep Tier 1 if their sales team finishes training before launch."},
+    "Whitlorn Trade Group": {"tier": "Tier 2", "by": "Sample partner lead", "note": "Big overlap, but no integration. Prove a Tier 2 program first."},
+    "Crewlark": {"tier": "Tier 3", "by": "Sample partner lead", "note": "Integration is still in beta. Recheck when it goes live."},
+    "Textvale SMS": {"tier": "Tier 3", "by": "Sample partner lead", "note": "Cheap to keep in the directory."},
+    "Stockmere Inventory": {"tier": "Not now", "by": "Sample partner lead", "note": "No integration and no signed agreement."}
+  }
+}

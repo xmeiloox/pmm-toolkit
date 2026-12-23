@@ -1,0 +1,37 @@
+[
+ {"file": "card-promo.md", "flags": [
+  ["NO EVIDENCE", "evidence-link", 4]
+ ]},
+ {"file": "investing-ad.md", "flags": [
+  ["RISKY", "superlative", 3],
+  ["RISKY", "fdic-direct", 4],
+  ["RISKY", "free-with-conditions", 5],
+  ["RISKY", "guaranteed-returns", 6],
+  ["NO EVIDENCE", "evidence-link", 3],
+  ["MISSING", "not-fdic", 0],
+  ["MISSING", "investing-risk", 0]
+ ]},
+ {"file": "loan-email.md", "flags": [
+  ["RISKY", "approval-promise", 2],
+  ["RISKY", "approval-promise", 5],
+  ["RISKY", "approval-promise", 5],
+  ["RISKY", "superlative", 6],
+  ["NO EVIDENCE", "evidence-link", 6],
+  ["NO EVIDENCE", "evidence-link", 7],
+  ["MISSING", "apr-range", 4],
+  ["MISSING", "apr-credit-approval", 4],
+  ["MISSING", "loan-credit-approval", 0]
+ ]},
+ {"file": "savings-landing-fixed.md", "flags": []},
+ {"file": "savings-landing.md", "flags": [
+  ["RISKY", "guaranteed-returns", 3],
+  ["RISKY", "guaranteed-returns", 3],
+  ["RISKY", "fdic-direct", 4],
+  ["RISKY", "free-with-conditions", 5],
+  ["NO EVIDENCE", "evidence-link", 6],
+  ["MISSING", "apy-date", 3],
+  ["MISSING", "apy-variable", 3],
+  ["MISSING", "testimonial-disclosure", 7],
+  ["MISSING", "partner-bank", 0]
+ ]}
+]

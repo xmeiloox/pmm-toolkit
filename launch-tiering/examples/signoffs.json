@@ -1,0 +1,6 @@
+{
+ "note": "Sample sign-offs. Each launch lists the roles that have signed so far.",
+ "L05": ["PMM", "Support lead"],
+ "L06": ["Head of PMM", "Finance", "Legal", "Sales lead"],
+ "L10": ["Head of PMM", "Sales lead", "Content lead", "Support lead", "Analytics lead"]
+}

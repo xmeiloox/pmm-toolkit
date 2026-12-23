@@ -1,0 +1,29 @@
+{
+  "note": "Held-out set. 24 made-up loss notes, written after the keyword rules were set and never used to change them. label is the hand-assigned reason.",
+  "deals": [
+    {"id": "H01", "segment": "SMB", "amount": 9800, "crm_loss_reason": "Price", "note": "Owner said our quote was more than their whole software budget.", "label": "Price"},
+    {"id": "H02", "segment": "SMB", "amount": 14200, "crm_loss_reason": "Other", "note": "Went with a free tool their freelancer already used, cost was the whole story.", "label": "Price"},
+    {"id": "H03", "segment": "Mid-market", "amount": 48000, "crm_loss_reason": "Price", "note": "Finance compared us line by line and Boardlane was 20 percent cheaper.", "label": "Price"},
+    {"id": "H04", "segment": "SMB", "amount": 7600, "crm_loss_reason": "", "note": "They balked at paying for every seat when half the crew logs in once a week.", "label": "Price"},
+    {"id": "H05", "segment": "Mid-market", "amount": 61000, "crm_loss_reason": "Other", "note": "The number never landed with the COO.", "label": "Price"},
+    {"id": "H06", "segment": "Mid-market", "amount": 39000, "crm_loss_reason": "Product gap", "note": "No dependency tracking between tasks, which their PMs live on.", "label": "Missing feature"},
+    {"id": "H07", "segment": "SMB", "amount": 12500, "crm_loss_reason": "Other", "note": "Needed a client approval step on deliverables and we lacked one.", "label": "Missing feature"},
+    {"id": "H08", "segment": "Mid-market", "amount": 72000, "crm_loss_reason": "Product gap", "note": "Wanted accounting sync out of the box.", "label": "Missing feature"},
+    {"id": "H09", "segment": "Enterprise", "amount": 210000, "crm_loss_reason": "Other", "note": "Reporting across 40 business units isn't something we can do today, and that was the ask.", "label": "Missing feature"},
+    {"id": "H10", "segment": "Enterprise", "amount": 185000, "crm_loss_reason": "Security", "note": "Vendor risk questionnaire came back with three red items.", "label": "Security review"},
+    {"id": "H11", "segment": "Enterprise", "amount": 260000, "crm_loss_reason": "Other", "note": "Budget was fine; they needed SOC 2 Type II before signing.", "label": "Security review"},
+    {"id": "H12", "segment": "Enterprise", "amount": 140000, "crm_loss_reason": "", "note": "Their CISO would not approve a tool without SAML and audit logs.", "label": "Security review"},
+    {"id": "H13", "segment": "Mid-market", "amount": 55000, "crm_loss_reason": "Security", "note": "Procurement and legal took so long the project lost its slot.", "label": "Security review"},
+    {"id": "H14", "segment": "Mid-market", "amount": 44000, "crm_loss_reason": "Other", "note": "Moving five years of project history over scared them off.", "label": "Implementation effort"},
+    {"id": "H15", "segment": "Enterprise", "amount": 320000, "crm_loss_reason": "Other", "note": "Rollout plan needed a dedicated admin they don't have.", "label": "Implementation effort"},
+    {"id": "H16", "segment": "SMB", "amount": 8900, "crm_loss_reason": "", "note": "Setup looked like a weekend of work the owner did not have.", "label": "Implementation effort"},
+    {"id": "H17", "segment": "Mid-market", "amount": 67000, "crm_loss_reason": "Other", "note": "Crew leads pushed back on learning another app mid-season.", "label": "Implementation effort"},
+    {"id": "H18", "segment": "Mid-market", "amount": 52000, "crm_loss_reason": "Timing", "note": "They pushed the whole project out a quarter.", "label": "No decision"},
+    {"id": "H19", "segment": "SMB", "amount": 11000, "crm_loss_reason": "Other", "note": "Stopped answering after the trial ended.", "label": "No decision"},
+    {"id": "H20", "segment": "Enterprise", "amount": 150000, "crm_loss_reason": "Timing", "note": "Hiring freeze put every new tool on hold until next year.", "label": "No decision"},
+    {"id": "H21", "segment": "Enterprise", "amount": 240000, "crm_loss_reason": "Other", "note": "Our champion left and nobody else owned the evaluation.", "label": "Champion left"},
+    {"id": "H22", "segment": "Mid-market", "amount": 58000, "crm_loss_reason": "", "note": "The ops director who brought us in moved to another company.", "label": "Champion left"},
+    {"id": "H23", "segment": "Enterprise", "amount": 175000, "crm_loss_reason": "Price", "note": "Security signed off, then the CFO cut the budget line.", "label": "Price"},
+    {"id": "H24", "segment": "SMB", "amount": 6400, "crm_loss_reason": "Other", "note": "Liked the demo, said the pricing page confused them and they could not tell which tier they needed.", "label": "Price"}
+  ]
+}

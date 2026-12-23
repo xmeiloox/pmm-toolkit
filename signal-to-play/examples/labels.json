@@ -1,0 +1,1505 @@
+{
+ "note": "One label per account from evals/RUBRIC.md. Accounts with an odd number are the held-out set.",
+ "labels": [
+  {
+   "account_id": "A001",
+   "act": false,
+   "reason": "The pricing visits look like job candidates browsing, not buyers."
+  },
+  {
+   "account_id": "A002",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A003",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A004",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A005",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A006",
+   "act": false,
+   "reason": "The pricing visits look like job candidates browsing, not buyers."
+  },
+  {
+   "account_id": "A007",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A008",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A009",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A010",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A011",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A012",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A013",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A014",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A015",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A016",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A017",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A018",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A019",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A020",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A021",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A022",
+   "act": true,
+   "reason": "A past champion just joined as a buyer. Worth a personal note even with no other signal."
+  },
+  {
+   "account_id": "A023",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A024",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A025",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A026",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A027",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A028",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A029",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A030",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A031",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A032",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A033",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A034",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A035",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A036",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A037",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A038",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A039",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A040",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A041",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A042",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A043",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A044",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A045",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A046",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A047",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A048",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A049",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A050",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A051",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A052",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A053",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A054",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A055",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A056",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A057",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A058",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A059",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A060",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A061",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A062",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A063",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A064",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A065",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A066",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A067",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A068",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A069",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A070",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A071",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A072",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A073",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A074",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A075",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A076",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A077",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A078",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A079",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A080",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A081",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A082",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A083",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A084",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A085",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A086",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A087",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A088",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A089",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A090",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A091",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A092",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A093",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A094",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A095",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A096",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A097",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A098",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A099",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A100",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A101",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A102",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A103",
+   "act": false,
+   "reason": "The pricing visits look like job candidates browsing, not buyers."
+  },
+  {
+   "account_id": "A104",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A105",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A106",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A107",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A108",
+   "act": false,
+   "reason": "The pricing visits look like job candidates browsing, not buyers."
+  },
+  {
+   "account_id": "A109",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A110",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A111",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A112",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A113",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A114",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A115",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A116",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A117",
+   "act": false,
+   "reason": "The pricing visits look like job candidates browsing, not buyers."
+  },
+  {
+   "account_id": "A118",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A119",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A120",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A121",
+   "act": true,
+   "reason": "A past champion just joined as a buyer. Worth a personal note even with no other signal."
+  },
+  {
+   "account_id": "A122",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A123",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A124",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A125",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A126",
+   "act": true,
+   "reason": "A past champion just joined as a buyer. Worth a personal note even with no other signal."
+  },
+  {
+   "account_id": "A127",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A128",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A129",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A130",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A131",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A132",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A133",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A134",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A135",
+   "act": true,
+   "reason": "A past champion just joined as a buyer. Worth a personal note even with no other signal."
+  },
+  {
+   "account_id": "A136",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A137",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A138",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A139",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A140",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A141",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A142",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A143",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A144",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A145",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A146",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A147",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A148",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A149",
+   "act": false,
+   "reason": "The pricing visits look like job candidates browsing, not buyers."
+  },
+  {
+   "account_id": "A150",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A151",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A152",
+   "act": false,
+   "reason": "The pricing visits look like job candidates browsing, not buyers."
+  },
+  {
+   "account_id": "A153",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A154",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A155",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A156",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A157",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A158",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A159",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A160",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A161",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A162",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A163",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A164",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A165",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A166",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A167",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A168",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A169",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A170",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A171",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A172",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A173",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A174",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A175",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A176",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A177",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A178",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A179",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A180",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A181",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A182",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A183",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A184",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A185",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A186",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A187",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A188",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A189",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A190",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A191",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A192",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A193",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A194",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A195",
+   "act": false,
+   "reason": "The pricing visits look like job candidates browsing, not buyers."
+  },
+  {
+   "account_id": "A196",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A197",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A198",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A199",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A200",
+   "act": false,
+   "reason": "The pricing visits look like job candidates browsing, not buyers."
+  },
+  {
+   "account_id": "A201",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A202",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A203",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A204",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A205",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A206",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A207",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A208",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A209",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A210",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A211",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A212",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A213",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A214",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A215",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A216",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A217",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A218",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A219",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A220",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A221",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A222",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A223",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A224",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A225",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A226",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A227",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A228",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A229",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A230",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A231",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A232",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A233",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A234",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A235",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A236",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A237",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A238",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A239",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A240",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A241",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A242",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A243",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A244",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A245",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A246",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A247",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A248",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A249",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A250",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A251",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A252",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A253",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A254",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A255",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A256",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A257",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A258",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A259",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A260",
+   "act": true,
+   "reason": "A past champion just joined as a buyer. Worth a personal note even with no other signal."
+  },
+  {
+   "account_id": "A261",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A262",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A263",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A264",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A265",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A266",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A267",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A268",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A269",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A270",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A271",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A272",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A273",
+   "act": true,
+   "reason": "Customer with many new active users and pricing visits: seat growth."
+  },
+  {
+   "account_id": "A274",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A275",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A276",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A277",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A278",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A279",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A280",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A281",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A282",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A283",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  },
+  {
+   "account_id": "A284",
+   "act": true,
+   "reason": "A past champion just joined, and the account shows recent interest."
+  },
+  {
+   "account_id": "A285",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A286",
+   "act": false,
+   "reason": "The signals are more than two months old."
+  },
+  {
+   "account_id": "A287",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A288",
+   "act": true,
+   "reason": "Several recent pricing visits plus hiring for the team that would use it."
+  },
+  {
+   "account_id": "A289",
+   "act": false,
+   "reason": "Outside the customer profile: under 10 people or a school."
+  },
+  {
+   "account_id": "A290",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A291",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A292",
+   "act": true,
+   "reason": "A past champion just joined as a buyer. Worth a personal note even with no other signal."
+  },
+  {
+   "account_id": "A293",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A294",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A295",
+   "act": false,
+   "reason": "The usage spike is one admin importing data, not team growth."
+  },
+  {
+   "account_id": "A296",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A297",
+   "act": false,
+   "reason": "Already in an open deal. The owner is on it."
+  },
+  {
+   "account_id": "A298",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A299",
+   "act": false,
+   "reason": "Little or no signal."
+  },
+  {
+   "account_id": "A300",
+   "act": true,
+   "reason": "Fresh funding and hiring for the buyer team."
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+  "_note": "Edit these without touching the code. Points decay by half every half_life_days; signals older than max_age_days count for nothing.",
+  "half_life_days": 30,
+  "max_age_days": 60,
+  "act_threshold": 25,
+  "daily_cap": 25,
+  "signals": {
+    "pricing_visit": {
+      "points": 8,
+      "max_count": 3
+    },
+    "hiring_post": {
+      "points": 14,
+      "max_count": 2,
+      "only_roles": [
+        "RevOps Manager",
+        "Head of Finance Ops",
+        "Billing Analyst",
+        "Controller"
+      ]
+    },
+    "usage_spike": {
+      "points": 35,
+      "max_count": 1,
+      "min_users_involved": 3,
+      "points_if_fewer_users": 3
+    },
+    "funding_news": {
+      "points": 22,
+      "max_count": 1,
+      "skip_rounds": [
+        "Seed"
+      ]
+    },
+    "job_change": {
+      "points": 45,
+      "max_count": 1,
+      "only_if_was_champion": true
+    }
+  },
+  "fit": {
+    "min_employees": 10,
+    "excluded_domain_endings": [
+      ".edu",
+      ".edu.example"
+    ],
+    "suppress_open_opportunity": true
+  },
+  "plays": [
+    {
+      "name": "Seat growth",
+      "when": {
+        "is_customer": true,
+        "has_signal": "usage_spike"
+      },
+      "channel": "in-app message, then email",
+      "owner_role": "account_manager",
+      "message": "Your team added {users} active users this month. Here is how other teams set up seats and permissions at that size."
+    },
+    {
+      "name": "Champion reunion",
+      "when": {
+        "has_signal": "job_change"
+      },
+      "channel": "personal email",
+      "owner_role": "account_executive",
+      "message": "Congrats on the new role at {company}. You saw what the product did for your last team; happy to show what that could look like here."
+    },
+    {
+      "name": "New team build-out",
+      "when": {
+        "has_signal": "funding_news"
+      },
+      "channel": "email",
+      "owner_role": "sdr",
+      "message": "Saw that {company} is growing the finance ops team. Teams at this stage usually set up billing workflows before the new hires start."
+    },
+    {
+      "name": "Pricing questions",
+      "when": {
+        "has_signal": "pricing_visit"
+      },
+      "channel": "email",
+      "owner_role": "sdr",
+      "message": "Your team has been looking at plans. A 15 minute call can match the plan to how {company} bills today."
+    },
+    {
+      "name": "Hiring signal",
+      "when": {
+        "has_signal": "hiring_post"
+      },
+      "channel": "email",
+      "owner_role": "sdr",
+      "message": "{company} is hiring a {role}. We help that role skip the manual billing work in their first month."
+    }
+  ],
+  "owners": {
+    "NA-East": {
+      "account_executive": "Dana Ruiz",
+      "sdr": "Omar Feld",
+      "account_manager": "Ines Cho"
+    },
+    "NA-West": {
+      "account_executive": "Theo Park",
+      "sdr": "Maya Quist",
+      "account_manager": "Ines Cho"
+    },
+    "NA-Central": {
+      "account_executive": "Lena Voss",
+      "sdr": "Ravi Dunn",
+      "account_manager": "Gus Amari"
+    }
+  },
+  "draft": {
+    "max_words": 90,
+    "banned_phrases": [
+      "guarantee",
+      "#1",
+      "best in class",
+      "risk-free"
+    ],
+    "model": "claude-haiku-5-5",
+    "max_retries": 2
+  }
+}

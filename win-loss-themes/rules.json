@@ -1,0 +1,16 @@
+{
+  "themes": {
+    "Price": ["too expensive", "budget", "pricing", "cheaper", "cost", "discount", "per seat"],
+    "Missing feature": ["missing", "didn't have", "lacked", "gantt", "roadmap", "feature gap", "needed a"],
+    "Security review": ["security", "soc 2", "sso", "procurement", "compliance", "legal", "data residency"],
+    "Implementation effort": ["migration", "migrate", "onboarding", "setup", "implementation", "rollout", "it team"],
+    "No decision": ["no decision", "stalled", "went dark", "paused", "priorities", "next year", "freeze"],
+    "Champion left": ["champion left", "sponsor left", "left the company", "new vp", "reorg"]
+  },
+  "field_map": {"Price": "Price", "Product gap": "Missing feature", "Security": "Security review", "Timing": "No decision"},
+  "stopwords": ["the", "and", "for", "but", "they", "their", "them", "was", "were", "with", "that", "this", "our", "had", "has", "have", "not", "too", "from", "said", "into", "over", "about", "what", "when", "then", "than", "which", "would", "could", "just", "also", "all", "any", "out", "are", "you", "your", "she", "him", "her", "his", "its", "who", "one", "two", "deal", "team", "call"],
+  "similar_min": 0.2,
+  "llm_min": 0.7,
+  "min_deals": 5,
+  "size_bands": [[0, 25000, "under $25K"], [25000, 100000, "$25K to $100K"], [100000, null, "over $100K"]]
+}

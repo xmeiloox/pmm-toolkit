@@ -1,0 +1,11 @@
+{
+  "note": "Sample data. Trackvale is a made-up competitor and this is an invented copy of its pricing page.",
+  "competitor": "Trackvale",
+  "captured": "5 days ago",
+  "source": "trackvale.example/pricing (saved copy)",
+  "plans": {
+    "Basic": {"price": 15, "limits": {"seats": 10, "projects": 20}, "features": ["tasks", "comments", "integrations"]},
+    "Pro": {"price": 39, "limits": {"seats": 50, "projects": null}, "features": ["tasks", "comments", "integrations", "time tracking", "guest access", "sso"]},
+    "Enterprise": {"price": 99, "limits": {"seats": null, "projects": null}, "features": ["tasks", "comments", "integrations", "time tracking", "guest access", "sso", "audit log", "data residency"]}
+  }
+}

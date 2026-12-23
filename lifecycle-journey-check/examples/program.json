@@ -1,0 +1,27 @@
+{
+  "name": "Taskmoor trial onboarding (sample program)",
+  "quiet_hours": 24,
+  "goal_window_hours": 72,
+  "exit_events": ["upgraded"],
+  "rules": {
+    "min_holdout_users": 100,
+    "min_lift": 0.03,
+    "max_issue_share": 0.10
+  },
+  "messages": [
+    {"id": "welcome", "channel": "email", "trigger": "signed_up", "delay_hours": 0,
+     "goal": "created_project", "skip_if_done": [], "holdout_pct": 10},
+    {"id": "day1_nudge", "channel": "push", "trigger": "signed_up", "delay_hours": 20,
+     "goal": "created_project", "skip_if_done": ["created_project"], "holdout_pct": 10},
+    {"id": "invite_team", "channel": "in-app", "trigger": "created_project", "delay_hours": 2,
+     "goal": "invited_teammate", "skip_if_done": [], "holdout_pct": 0},
+    {"id": "feature_tour", "channel": "email", "trigger": "signed_up", "delay_hours": 96,
+     "goal": "used_template", "skip_if_done": ["used_template"], "holdout_pct": 50},
+    {"id": "team_upgrade", "channel": "email", "trigger": "invited_teammate", "delay_hours": 24,
+     "goal": "upgraded", "skip_if_done": ["upgraded"], "holdout_pct": 5},
+    {"id": "calendar_tip", "channel": "email", "trigger": "connected_calendar", "delay_hours": 1,
+     "goal": "scheduled_meeting", "skip_if_done": [], "holdout_pct": 10},
+    {"id": "trial_ending", "channel": "email", "trigger": "signed_up", "delay_hours": 288,
+     "goal": "upgraded", "skip_if_done": [], "holdout_pct": 10}
+  ]
+}

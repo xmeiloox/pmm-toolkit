@@ -1,0 +1,26 @@
+{
+  "first_days": 7,
+  "retained_from_day": 28,
+  "retained_to_day": 34,
+  "test_share_pct": 30,
+  "alpha": 0.05,
+  "min_reach_pct": 3,
+  "max_reach_pct": 90,
+  "proxy_ratio": 0.5,
+  "min_stratum_users": 20,
+  "engagement_measure": "session",
+  "candidates": [
+    ["created_board", 1],
+    ["invited_teammate", 1],
+    ["connected_chat", 1],
+    ["used_template", 1],
+    ["opened_mobile_app", 1],
+    ["commented", 1],
+    ["commented", 3],
+    ["commented", 5],
+    ["viewed_pricing", 1],
+    ["exported_pdf", 1],
+    ["session", 3],
+    ["session", 5]
+  ]
+}

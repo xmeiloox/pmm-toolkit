@@ -1,0 +1,10 @@
+{
+  "note": "Answer key for examples/trackvale.md, for a review 5 days after the pricing page was saved. These problems were planted on purpose.",
+  "today": 0,
+  "unsourced": ["C6", "C7", "C14"],
+  "undated": ["C7"],
+  "stale": ["C9", "C10", "C11"],
+  "contradicted": ["C3", "C5", "C10"],
+  "themes_without_proof": ["Security without the enterprise price"],
+  "themes_on_weak_proof": ["Live in days, not weeks", "Built for agencies", "Price you can predict"]
+}

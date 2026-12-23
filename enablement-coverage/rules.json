@@ -1,0 +1,18 @@
+{
+  "pushback_cues": ["?", "worried", "not sure", "doubt", "nervous", "hard sell", "too ", "concern", "mess", "burned",
+                    "don't trust", "what if", "how do", "can we", "who owns", "are you", "out of our", "steep", "pricey",
+                    "takes months", "busy season", "revisit"],
+  "stopwords": ["a", "about", "all", "an", "and", "any", "anything", "are", "as", "at", "be", "before", "big", "but", "by",
+                "can", "do", "does", "for", "from", "full", "have", "here", "how", "i", "i'm", "if", "in", "into", "is",
+                "it", "it's", "lot", "make", "makes", "me", "move", "much", "no", "nobody", "not", "of", "on", "one",
+                "or", "our", "part", "really", "so", "sure", "that", "the", "there", "these", "this", "those", "to", "too",
+                "us", "we", "what", "when", "who", "will", "with", "would", "year", "years", "you", "your"],
+  "llm": {
+    "model_env": "ENABLEMENT_MODEL",
+    "default_model": "claude-haiku-5-5",
+    "key_env": "ANTHROPIC_API_KEY",
+    "accept_at": 0.8,
+    "review_at": 0.5
+  },
+  "quiz_distractors": 2
+}

@@ -1,0 +1,17 @@
+{
+  "note": "Planted errors. Each case starts from examples/planmoor-fixed.json and makes a lower tier too generous on purpose. leaks lists the tier pairs a reviewer should catch.",
+  "base": "examples/planmoor-fixed.json",
+  "cases": [
+    {"name": "Starter gets bigger limits and time tracking", "changes": [{"tier": "Starter", "limits": {"seats": 30, "projects": null}, "add": ["time tracking"]}], "leaks": ["Starter>Team"]},
+    {"name": "Starter gets no limits and guest access", "changes": [{"tier": "Starter", "limits": {"seats": null, "projects": null}, "add": ["guest access"]}], "leaks": ["Starter>Team"]},
+    {"name": "Starter gets every Team feature", "changes": [{"tier": "Starter", "limits": {"seats": 25, "projects": null}, "add": ["time tracking", "guest access"]}], "leaks": ["Starter>Team"]},
+    {"name": "Team gets SSO and no seat cap", "changes": [{"tier": "Team", "limits": {"seats": null}, "add": ["sso"]}], "leaks": ["Team>Business"]},
+    {"name": "Team gets SSO and audit log", "changes": [{"tier": "Team", "limits": {"seats": 100}, "add": ["sso", "audit log"]}], "leaks": ["Team>Business"]},
+    {"name": "Free gets Starter limits and integrations", "changes": [{"tier": "Free", "limits": {"seats": 10, "projects": null}, "add": ["integrations"]}], "leaks": ["Free>Starter"]},
+    {"name": "Free gets bigger limits", "changes": [{"tier": "Free", "limits": {"seats": 5, "projects": 20}}], "leaks": ["Free>Starter"]},
+    {"name": "Two leaks at once", "changes": [{"tier": "Free", "limits": {"seats": 8, "projects": null}, "add": ["integrations"]}, {"tier": "Team", "limits": {"seats": null}, "add": ["sso", "audit log"]}], "leaks": ["Free>Starter", "Team>Business"]},
+    {"name": "Control: revised page as is", "changes": [], "leaks": []},
+    {"name": "Control: one more Starter seat", "changes": [{"tier": "Starter", "limits": {"seats": 6}}], "leaks": []},
+    {"name": "Control: Team gets audit log only", "changes": [{"tier": "Team", "add": ["audit log"]}], "leaks": []}
+  ]
+}

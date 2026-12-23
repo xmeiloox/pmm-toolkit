@@ -1,0 +1,135 @@
+{
+  "note": "Sample data. Sunvel Habits, its listings and its ratings are made up. This file has planted problems.",
+  "app": "Sunvel Habits",
+  "base_locale": "en-US",
+  "brand_terms": [
+    "Sunvel Habits",
+    "Sunvel"
+  ],
+  "claims_sources": [
+    {
+      "claim": "4.8 stars",
+      "source": "Store rating page, 12,400 ratings, saved copy (sample)"
+    }
+  ],
+  "listings": [
+    {
+      "store": "apple",
+      "locale": "en-US",
+      "target_keywords": [
+        "habit tracker",
+        "streak",
+        "routine"
+      ],
+      "fields": {
+        "title": "Sunvel Habits: Daily Streaks",
+        "subtitle": "Tiny habits, big routines",
+        "keywords": "habits, streak,routine,goals,habit tracker,daily planner,routine,mood",
+        "promotional_text": "Fresh Start challenge starts this week.",
+        "description": "Sunvel Habits turns small daily actions into streaks you can see. Pick a habit, set a reminder, and tap once when it is done. Rated 4.8 stars by people who track with us. The #1 habit app for busy parents.",
+        "whats_new": "Fresh Start challenge and faster widgets.",
+        "screenshot_captions": [
+          "Tap once, keep the streak",
+          "See every habit you track on one calm screen"
+        ]
+      }
+    },
+    {
+      "store": "apple",
+      "locale": "de-DE",
+      "target_keywords": [
+        "gewohnheiten",
+        "routine"
+      ],
+      "fields": {
+        "title": "Sunvel Habits: Tägliche Serien",
+        "subtitle": "Kleine Gewohnheiten, große Routinen",
+        "keywords": "gewohnheiten,serie,ziele,tracker,tagesplaner,stimmung",
+        "promotional_text": "Die Neustart-Challenge startet diese Woche.",
+        "description": "Sunvel Habits macht aus kleinen täglichen Schritten sichtbare Serien.",
+        "whats_new": "Neustart-Challenge und schnellere Widgets.",
+        "screenshot_captions": [
+          "Einmal tippen, Serie halten",
+          "Alle Gewohnheiten auf einem Blick"
+        ]
+      }
+    },
+    {
+      "store": "apple",
+      "locale": "es-MX",
+      "target_keywords": [
+        "hábitos",
+        "rutina"
+      ],
+      "fields": {
+        "title": "Sunvel Habits: Rachas diarias",
+        "subtitle": "Hábitos pequeños, gran rutina",
+        "keywords": "hábitos,racha,metas,rastreador,planificador,ánimo",
+        "promotional_text": "El reto Nuevo Comienzo empieza esta semana.",
+        "description": "Sunvel Habits convierte pequeñas acciones diarias en rachas visibles.",
+        "whats_new": "Fresh Start challenge and faster widgets.",
+        "screenshot_captions": [
+          "Un toque y la racha sigue",
+          "See every habit you track on one calm screen"
+        ]
+      }
+    },
+    {
+      "store": "apple",
+      "locale": "ja-JP",
+      "target_keywords": [
+        "習慣",
+        "ルーティン"
+      ],
+      "fields": {
+        "title": "Sunvel Habits: 毎日の記録",
+        "subtitle": "小さな積み重ねを見える化",
+        "keywords": "記録,目標,トラッカー,ルーティン,日課,気分",
+        "promotional_text": "今週から再スタートチャレンジが始まります。",
+        "description": "Sunvel Habits は毎日の小さな行動を、目に見える記録に変えます。",
+        "whats_new": "再スタートチャレンジとウィジェットの高速化。",
+        "screenshot_captions": [
+          "ワンタップで記録を継続",
+          "すべてを一つの画面で"
+        ]
+      }
+    },
+    {
+      "store": "google",
+      "locale": "en-US",
+      "target_keywords": [
+        "habit tracker",
+        "streak",
+        "routine"
+      ],
+      "fields": {
+        "title": "Sunvel Habits: Habit Tracker",
+        "short_description": "Build a routine one tap at a time and keep your streak going.",
+        "full_description": "Sunvel Habits turns small daily actions into streaks you can see. Pick a habit, set a reminder, and tap once when it is done. Rated 4.8 stars by people who track with us. The #1 habit app for busy parents.",
+        "whats_new": "Fresh Start challenge and faster widgets.",
+        "screenshot_captions": [
+          "Tap once, keep the streak",
+          "Your whole routine on one screen"
+        ]
+      }
+    },
+    {
+      "store": "google",
+      "locale": "de-DE",
+      "target_keywords": [
+        "gewohnheiten",
+        "routine"
+      ],
+      "fields": {
+        "title": "Sunvel Habits: Gewohnheiten",
+        "short_description": "Baue deine Routine Schritt für Schritt auf und halte deine Serie jeden einzelnen Tag am Laufen.",
+        "full_description": "Sunvel Habits macht aus kleinen täglichen Schritten sichtbare Serien. Für deine Routine.",
+        "whats_new": "Neustart-Challenge und schnellere Widgets.",
+        "screenshot_captions": [
+          "Einmal tippen, Serie halten",
+          "Deine Routine auf einem Bildschirm"
+        ]
+      }
+    }
+  ]
+}

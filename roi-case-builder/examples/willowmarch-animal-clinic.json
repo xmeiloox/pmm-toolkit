@@ -1,0 +1,96 @@
+{
+ "note": "Sample inputs. Every company, quote and number is made up.",
+ "customer": "Willowmarch Animal Clinic, 2 locations (sample)",
+ "inputs": {
+  "locations": {
+   "low": 2,
+   "expected": 2,
+   "high": 2,
+   "source": "Customer intake form"
+  },
+  "front_desk_staff": {
+   "low": 5,
+   "expected": 5,
+   "high": 5,
+   "source": "Customer intake form"
+  },
+  "loaded_hourly_cost": {
+   "low": 26,
+   "expected": 28,
+   "high": 30,
+   "source": "Customer payroll export, last month (sample)"
+  },
+  "hours_per_week_booking": {
+   "low": 2,
+   "expected": 5,
+   "high": 9,
+   "source": "Office manager estimate, no time study (sample)"
+  },
+  "time_saved_pct": {
+   "low": 0.05,
+   "expected": 0.3,
+   "high": 0.6,
+   "source": "Vendor case study range, no pilot yet (sample)"
+  },
+  "appointments_per_month": {
+   "low": 380,
+   "expected": 400,
+   "high": 420,
+   "source": "Practice management report, last 6 months (sample)"
+  },
+  "no_show_rate": {
+   "low": 0.07,
+   "expected": 0.08,
+   "high": 0.09,
+   "source": "Appointment system no-show report (sample)"
+  },
+  "no_show_reduction_pct": {
+   "low": 0.0,
+   "expected": 0.3,
+   "high": 0.5,
+   "source": "Vendor case study range (sample)"
+  },
+  "rebook_cost_per_no_show": {
+   "low": 20,
+   "expected": 25,
+   "high": 30,
+   "source": "Time study, follow-up steps (sample)"
+  },
+  "unfilled_share": {
+   "low": 0.1,
+   "expected": 0.15,
+   "high": 0.2,
+   "source": "Practice manager interview (sample)"
+  },
+  "avg_visit_value": {
+   "low": 240,
+   "expected": 260,
+   "high": 280,
+   "source": "Practice management report (sample)"
+  },
+  "tools_replaced_per_month": {
+   "low": 300,
+   "expected": 350,
+   "high": 350,
+   "source": "Current invoices (sample)"
+  },
+  "price_per_location_month": {
+   "low": 899,
+   "expected": 899,
+   "high": 899,
+   "source": "Quote Q-1042 (sample)"
+  },
+  "implementation_one_time": {
+   "low": 15000,
+   "expected": 15000,
+   "high": 18000,
+   "source": "Quote Q-1042 (sample)"
+  },
+  "training_hours_per_staff": {
+   "low": 3,
+   "expected": 4,
+   "high": 6,
+   "source": "Onboarding plan (sample)"
+  }
+ }
+}

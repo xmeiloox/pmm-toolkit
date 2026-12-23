@@ -1,0 +1,26 @@
+{
+ "grader": "sample grader (made up)",
+ "version": "v2",
+ "labels": {
+  "H01": "pass",
+  "H02": "pass",
+  "H03": "pass",
+  "H05": "fail",
+  "H06": "pass",
+  "H07": "pass",
+  "H08": "pass",
+  "H09": "pass",
+  "H10": "pass",
+  "H11": "pass",
+  "H12": "fail",
+  "H13": "pass",
+  "H14": "fail",
+  "H16": "pass",
+  "H17": "fail",
+  "H18": "pass",
+  "H19": "pass",
+  "H21": "pass",
+  "H22": "pass",
+  "H23": "fail"
+ }
+}

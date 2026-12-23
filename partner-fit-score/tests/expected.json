@@ -1,0 +1,38 @@
+{
+  "note": "Answer key. Tendripay, Oxmere CRM, Yewcrest Reviews and Formhollow were worked out by hand from weights.json; the rest were read against the printed reasons.",
+  "default_weights": {
+    "Tendripay": "Tier 1",
+    "Oxmere CRM": "Tier 2",
+    "Wayfarrow": "Tier 1",
+    "Whitlorn Trade Group": "Tier 2",
+    "Ledgerfen": "Tier 2",
+    "Yewcrest Reviews": "Tier 3",
+    "Dellmarch Payroll": "Tier 2",
+    "Crewlark": "Tier 3",
+    "Kelvaine Insurance": "Tier 3",
+    "Textvale SMS": "Tier 3",
+    "Stockmere Inventory": "Tier 3",
+    "Formhollow": "Not now"
+  },
+  "readiness_first_weights": {
+    "Tendripay": "Tier 1",
+    "Wayfarrow": "Tier 1",
+    "Dellmarch Payroll": "Tier 2",
+    "Whitlorn Trade Group": "Tier 2",
+    "Oxmere CRM": "Tier 2",
+    "Yewcrest Reviews": "Tier 3",
+    "Ledgerfen": "Tier 2",
+    "Kelvaine Insurance": "Tier 3",
+    "Crewlark": "Tier 2",
+    "Textvale SMS": "Tier 3",
+    "Stockmere Inventory": "Tier 3",
+    "Formhollow": "Not now"
+  },
+  "fragile_with_default_weights": [
+    "Wayfarrow",
+    "Whitlorn Trade Group",
+    "Crewlark",
+    "Textvale SMS",
+    "Stockmere Inventory"
+  ]
+}

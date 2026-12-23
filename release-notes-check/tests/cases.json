@@ -1,0 +1,7 @@
+[
+  {"notes": "notes-draft.md", "verdict": "BLOCK",
+   "kinds": ["invented", "breaking_not_called_out", "breaking_no_migration", "missing", "missing",
+             "version_mismatch", "code_does_not_parse", "code_does_not_parse"]},
+  {"notes": "notes-fixed.md", "verdict": "SHIP", "kinds": []},
+  {"notes": "notes-missing-fix.md", "verdict": "FIX", "kinds": ["missing", "missing"]}
+]

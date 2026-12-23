@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fintech claims pre-check | Mei Loo</title>
+  <style>
+    /* Spec sheet look: white sheet, ink rules, one cobalt signal. Same variables as Mei's site.css. */
+    @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap");
+    :root { color-scheme: light dark; --bg: light-dark(#ffffff, #0f1316); --plate: light-dark(#eef1f4, #191f23);
+      --ink: light-dark(#14181a, #e9eceb); --mute: light-dark(#566065, #9aa4a8); --line: light-dark(#b4bbbd, #3a4245);
+      --sig: light-dark(#2446b5, #8ea6ff); --sigsoft: light-dark(#dfe5f6, #1e2a4d); --on-sig: light-dark(#ffffff, #0f1316); --radius: 0px;
+      --sans: "IBM Plex Sans", Arial, sans-serif; --head: "IBM Plex Sans Condensed", "Arial Narrow", sans-serif;
+      --mono: "IBM Plex Mono", "Courier New", monospace; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); }
+    main { max-width: 980px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { border-top: 3px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 10px 0 14px; margin-bottom: 24px; }
+    .code { font: 500 12px var(--mono); color: var(--mute); letter-spacing: .06em; }
+    h1, h2 { font-family: var(--head); font-weight: 600; margin: 4px 0; line-height: 1.15; }
+    h1 { font-size: 30px; } h2 { font-size: 19px; margin-top: 28px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+    p.lede, .mute { color: var(--mute); }
+    table { border-collapse: collapse; width: 100%; font-size: 13.5px; margin: 8px 0; }
+    @media (max-width: 720px) { table { display: block; overflow-x: auto; } }
+    th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font: 500 11.5px var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--mute); border-bottom: 1px solid var(--ink); }
+    td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+    .verdict { font: 600 12px var(--mono); padding: 1px 6px; border: 1px solid var(--ink); white-space: nowrap; }
+    .verdict.flag { background: var(--sig); border-color: var(--sig); color: var(--on-sig); }
+    label { display: block; font: 500 11.5px var(--mono); color: var(--mute); text-transform: uppercase; margin-top: 8px; }
+    input, select, textarea { font: 14px var(--sans); color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius); padding: 5px 7px; width: 100%; background: var(--bg); }
+    textarea { min-height: 220px; font-family: var(--mono); font-size: 13px; }
+    button { font: 600 13px var(--head); background: var(--ink); color: var(--bg); border: 0; padding: 7px 14px; border-radius: var(--radius); cursor: pointer; margin-top: 10px; }
+    button:hover { background: var(--sig); }
+    :focus-visible { outline: 2px solid var(--sig); outline-offset: 2px; }
+    td select { width: auto; min-width: 110px; }
+    .reasons { font: 12px/1.45 var(--mono); white-space: nowrap; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0 14px; }
+    .panel { border: 1px solid var(--line); padding: 12px 14px; margin: 10px 0; background: var(--plate); }
+    a { color: inherit; text-decoration-color: var(--sig); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+    a:hover { color: var(--sig); }
+    footer { margin-top: 40px; border-top: 1px solid var(--ink); padding-top: 8px; font-size: 12.5px; color: var(--mute); }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="code">FC-01 / FINTECH / SAMPLE COPY</div>
+    <h1>Fintech claims pre-check</h1>
+    <p class="lede">Flags risky phrases, missing disclosures and claims with no evidence link in marketing copy for a made-up fintech, then hands a marked-up list to the person who does compliance review. It never approves copy.</p>
+  </header>
+
+  <div class="panel"><strong>A writing aid, not legal advice.</strong> The rules are general categories of risky wording for a sample company. A real team sets its rules with its own compliance team.</div>
+
+  <h2><span class="code">FC-02</span> Copy</h2>
+  <label>Load a sample</label>
+  <select id="example">
+    <option value="examples/savings-landing.md">Savings landing page (before)</option>
+    <option value="examples/savings-landing-fixed.md">Savings landing page (after)</option>
+    <option value="examples/loan-email.md">Personal loan email</option>
+    <option value="examples/investing-ad.md">Investing ad</option>
+    <option value="examples/card-promo.md">Card promo</option>
+  </select>
+  <label>First line names the product: savings, personal_loan, investing or card</label>
+  <textarea id="copy"></textarea>
+  <button id="run">Check this copy</button>
+
+  <h2><span class="code">FC-03</span> For the compliance reviewer</h2>
+  <p id="verdict"></p>
+  <table id="flags"><thead><tr><th>Type</th><th>Where</th><th>Rule</th><th>Found</th><th>Why it matters and a suggested fix</th></tr></thead><tbody></tbody></table>
+
+  <footer>Penharbor and all copy here are made up. Same rules as precheck.py (check.js reads rules.json). <a href="https://github.com/xmeiloox/pmm-toolkit/tree/main/fintech-claims-precheck">Source</a></footer>
+</main>
+<script src="check.js"></script>
+<script>
+let rules;
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+function run() {
+  let result;
+  try { result = check(document.getElementById("copy").value, rules); }
+  catch (e) { document.getElementById("verdict").textContent = e.message; return; }
+  const flags = result[1];
+  document.getElementById("verdict").innerHTML = `<span class="verdict${flags.length ? " flag" : ""}">${flags.length ? "FIX" : "NO FLAGS"}</span> ${verdict(flags)}`;
+  document.querySelector("#flags tbody").innerHTML = flags.map((f) => `<tr><td><span class="verdict">${f.kind}</span></td>` +
+    `<td>${f.line ? "line " + f.line : "whole copy"}</td><td class="mute">${f.rule}</td><td>${esc(f.text)}</td><td>${esc(f.why)}<div class="mute">${esc(f.fix)}</div></td></tr>`).join("");
+}
+const load = (url) => fetch(url).then((r) => r.text()).then((t) => { document.getElementById("copy").value = t; run(); });
+fetch("rules.json").then((r) => r.json()).then((r) => { rules = r; load(document.getElementById("example").value); });
+document.getElementById("example").onchange = (e) => load(e.target.value);
+document.getElementById("run").onclick = run;
+</script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+{
+  "note": "Sample LiveOps calendar for Sunvel Habits. Made up. This file has planted problems.",
+  "events": [
+    {
+      "name": "Fresh Start challenge",
+      "start": "day 5",
+      "end": "day 18",
+      "size": "big",
+      "needs_store_update": true
+    },
+    {
+      "name": "Weekend streak boost",
+      "start": "day 9",
+      "end": "day 15",
+      "size": "big",
+      "needs_store_update": false
+    },
+    {
+      "name": "Buddy streaks week",
+      "start": "day 45",
+      "end": "day 51",
+      "size": "big",
+      "needs_store_update": true
+    },
+    {
+      "name": "Weekend check-in badge",
+      "start": "day 20",
+      "end": "day 21",
+      "size": "small",
+      "needs_store_update": false
+    },
+    {
+      "name": "Routine reset week",
+      "start": "day 83",
+      "end": "day 94",
+      "size": "big",
+      "needs_store_update": true
+    }
+  ],
+  "store_updates": [
+    {
+      "version": "3.4.0",
+      "date": "day 1",
+      "note": "Fresh Start challenge screens and captions"
+    },
+    {
+      "version": "3.5.0",
+      "date": "day 82",
+      "note": "Routine reset screens"
+    }
+  ]
+}

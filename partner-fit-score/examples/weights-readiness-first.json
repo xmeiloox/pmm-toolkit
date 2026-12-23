@@ -1,0 +1,109 @@
+{
+  "note": "Sample alternative weights: a team that cares most about partner readiness.",
+  "weights": {
+    "customer_overlap": 0.25,
+    "product_fit": 0.25,
+    "readiness": 0.4,
+    "comarketing_history": 0.1
+  },
+  "scoring": {
+    "overlap_full_at": 0.2,
+    "integration_points": {
+      "live": 40,
+      "beta": 20,
+      "none": 0
+    },
+    "points_per_shared_use_case": 10,
+    "max_shared_use_cases": 3,
+    "same_buyer_points": 30,
+    "readiness_points": {
+      "signed_agreement": 25,
+      "partner_manager_named": 25,
+      "sales_team_trained": 25,
+      "marketplace_listing": 25
+    },
+    "campaign_points": {
+      "delivered": 35,
+      "missed": -15
+    }
+  },
+  "tiers": [
+    {
+      "name": "Tier 1",
+      "min": 70
+    },
+    {
+      "name": "Tier 2",
+      "min": 50
+    },
+    {
+      "name": "Tier 3",
+      "min": 30
+    }
+  ],
+  "fallback_tier": "Not now",
+  "gates": [
+    {
+      "tier": "Tier 1",
+      "factor": "readiness",
+      "min": 50,
+      "why": "a joint launch needs a partner who can sell it on day one"
+    },
+    {
+      "tier": "Tier 2",
+      "factor": "product_fit",
+      "min": 50,
+      "why": "co-marketing an integration that does not exist yet promises something we cannot show"
+    }
+  ],
+  "sensitivity": {
+    "step": 0.1
+  },
+  "plans": {
+    "Tier 1": {
+      "gets": [
+        "Joint launch with a co-branded landing page",
+        "Co-hosted webinar each quarter",
+        "Customer story written with both teams",
+        "Featured slot in the integrations directory",
+        "Partner-sourced deal spiff for both sales teams"
+      ],
+      "asks": [
+        "Named launch owner on their side",
+        "Their sales team trained before launch",
+        "Shared pipeline report every month"
+      ],
+      "mdf": 15000
+    },
+    "Tier 2": {
+      "gets": [
+        "Joint blog post and social posts at launch",
+        "Listing in the integrations directory with a demo video",
+        "Slot in one shared webinar per half year"
+      ],
+      "asks": [
+        "Named partner contact",
+        "Quarterly review of shared leads"
+      ],
+      "mdf": 5000
+    },
+    "Tier 3": {
+      "gets": [
+        "Directory listing",
+        "Mention in the partner newsletter"
+      ],
+      "asks": [
+        "Keep the listing and docs current"
+      ],
+      "mdf": 0
+    },
+    "Not now": {
+      "gets": [
+        "No co-marketing this quarter",
+        "Revisit at next quarterly partner review"
+      ],
+      "asks": [],
+      "mdf": 0
+    }
+  }
+}

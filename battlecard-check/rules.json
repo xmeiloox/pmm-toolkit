@@ -1,0 +1,5 @@
+{
+  "stale_days": 90,
+  "snapshot_stale_days": 30,
+  "ship_score": 90
+}
